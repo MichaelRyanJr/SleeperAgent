@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:20:35.296405Z",
+  "generated_at": "2026-11-29T22:45:53.554927Z",
   "season": 2026,
   "league": {
     "league_id": "1389347524489277440",
@@ -792,13 +792,13 @@
         "budget_used": 0
       },
       "starters_current": [
-        "8183",
-        "4147",
+        "11566",
+        "9509",
         "8155",
         "11632",
         "7569",
-        "8210",
-        "6801",
+        "9484",
+        "4147",
         "7042",
         "CIN"
       ],
@@ -823,21 +823,22 @@
       ],
       "starters": [
         {
-          "player_id": "8183",
-          "name": "Brock Purdy",
+          "player_id": "11566",
+          "name": "Jayden Daniels",
           "position": "QB",
-          "team": "SF",
-          "injury_status": "Out",
+          "team": "WAS",
+          "injury_status": null,
           "keeper": false,
-          "draft_round": 13
+          "draft_round": 6
         },
         {
-          "player_id": "4147",
-          "name": "Samaje Perine",
+          "player_id": "9509",
+          "name": "Bijan Robinson",
           "position": "RB",
-          "team": "CIN",
+          "team": "ATL",
           "injury_status": null,
-          "keeper": false
+          "keeper": false,
+          "draft_round": 1
         },
         {
           "player_id": "8155",
@@ -867,21 +868,21 @@
           "draft_round": 2
         },
         {
-          "player_id": "8210",
-          "name": "Chig Okonkwo",
+          "player_id": "9484",
+          "name": "Tucker Kraft",
           "position": "TE",
-          "team": "WAS",
+          "team": "GB",
           "injury_status": null,
-          "keeper": false
+          "keeper": false,
+          "draft_round": 7
         },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
-          "position": "WR",
+          "player_id": "4147",
+          "name": "Samaje Perine",
+          "position": "RB",
           "team": "CIN",
-          "injury_status": "Questionable",
-          "keeper": false,
-          "draft_round": 5
+          "injury_status": null,
+          "keeper": false
         },
         {
           "player_id": "7042",
@@ -902,15 +903,6 @@
       ],
       "bench": [
         {
-          "player_id": "11566",
-          "name": "Jayden Daniels",
-          "position": "QB",
-          "team": "WAS",
-          "injury_status": null,
-          "keeper": false,
-          "draft_round": 6
-        },
-        {
           "player_id": "12474",
           "name": "Woody Marks",
           "position": "RB",
@@ -927,6 +919,15 @@
           "injury_status": null,
           "keeper": false,
           "draft_round": 15
+        },
+        {
+          "player_id": "6801",
+          "name": "Tee Higgins",
+          "position": "WR",
+          "team": "CIN",
+          "injury_status": "Questionable",
+          "keeper": false,
+          "draft_round": 5
         },
         {
           "player_id": "8142",
@@ -947,22 +948,21 @@
           "draft_round": 14
         },
         {
-          "player_id": "9484",
-          "name": "Tucker Kraft",
-          "position": "TE",
-          "team": "GB",
-          "injury_status": null,
+          "player_id": "8183",
+          "name": "Brock Purdy",
+          "position": "QB",
+          "team": "SF",
+          "injury_status": "Out",
           "keeper": false,
-          "draft_round": 7
+          "draft_round": 13
         },
         {
-          "player_id": "9509",
-          "name": "Bijan Robinson",
-          "position": "RB",
-          "team": "ATL",
+          "player_id": "8210",
+          "name": "Chig Okonkwo",
+          "position": "TE",
+          "team": "WAS",
           "injury_status": null,
-          "keeper": false,
-          "draft_round": 1
+          "keeper": false
         },
         {
           "player_id": "9757",
@@ -1588,11 +1588,11 @@
       "starters_current": [
         "7523",
         "13337",
-        "4034",
+        "9224",
         "9997",
         "8167",
         "5022",
-        "9224",
+        "4034",
         "11533",
         "CLE"
       ],
@@ -1634,13 +1634,13 @@
           "keeper": false
         },
         {
-          "player_id": "4034",
-          "name": "Christian McCaffrey",
+          "player_id": "9224",
+          "name": "Chase Brown",
           "position": "RB",
-          "team": "SF",
+          "team": "CIN",
           "injury_status": null,
           "keeper": false,
-          "draft_round": 1
+          "draft_round": 2
         },
         {
           "player_id": "9997",
@@ -1670,13 +1670,13 @@
           "draft_round": 12
         },
         {
-          "player_id": "9224",
-          "name": "Chase Brown",
+          "player_id": "4034",
+          "name": "Christian McCaffrey",
           "position": "RB",
-          "team": "CIN",
+          "team": "SF",
           "injury_status": null,
           "keeper": false,
-          "draft_round": 2
+          "draft_round": 1
         },
         {
           "player_id": "11533",
@@ -1987,11 +1987,11 @@
       "starters_current": [
         "11565",
         "8138",
-        "12512",
+        "5967",
         "11635",
         "13301",
         "12517",
-        "5967",
+        "12512",
         "3678",
         "JAX"
       ],
@@ -2033,13 +2033,13 @@
           "draft_round": 1
         },
         {
-          "player_id": "12512",
-          "name": "Quinshon Judkins",
+          "player_id": "5967",
+          "name": "Tony Pollard",
           "position": "RB",
-          "team": "CLE",
+          "team": "TEN",
           "injury_status": null,
           "keeper": false,
-          "draft_round": 5
+          "draft_round": 7
         },
         {
           "player_id": "11635",
@@ -2068,13 +2068,13 @@
           "draft_round": 4
         },
         {
-          "player_id": "5967",
-          "name": "Tony Pollard",
+          "player_id": "12512",
+          "name": "Quinshon Judkins",
           "position": "RB",
-          "team": "TEN",
+          "team": "CLE",
           "injury_status": null,
           "keeper": false,
-          "draft_round": 7
+          "draft_round": 5
         },
         {
           "player_id": "3678",
@@ -3496,84 +3496,84 @@
       "week": 12,
       "roster_id": 1,
       "opponent_roster_id": 12,
-      "points": 8.0,
+      "points": 83.94,
       "result": "L"
     },
     {
       "week": 12,
       "roster_id": 12,
       "opponent_roster_id": 1,
-      "points": 50.8,
+      "points": 123.94,
       "result": "W"
     },
     {
       "week": 12,
       "roster_id": 2,
       "opponent_roster_id": 6,
-      "points": 47.92,
+      "points": 83.22,
       "result": "L"
     },
     {
       "week": 12,
       "roster_id": 6,
       "opponent_roster_id": 2,
-      "points": 49.24,
+      "points": 90.84,
       "result": "W"
     },
     {
       "week": 12,
       "roster_id": 3,
       "opponent_roster_id": 11,
-      "points": 93.74,
+      "points": 147.04,
       "result": "W"
     },
     {
       "week": 12,
       "roster_id": 11,
       "opponent_roster_id": 3,
-      "points": 16.3,
+      "points": 53.2,
       "result": "L"
     },
     {
       "week": 12,
       "roster_id": 4,
       "opponent_roster_id": 10,
-      "points": 14.0,
-      "result": "L"
+      "points": 79.78,
+      "result": "W"
     },
     {
       "week": 12,
       "roster_id": 10,
       "opponent_roster_id": 4,
-      "points": 21.4,
-      "result": "W"
+      "points": 54.62,
+      "result": "L"
     },
     {
       "week": 12,
       "roster_id": 5,
       "opponent_roster_id": 7,
-      "points": 0.0,
+      "points": 65.44,
       "result": "L"
     },
     {
       "week": 12,
       "roster_id": 7,
       "opponent_roster_id": 5,
-      "points": 67.5,
+      "points": 102.9,
       "result": "W"
     },
     {
       "week": 12,
       "roster_id": 8,
       "opponent_roster_id": 9,
-      "points": 43.4,
+      "points": 88.72,
       "result": "W"
     },
     {
       "week": 12,
       "roster_id": 9,
       "opponent_roster_id": 8,
-      "points": 12.86,
+      "points": 28.66,
       "result": "L"
     }
   ],
@@ -3585,7 +3585,7 @@
     "player_count": 2836,
     "valid": true,
     "is_provisional": false,
-    "generated_at": "2026-11-29T16:20:35.296405Z",
-    "stale_after": "2026-11-29T17:20:35.296405Z"
+    "generated_at": "2026-11-29T22:45:53.554927Z",
+    "stale_after": "2026-11-29T23:45:53.554927Z"
   }
 }
