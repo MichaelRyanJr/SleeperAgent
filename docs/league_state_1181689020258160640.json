@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:04:43.146240Z",
+  "generated_at": "2026-11-29T07:13:58.559063Z",
   "season": 2026,
   "league": {
     "league_id": "1312845245053939712",
@@ -369,7 +369,7 @@
       },
       "starters_current": [
         "7523",
-        "12490",
+        "10219",
         "9753",
         "6786",
         "5947",
@@ -407,13 +407,13 @@
           "draft_round": 6
         },
         {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
+          "player_id": "10219",
+          "name": "Chris Rodriguez Jr.",
           "position": "RB",
           "team": "JAX",
-          "injury_status": "Out",
-          "keeper": true,
-          "draft_round": 10
+          "injury_status": null,
+          "keeper": false,
+          "draft_round": 11
         },
         {
           "player_id": "9753",
@@ -481,15 +481,6 @@
       ],
       "bench": [
         {
-          "player_id": "10219",
-          "name": "Chris Rodriguez Jr.",
-          "position": "RB",
-          "team": "JAX",
-          "injury_status": null,
-          "keeper": false,
-          "draft_round": 11
-        },
-        {
           "player_id": "11564",
           "name": "Drake Maye",
           "position": "QB",
@@ -506,6 +497,15 @@
           "injury_status": null,
           "keeper": false,
           "draft_round": 15
+        },
+        {
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
+          "position": "RB",
+          "team": "JAX",
+          "injury_status": "Out",
+          "keeper": true,
+          "draft_round": 10
         },
         {
           "player_id": "12534",
@@ -546,15 +546,6 @@
       ],
       "keepers": [
         {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
-          "position": "RB",
-          "team": "JAX",
-          "injury_status": "Out",
-          "keeper": true,
-          "draft_round": 10
-        },
-        {
           "player_id": "11604",
           "name": "Brock Bowers",
           "position": "TE",
@@ -580,6 +571,15 @@
           "injury_status": "Out",
           "keeper": true,
           "draft_round": 8
+        },
+        {
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
+          "position": "RB",
+          "team": "JAX",
+          "injury_status": "Out",
+          "keeper": true,
+          "draft_round": 10
         },
         {
           "player_id": "12534",
@@ -4157,7 +4157,7 @@
     "player_count": 2832,
     "valid": true,
     "is_provisional": false,
-    "generated_at": "2026-11-29T00:04:43.146240Z",
-    "stale_after": "2026-11-29T01:04:43.146240Z"
+    "generated_at": "2026-11-29T07:13:58.559063Z",
+    "stale_after": "2026-11-29T08:13:58.559063Z"
   }
 }
