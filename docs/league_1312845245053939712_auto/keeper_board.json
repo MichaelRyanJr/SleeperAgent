@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:44:22.956576Z",
+  "generated_at": "2026-11-29T00:04:43.553416Z",
   "league_id": "1312845245053939712",
   "season": "2026",
   "previous_league_id": "1181689020258160640",
@@ -3036,19 +3036,19 @@
           "keeper_cost_round_is_provisional": false
         },
         {
-          "player_id": "3257",
-          "name": "Jacoby Brissett",
-          "position": "QB",
-          "team": "BAL",
+          "player_id": "2747",
+          "name": "Jason Myers",
+          "position": "K",
+          "team": "SEA",
           "injury_status": null,
           "original_draft_round": null,
           "original_draft_pick_no": null,
           "original_draft_slot": null,
           "original_drafted_by": null,
           "original_draft_roster_id": null,
-          "acquired_via": "waiver",
-          "acquisition_transaction_id": "1424269929351327744",
-          "acquisition_time": "2026-11-06T03:15:22.115000Z",
+          "acquired_via": "free_agent",
+          "acquisition_transaction_id": "1432517413793984512",
+          "acquisition_time": "2026-11-28T21:27:55.636000Z",
           "acquisition_league_id": "1312845245053939712",
           "keeper_submitted": false,
           "keeper_submitted_round": null,
@@ -3058,13 +3058,13 @@
           "keeper_cost_round": 14,
           "keeper_cost_source": "undrafted_base_rule",
           "keeper_round_may_move_for_collision": true,
-          "current_draft_round": null,
+          "current_draft_round": 10,
           "next_season_keeper": {
             "target_season": 2027,
             "draft_evidence_season": 2026,
-            "draft_round": null,
-            "eligible_by_draft_round": null,
-            "reason": "missing_draft_evidence",
+            "draft_round": 10,
+            "eligible_by_draft_round": true,
+            "reason": "eligible_round_cost_unconfirmed",
             "keeper_cost_round": null
           },
           "base_keeper_cost_round": 14,
@@ -7957,5 +7957,5 @@
       "Current submitted keepers belong to the export season, not next season."
     ]
   },
-  "rules_updated_at": "2026-11-28T18:44:23.008830Z"
+  "rules_updated_at": "2026-11-29T00:04:43.591124Z"
 }

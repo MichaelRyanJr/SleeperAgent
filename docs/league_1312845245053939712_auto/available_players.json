@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T18:44:22.482120Z",
-  "stale_after": "2026-11-28T19:44:22.482120Z",
+  "generated_at": "2026-11-29T00:04:43.146240Z",
+  "stale_after": "2026-11-29T01:04:43.146240Z",
   "league_id": "1312845245053939712",
   "league_name": "Grub from the Fantasy",
   "season": "2026",
@@ -10,24 +10,24 @@
   "is_provisional": false,
   "availability_basis": "current_rosters",
   "sources": {
-    "snapshot_started_at": "2026-11-28T18:44:19.380640Z",
+    "snapshot_started_at": "2026-11-29T00:04:38.475732Z",
     "league": {
       "url": "https://api.sleeper.app/v1/league/1312845245053939712",
-      "fetched_at": "2026-11-28T18:44:19.453010Z"
+      "fetched_at": "2026-11-29T00:04:38.619512Z"
     },
     "drafts": {
       "url": "https://api.sleeper.app/v1/league/1312845245053939712/drafts",
-      "fetched_at": "2026-11-28T18:44:19.609567Z"
+      "fetched_at": "2026-11-29T00:04:38.907725Z"
     },
     "draft_picks": [
       {
         "url": "https://api.sleeper.app/v1/draft/1312845245062348800/picks",
-        "fetched_at": "2026-11-28T18:44:19.729712Z"
+        "fetched_at": "2026-11-29T00:04:39.025729Z"
       }
     ],
     "rosters": {
       "url": "https://api.sleeper.app/v1/league/1312845245053939712/rosters",
-      "fetched_at": "2026-11-28T18:44:19.819476Z"
+      "fetched_at": "2026-11-29T00:04:39.171570Z"
     },
     "players": {
       "url": "https://api.sleeper.app/v1/players/nfl",
@@ -59,9 +59,9 @@
     "DB": 1,
     "DEF": 18,
     "FB": 63,
-    "K": 138,
+    "K": 137,
     "P": 4,
-    "QB": 319,
+    "QB": 320,
     "RB": 556,
     "SS": 1,
     "TE": 550,
@@ -2591,32 +2591,6 @@
       "claim_deadline": null,
       "can_add_now": null,
       "current_season_draft_round": null
-    },
-    {
-      "player_id": "2747",
-      "name": "Jason Myers",
-      "position": "K",
-      "fantasy_positions": [
-        "K"
-      ],
-      "eligible_positions": [
-        "K"
-      ],
-      "team": "SEA",
-      "age": 35,
-      "years_exp": 11,
-      "status": "Active",
-      "injury_status": null,
-      "active": true,
-      "depth_chart_order": 1,
-      "depth_chart_position": "K",
-      "news_updated": 1794888341222,
-      "in_default_view": true,
-      "availability": "unrostered_at_snapshot",
-      "waiver_status": "unknown",
-      "claim_deadline": null,
-      "can_add_now": null,
-      "current_season_draft_round": 10
     },
     {
       "player_id": "6528",
@@ -6804,6 +6778,32 @@
       "depth_chart_order": 4,
       "depth_chart_position": "QB",
       "news_updated": 1792944007608,
+      "in_default_view": true,
+      "availability": "unrostered_at_snapshot",
+      "waiver_status": "unknown",
+      "claim_deadline": null,
+      "can_add_now": null,
+      "current_season_draft_round": null
+    },
+    {
+      "player_id": "3257",
+      "name": "Jacoby Brissett",
+      "position": "QB",
+      "fantasy_positions": [
+        "QB"
+      ],
+      "eligible_positions": [
+        "QB"
+      ],
+      "team": "BAL",
+      "age": 33,
+      "years_exp": 10,
+      "status": "Active",
+      "injury_status": null,
+      "active": true,
+      "depth_chart_order": 1,
+      "depth_chart_position": "QB",
+      "news_updated": 1795576203959,
       "in_default_view": true,
       "availability": "unrostered_at_snapshot",
       "waiver_status": "unknown",
