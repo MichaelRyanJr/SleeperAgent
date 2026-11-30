@@ -3,7 +3,7 @@
 <title>Available players - Ryan Fantasy Football</title>
 <style>body{font:16px/1.5 system-ui;margin:2em;max-width:1200px}table{border-collapse:collapse;width:100%}th,td{padding:.45em;text-align:left;border-bottom:1px solid #ccc}th{position:sticky;top:0;background:white}input,select{font:inherit;padding:.35em}small{display:block}.notice{border:2px solid;padding:1em}#stale{font-weight:bold}</style>
 <h1>Available players - Ryan Fantasy Football</h1><p><strong>UNROSTERED SNAPSHOT</strong> | Season 2026 | League 1389347524489277440</p>
-<p>Snapshot: <time>2026-11-29T22:45:53.554927Z</time><small>Catalog metadata fetched: 2026-11-29T16:20:35.118806Z</small></p>
+<p>Snapshot: <time>2026-11-30T03:46:40.341012Z</time><small>Catalog metadata fetched: 2026-11-29T16:20:35.118806Z</small></p>
 <p id="stale" role="status"></p><div class="notice">
 <p>Unrostered does not mean immediately claimable. The public API does not provide an authoritative per-player waiver/free-agent lock, claim deadline, or private pending claim list. Confirm acquisition in the Sleeper app.</p>
 </div><p><a href="available_players.json">JSON</a> | <a href="available_players.csv">CSV</a> | <a href="available_players_all.json">All eligible unrostered catalog entries (includes inactive players)</a></p>
@@ -622,6 +622,7 @@
 <tr data-pos="RB"><td>Kaytron Allen<small>13405</small></td><td>RB</td><td>MIA</td><td>23</td><td></td><td>Active</td><td>3</td><td></td></tr>
 <tr data-pos="RB"><td>Kendall Milton<small>11649</small></td><td>RB</td><td>CIN</td><td>24</td><td></td><td>Active</td><td></td><td></td></tr>
 <tr data-pos="RB"><td>Kene Nwangwu<small>7720</small></td><td>RB</td><td>NYJ</td><td>28</td><td></td><td>Active</td><td>5</td><td></td></tr>
+<tr data-pos="RB"><td>Kenny Gainwell<small>7567</small></td><td>RB</td><td>TB</td><td>27</td><td></td><td>Active</td><td>2</td><td>9</td></tr>
 <tr data-pos="RB"><td>Kentrel Bullock<small>13436</small></td><td>RB</td><td>CIN</td><td>24</td><td></td><td>Active</td><td></td><td></td></tr>
 <tr data-pos="RB"><td>Kerrith Whyte<small>6175</small></td><td>RB</td><td>GB</td><td>25</td><td></td><td>Active</td><td></td><td></td></tr>
 <tr data-pos="RB"><td>Khalil Herbert<small>7608</small></td><td>RB</td><td>ATL</td><td>28</td><td></td><td>Active</td><td>2</td><td></td></tr>
@@ -1774,7 +1775,6 @@
 <tr data-pos="WR"><td>Jared Wayne<small>11056</small></td><td>WR</td><td>MIA</td><td>26</td><td>Out</td><td>Active</td><td></td><td></td></tr>
 <tr data-pos="WR"><td>Jason Brownlee<small>11311</small></td><td>WR</td><td>TEN</td><td>27</td><td></td><td>Active</td><td></td><td></td></tr>
 <tr data-pos="WR"><td>Jauan Jennings<small>7049</small></td><td>WR</td><td>MIN</td><td>29</td><td></td><td>Active</td><td>2</td><td></td></tr>
-<tr data-pos="WR"><td>Jerry Jeudy<small>6783</small></td><td>WR</td><td>CLE</td><td>27</td><td></td><td>Active</td><td>3</td><td></td></tr>
 <tr data-pos="WR"><td>Jeshaun Jones<small>11911</small></td><td>WR</td><td>MIN</td><td>26</td><td></td><td>Active</td><td>5</td><td></td></tr>
 <tr data-pos="WR"><td>Jimmy Horn Jr.<small>12523</small></td><td>WR</td><td>CLE</td><td>24</td><td></td><td>Active</td><td></td><td></td></tr>
 <tr data-pos="WR"><td>Joe Forson<small>6677</small></td><td>WR</td><td>KC</td><td>24</td><td>NA</td><td>Practice Squad</td><td>3</td><td></td></tr>
@@ -2854,7 +2854,7 @@
 <tr data-pos="WR"><td>Zimari Manning<small>7211</small></td><td>WR</td><td></td><td>26</td><td></td><td>Active</td><td></td><td></td></tr>
 <tr data-pos="WR"><td>Zion Bowens<small>11159</small></td><td>WR</td><td></td><td>24</td><td></td><td>Active</td><td></td><td></td></tr>
 </tbody></table></div><script>
-const expiry = "2026-11-29T23:45:53.554927Z";
+const expiry = "2026-11-30T04:46:40.341012Z";
 const rows = Array.from(document.querySelectorAll('tbody tr'));
 function filter(){const q=document.getElementById('q').value.toLowerCase();const p=document.getElementById('pos').value;let count=0;rows.forEach(r=>{r.hidden=!(r.textContent.toLowerCase().includes(q)&&(!p||r.dataset.pos.split(' ').includes(p)));if(!r.hidden)count++;});document.getElementById('count').textContent=count+' of '+rows.length+' players shown';}
 function age(){document.getElementById('stale').textContent=Date.now()>Date.parse(expiry)?'STALE SNAPSHOT: more than one hour old. Recheck the next sync or Sleeper before acting.':'';}

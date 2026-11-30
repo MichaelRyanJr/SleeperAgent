@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T22:45:53.554927Z",
-  "stale_after": "2026-11-29T23:45:53.554927Z",
+  "generated_at": "2026-11-30T03:46:40.341012Z",
+  "stale_after": "2026-11-30T04:46:40.341012Z",
   "league_id": "1389347524489277440",
   "league_name": "Ryan Fantasy Football",
   "season": "2026",
@@ -10,24 +10,24 @@
   "is_provisional": false,
   "availability_basis": "current_rosters",
   "sources": {
-    "snapshot_started_at": "2026-11-29T22:45:50.335432Z",
+    "snapshot_started_at": "2026-11-30T03:46:37.289281Z",
     "league": {
       "url": "https://api.sleeper.app/v1/league/1389347524489277440",
-      "fetched_at": "2026-11-29T22:45:50.415051Z"
+      "fetched_at": "2026-11-30T03:46:37.393036Z"
     },
     "drafts": {
       "url": "https://api.sleeper.app/v1/league/1389347524489277440/drafts",
-      "fetched_at": "2026-11-29T22:45:50.573104Z"
+      "fetched_at": "2026-11-30T03:46:37.569954Z"
     },
     "draft_picks": [
       {
         "url": "https://api.sleeper.app/v1/draft/1389347524489277441/picks",
-        "fetched_at": "2026-11-29T22:45:50.703441Z"
+        "fetched_at": "2026-11-30T03:46:37.603042Z"
       }
     ],
     "rosters": {
       "url": "https://api.sleeper.app/v1/league/1389347524489277440/rosters",
-      "fetched_at": "2026-11-29T22:45:50.784730Z"
+      "fetched_at": "2026-11-30T03:46:37.684435Z"
     },
     "players": {
       "url": "https://api.sleeper.app/v1/players/nfl",
@@ -63,11 +63,11 @@
     "K": 177,
     "P": 5,
     "QB": 452,
-    "RB": 875,
+    "RB": 876,
     "SS": 1,
     "T": 2,
     "TE": 818,
-    "WR": 1726
+    "WR": 1725
   },
   "view": "all_eligible_unrostered_including_inactive",
   "players": [
@@ -22000,6 +22000,32 @@
       "claim_deadline": null,
       "can_add_now": null,
       "current_season_draft_round": null
+    },
+    {
+      "player_id": "7567",
+      "name": "Kenny Gainwell",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "eligible_positions": [
+        "RB"
+      ],
+      "team": "TB",
+      "age": 27,
+      "years_exp": 5,
+      "status": "Active",
+      "injury_status": null,
+      "active": true,
+      "depth_chart_order": 2,
+      "depth_chart_position": "RB",
+      "news_updated": 1795920936358,
+      "in_default_view": true,
+      "availability": "unrostered_at_snapshot",
+      "waiver_status": "unknown",
+      "claim_deadline": null,
+      "can_add_now": null,
+      "current_season_draft_round": 9
     },
     {
       "player_id": "13436",
@@ -67432,32 +67458,6 @@
       "depth_chart_position": null,
       "news_updated": 1787699741662,
       "in_default_view": false,
-      "availability": "unrostered_at_snapshot",
-      "waiver_status": "unknown",
-      "claim_deadline": null,
-      "can_add_now": null,
-      "current_season_draft_round": null
-    },
-    {
-      "player_id": "6783",
-      "name": "Jerry Jeudy",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "eligible_positions": [
-        "WR"
-      ],
-      "team": "CLE",
-      "age": 27,
-      "years_exp": 6,
-      "status": "Active",
-      "injury_status": null,
-      "active": true,
-      "depth_chart_order": 3,
-      "depth_chart_position": "RWR",
-      "news_updated": 1794794132444,
-      "in_default_view": true,
       "availability": "unrostered_at_snapshot",
       "waiver_status": "unknown",
       "claim_deadline": null,
