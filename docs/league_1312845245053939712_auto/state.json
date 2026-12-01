@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:04:13.498043Z",
+  "generated_at": "2026-12-01T23:44:07.565648Z",
   "season": 2026,
   "league": {
     "league_id": "1312845245053939712",
@@ -88,12 +88,12 @@
         "team_name": "Njigbas in Paris "
       },
       "record": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "ties": 0
       },
-      "points_for": 1531.36,
-      "points_against": 1324.8,
+      "points_for": 1663.6,
+      "points_against": 1415.86,
       "waiver": {
         "position": 7,
         "budget_used": 0
@@ -103,9 +103,9 @@
         "4034",
         "8228",
         "9488",
-        "12514",
+        "8167",
         "12506",
-        "5892",
+        "5844",
         "11786",
         "MIN"
       ],
@@ -167,13 +167,13 @@
           "draft_round": 8
         },
         {
-          "player_id": "12514",
-          "name": "Emeka Egbuka",
+          "player_id": "8167",
+          "name": "Christian Watson",
           "position": "WR",
-          "team": "TB",
-          "injury_status": null,
-          "keeper": true,
-          "draft_round": 5
+          "team": "GB",
+          "injury_status": "Out",
+          "keeper": false,
+          "draft_round": 3
         },
         {
           "player_id": "12506",
@@ -185,13 +185,13 @@
           "draft_round": 14
         },
         {
-          "player_id": "5892",
-          "name": "David Montgomery",
-          "position": "RB",
-          "team": "HOU",
+          "player_id": "5844",
+          "name": "T.J. Hockenson",
+          "position": "TE",
+          "team": "MIN",
           "injury_status": null,
-          "keeper": true,
-          "draft_round": 7
+          "keeper": false,
+          "draft_round": 15
         },
         {
           "player_id": "11786",
@@ -220,6 +220,15 @@
           "team": "HOU",
           "injury_status": null,
           "keeper": false
+        },
+        {
+          "player_id": "12514",
+          "name": "Emeka Egbuka",
+          "position": "WR",
+          "team": "TB",
+          "injury_status": null,
+          "keeper": true,
+          "draft_round": 5
         },
         {
           "player_id": "12529",
@@ -256,13 +265,13 @@
           "keeper": false
         },
         {
-          "player_id": "5844",
-          "name": "T.J. Hockenson",
-          "position": "TE",
-          "team": "MIN",
+          "player_id": "5892",
+          "name": "David Montgomery",
+          "position": "RB",
+          "team": "HOU",
           "injury_status": null,
-          "keeper": false,
-          "draft_round": 15
+          "keeper": true,
+          "draft_round": 7
         },
         {
           "player_id": "8142",
@@ -272,15 +281,6 @@
           "injury_status": "IR",
           "keeper": false,
           "draft_round": 5
-        },
-        {
-          "player_id": "8167",
-          "name": "Christian Watson",
-          "position": "WR",
-          "team": "GB",
-          "injury_status": "Out",
-          "keeper": false,
-          "draft_round": 3
         },
         {
           "player_id": "9482",
@@ -320,15 +320,6 @@
           "draft_round": 8
         },
         {
-          "player_id": "12514",
-          "name": "Emeka Egbuka",
-          "position": "WR",
-          "team": "TB",
-          "injury_status": null,
-          "keeper": true,
-          "draft_round": 5
-        },
-        {
           "player_id": "12506",
           "name": "Harold Fannin Jr.",
           "position": "TE",
@@ -336,6 +327,15 @@
           "injury_status": null,
           "keeper": true,
           "draft_round": 14
+        },
+        {
+          "player_id": "12514",
+          "name": "Emeka Egbuka",
+          "position": "WR",
+          "team": "TB",
+          "injury_status": null,
+          "keeper": true,
+          "draft_round": 5
         },
         {
           "player_id": "5892",
@@ -357,12 +357,12 @@
         "team_name": "Nacua Matata"
       },
       "record": {
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 0
       },
-      "points_for": 1343.48,
-      "points_against": 1194.82,
+      "points_for": 1444.8,
+      "points_against": 1284.06,
       "waiver": {
         "position": 11,
         "budget_used": 0
@@ -602,11 +602,11 @@
       },
       "record": {
         "wins": 6,
-        "losses": 5,
+        "losses": 6,
         "ties": 0
       },
-      "points_for": 1436.66,
-      "points_against": 1446.74,
+      "points_for": 1577.16,
+      "points_against": 1589.26,
       "waiver": {
         "position": 10,
         "budget_used": 0
@@ -861,17 +861,17 @@
       },
       "record": {
         "wins": 5,
-        "losses": 6,
+        "losses": 7,
         "ties": 0
       },
-      "points_for": 1158.1,
-      "points_against": 1307.72,
+      "points_for": 1249.16,
+      "points_against": 1439.96,
       "waiver": {
         "position": 8,
         "budget_used": 0
       },
       "starters_current": [
-        "13269",
+        "9228",
         "12533",
         "11643",
         "9502",
@@ -903,13 +903,12 @@
       ],
       "starters": [
         {
-          "player_id": "13269",
-          "name": "Fernando Mendoza",
+          "player_id": "9228",
+          "name": "Bryce Young",
           "position": "QB",
-          "team": "LV",
+          "team": "CAR",
           "injury_status": null,
-          "keeper": false,
-          "draft_round": 10
+          "keeper": false
         },
         {
           "player_id": "12533",
@@ -992,6 +991,15 @@
           "draft_round": 14
         },
         {
+          "player_id": "13269",
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV",
+          "injury_status": null,
+          "keeper": false,
+          "draft_round": 10
+        },
+        {
           "player_id": "13294",
           "name": "Makai Lemon",
           "position": "WR",
@@ -1016,14 +1024,6 @@
           "injury_status": "IR",
           "keeper": true,
           "draft_round": 13
-        },
-        {
-          "player_id": "9228",
-          "name": "Bryce Young",
-          "position": "QB",
-          "team": "CAR",
-          "injury_status": null,
-          "keeper": false
         },
         {
           "player_id": "9493",
@@ -1118,12 +1118,12 @@
         "team_name": "K9 Unit"
       },
       "record": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 0
       },
-      "points_for": 1466.68,
-      "points_against": 1470.2,
+      "points_for": 1584.52,
+      "points_against": 1541.06,
       "waiver": {
         "position": 5,
         "budget_used": 0
@@ -1396,12 +1396,12 @@
         "team_name": "The Ladds"
       },
       "record": {
-        "wins": 3,
+        "wins": 4,
         "losses": 8,
         "ties": 0
       },
-      "points_for": 1183.74,
-      "points_against": 1313.78,
+      "points_for": 1326.26,
+      "points_against": 1454.28,
       "waiver": {
         "position": 2,
         "budget_used": 0
@@ -1647,12 +1647,12 @@
         "team_name": "CeeGeorgePickenDeezSluts"
       },
       "record": {
-        "wins": 9,
+        "wins": 10,
         "losses": 2,
         "ties": 0
       },
-      "points_for": 1536.46,
-      "points_against": 1224.76,
+      "points_for": 1705.1,
+      "points_against": 1360.5,
       "waiver": {
         "position": 12,
         "budget_used": 0
@@ -1897,11 +1897,11 @@
       },
       "record": {
         "wins": 5,
-        "losses": 6,
+        "losses": 7,
         "ties": 0
       },
-      "points_for": 1353.14,
-      "points_against": 1400.84,
+      "points_for": 1505.64,
+      "points_against": 1583.24,
       "waiver": {
         "position": 3,
         "budget_used": 0
@@ -2156,12 +2156,12 @@
         "team_name": "Mnauta"
       },
       "record": {
-        "wins": 4,
+        "wins": 5,
         "losses": 7,
         "ties": 0
       },
-      "points_for": 1278.18,
-      "points_against": 1384.9,
+      "points_for": 1460.58,
+      "points_against": 1537.4,
       "waiver": {
         "position": 9,
         "budget_used": 0
@@ -2424,11 +2424,11 @@
       },
       "record": {
         "wins": 4,
-        "losses": 7,
+        "losses": 8,
         "ties": 0
       },
-      "points_for": 1163.82,
-      "points_against": 1331.42,
+      "points_for": 1253.06,
+      "points_against": 1432.74,
       "waiver": {
         "position": 1,
         "budget_used": 0
@@ -2640,11 +2640,11 @@
       },
       "record": {
         "wins": 4,
-        "losses": 7,
+        "losses": 8,
         "ties": 0
       },
-      "points_for": 1195.66,
-      "points_against": 1216.8,
+      "points_for": 1331.4,
+      "points_against": 1385.44,
       "waiver": {
         "position": 6,
         "budget_used": 0
@@ -2889,25 +2889,25 @@
       },
       "record": {
         "wins": 6,
-        "losses": 5,
+        "losses": 6,
         "ties": 0
       },
-      "points_for": 1366.14,
-      "points_against": 1396.64,
+      "points_for": 1436.99,
+      "points_against": 1514.48,
       "waiver": {
         "position": 4,
         "budget_used": 0
       },
       "starters_current": [
-        "4046",
-        "3198",
+        "6804",
         "12481",
-        "4983",
+        "8136",
         "2216",
+        "4983",
         "1466",
-        "8155",
+        "11834",
         "3451",
-        "BUF"
+        "DEN"
       ],
       "players_current": [
         "11783",
@@ -2930,22 +2930,13 @@
       ],
       "starters": [
         {
-          "player_id": "4046",
-          "name": "Patrick Mahomes",
+          "player_id": "6804",
+          "name": "Jordan Love",
           "position": "QB",
-          "team": "KC",
+          "team": "GB",
           "injury_status": null,
-          "keeper": false,
-          "draft_round": 9
-        },
-        {
-          "player_id": "3198",
-          "name": "Derrick Henry",
-          "position": "RB",
-          "team": "BAL",
-          "injury_status": null,
-          "keeper": false,
-          "draft_round": 1
+          "keeper": true,
+          "draft_round": 14
         },
         {
           "player_id": "12481",
@@ -2957,13 +2948,13 @@
           "draft_round": 4
         },
         {
-          "player_id": "4983",
-          "name": "DJ Moore",
-          "position": "WR",
-          "team": "BUF",
+          "player_id": "8136",
+          "name": "Rachaad White",
+          "position": "RB",
+          "team": "WAS",
           "injury_status": null,
-          "keeper": false,
-          "draft_round": 2
+          "keeper": true,
+          "draft_round": 12
         },
         {
           "player_id": "2216",
@@ -2975,6 +2966,15 @@
           "draft_round": 6
         },
         {
+          "player_id": "4983",
+          "name": "DJ Moore",
+          "position": "WR",
+          "team": "BUF",
+          "injury_status": null,
+          "keeper": false,
+          "draft_round": 2
+        },
+        {
           "player_id": "1466",
           "name": "Travis Kelce",
           "position": "TE",
@@ -2984,13 +2984,12 @@
           "draft_round": 5
         },
         {
-          "player_id": "8155",
-          "name": "Breece Hall",
-          "position": "RB",
-          "team": "NYJ",
+          "player_id": "11834",
+          "name": "Devaughn Vele",
+          "position": "WR",
+          "team": "NO",
           "injury_status": null,
-          "keeper": true,
-          "draft_round": 3
+          "keeper": false
         },
         {
           "player_id": "3451",
@@ -3002,12 +3001,13 @@
           "draft_round": 13
         },
         {
-          "player_id": "BUF",
-          "name": "Buffalo",
+          "player_id": "DEN",
+          "name": "Denver",
           "position": "DEF",
-          "team": "BUF",
+          "team": "DEN",
           "injury_status": null,
-          "keeper": false
+          "keeper": false,
+          "draft_round": 8
         }
       ],
       "bench": [
@@ -3020,12 +3020,13 @@
           "keeper": false
         },
         {
-          "player_id": "11834",
-          "name": "Devaughn Vele",
-          "position": "WR",
-          "team": "NO",
+          "player_id": "3198",
+          "name": "Derrick Henry",
+          "position": "RB",
+          "team": "BAL",
           "injury_status": null,
-          "keeper": false
+          "keeper": false,
+          "draft_round": 1
         },
         {
           "player_id": "4037",
@@ -3037,13 +3038,13 @@
           "draft_round": 7
         },
         {
-          "player_id": "6804",
-          "name": "Jordan Love",
+          "player_id": "4046",
+          "name": "Patrick Mahomes",
           "position": "QB",
-          "team": "GB",
+          "team": "KC",
           "injury_status": null,
-          "keeper": true,
-          "draft_round": 14
+          "keeper": false,
+          "draft_round": 9
         },
         {
           "player_id": "7600",
@@ -3052,53 +3053,6 @@
           "team": "PIT",
           "injury_status": null,
           "keeper": false
-        },
-        {
-          "player_id": "8136",
-          "name": "Rachaad White",
-          "position": "RB",
-          "team": "WAS",
-          "injury_status": null,
-          "keeper": true,
-          "draft_round": 12
-        },
-        {
-          "player_id": "8205",
-          "name": "Isiah Pacheco",
-          "position": "RB",
-          "team": "DET",
-          "injury_status": "IR",
-          "keeper": false,
-          "draft_round": 16
-        },
-        {
-          "player_id": "DEN",
-          "name": "Denver",
-          "position": "DEF",
-          "team": "DEN",
-          "injury_status": null,
-          "keeper": false,
-          "draft_round": 8
-        }
-      ],
-      "keepers": [
-        {
-          "player_id": "12481",
-          "name": "Cam Skattebo",
-          "position": "RB",
-          "team": "NYG",
-          "injury_status": "Questionable",
-          "keeper": true,
-          "draft_round": 4
-        },
-        {
-          "player_id": "2216",
-          "name": "Mike Evans",
-          "position": "WR",
-          "team": "SF",
-          "injury_status": null,
-          "keeper": true,
-          "draft_round": 6
         },
         {
           "player_id": "8155",
@@ -3110,14 +3064,24 @@
           "draft_round": 3
         },
         {
-          "player_id": "3451",
-          "name": "Ka'imi Fairbairn",
-          "position": "K",
-          "team": "HOU",
-          "injury_status": null,
-          "keeper": true,
-          "draft_round": 13
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET",
+          "injury_status": "IR",
+          "keeper": false,
+          "draft_round": 16
         },
+        {
+          "player_id": "BUF",
+          "name": "Buffalo",
+          "position": "DEF",
+          "team": "BUF",
+          "injury_status": null,
+          "keeper": false
+        }
+      ],
+      "keepers": [
         {
           "player_id": "6804",
           "name": "Jordan Love",
@@ -3128,6 +3092,15 @@
           "draft_round": 14
         },
         {
+          "player_id": "12481",
+          "name": "Cam Skattebo",
+          "position": "RB",
+          "team": "NYG",
+          "injury_status": "Questionable",
+          "keeper": true,
+          "draft_round": 4
+        },
+        {
           "player_id": "8136",
           "name": "Rachaad White",
           "position": "RB",
@@ -3135,6 +3108,33 @@
           "injury_status": null,
           "keeper": true,
           "draft_round": 12
+        },
+        {
+          "player_id": "2216",
+          "name": "Mike Evans",
+          "position": "WR",
+          "team": "SF",
+          "injury_status": null,
+          "keeper": true,
+          "draft_round": 6
+        },
+        {
+          "player_id": "3451",
+          "name": "Ka'imi Fairbairn",
+          "position": "K",
+          "team": "HOU",
+          "injury_status": null,
+          "keeper": true,
+          "draft_round": 13
+        },
+        {
+          "player_id": "8155",
+          "name": "Breece Hall",
+          "position": "RB",
+          "team": "NYJ",
+          "injury_status": null,
+          "keeper": true,
+          "draft_round": 3
         }
       ]
     }
@@ -4241,7 +4241,7 @@
     "player_count": 2834,
     "valid": true,
     "is_provisional": false,
-    "generated_at": "2026-12-01T05:04:13.498043Z",
-    "stale_after": "2026-12-01T06:04:13.498043Z"
+    "generated_at": "2026-12-01T23:44:07.565648Z",
+    "stale_after": "2026-12-02T00:44:07.565648Z"
   }
 }
