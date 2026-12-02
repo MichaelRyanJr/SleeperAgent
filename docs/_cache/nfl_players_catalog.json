@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-01T05:04:07.553263Z",
+  "fetched_at": "2026-12-02T18:34:14.864622Z",
   "players": {
     "6462": {
       "full_name": "Ellis Richardson",
@@ -793,14 +793,14 @@
       ],
       "team": "JAX",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 24,
       "years_exp": 3,
-      "depth_chart_order": 7,
+      "depth_chart_order": 3,
       "depth_chart_position": "SWR",
       "number": 11,
-      "news_updated": 1795974341708
+      "news_updated": 1796235602653
     },
     "6923": {
       "full_name": "Geno Stone",
@@ -1121,8 +1121,8 @@
       "active": true,
       "age": 25,
       "years_exp": 1,
-      "depth_chart_order": 3,
-      "depth_chart_position": "FS",
+      "depth_chart_order": null,
+      "depth_chart_position": null,
       "number": 36,
       "news_updated": 1787014838335
     },
@@ -1174,7 +1174,7 @@
       ],
       "team": "ATL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 1,
@@ -1313,7 +1313,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "RB",
       "number": 7,
-      "news_updated": 1796100348195
+      "news_updated": 1796122251538
     },
     "1195": {
       "full_name": "Doug Martin",
@@ -1442,7 +1442,7 @@
       "active": true,
       "age": 27,
       "years_exp": 6,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "RWR",
       "number": 3,
       "news_updated": 1796100046990
@@ -1633,10 +1633,10 @@
       "active": true,
       "age": 25,
       "years_exp": 2,
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "depth_chart_position": "SWR",
       "number": 4,
-      "news_updated": 1795490421608
+      "news_updated": 1796181055363
     },
     "5965": {
       "full_name": "Miles Boykin",
@@ -2046,11 +2046,11 @@
       ],
       "team": "HOU",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 24,
       "years_exp": 3,
-      "depth_chart_order": 6,
+      "depth_chart_order": 5,
       "depth_chart_position": "RWR",
       "number": 14,
       "news_updated": 1795816828603
@@ -2316,10 +2316,10 @@
       "active": true,
       "age": 26,
       "years_exp": 3,
-      "depth_chart_order": null,
+      "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "number": 38,
-      "news_updated": 1796087146018
+      "news_updated": 1796115950511
     },
     "11282": {
       "full_name": "Johnny King",
@@ -3790,7 +3790,7 @@
       ],
       "team": "DET",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 26,
       "years_exp": 3,
@@ -3807,7 +3807,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": null,
+      "team": "NYG",
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -3815,7 +3815,7 @@
       "years_exp": 1,
       "depth_chart_order": null,
       "depth_chart_position": null,
-      "number": 10,
+      "number": 25,
       "news_updated": 1796087146015
     },
     "3488": {
@@ -4380,7 +4380,7 @@
       ],
       "team": "CLE",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 30,
       "years_exp": 9,
@@ -4666,7 +4666,7 @@
       ],
       "team": "NYG",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 31,
       "years_exp": 8,
@@ -7084,7 +7084,7 @@
       ],
       "team": "SEA",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "active": true,
       "age": 32,
       "years_exp": 11,
@@ -7348,16 +7348,16 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": "CIN",
+      "team": "ARI",
       "status": "Active",
       "injury_status": null,
       "active": true,
       "age": 24,
       "years_exp": 1,
-      "depth_chart_order": null,
-      "depth_chart_position": null,
-      "number": 12,
-      "news_updated": 1790699104642
+      "depth_chart_order": 4,
+      "depth_chart_position": "LWR",
+      "number": 81,
+      "news_updated": 1796161555294
     },
     "5635": {
       "full_name": "Rashard Fant",
@@ -7853,7 +7853,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "ROLB",
       "number": 15,
-      "news_updated": 1795984543151
+      "news_updated": 1796146851644
     },
     "4569": {
       "full_name": "Brian Brown",
@@ -8538,10 +8538,10 @@
       "active": true,
       "age": 29,
       "years_exp": 5,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "number": 46,
-      "news_updated": 1795128004742
+      "news_updated": 1796145651588
     },
     "11406": {
       "full_name": "Corey Mayfield",
@@ -8728,10 +8728,10 @@
       "active": true,
       "age": 33,
       "years_exp": 11,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "number": 20,
-      "news_updated": 1796091647211
+      "news_updated": 1796139950903
     },
     "6225": {
       "full_name": "Kahzin Daniels",
@@ -8895,7 +8895,7 @@
       ],
       "team": "NO",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 33,
       "years_exp": 8,
@@ -8932,15 +8932,15 @@
         "QB"
       ],
       "team": "SEA",
-      "status": "Active",
-      "injury_status": null,
+      "status": "Inactive",
+      "injury_status": "IR",
       "active": true,
       "age": 30,
       "years_exp": 7,
       "depth_chart_order": 2,
       "depth_chart_position": "QB",
       "number": 2,
-      "news_updated": 1795820427761
+      "news_updated": 1796163954428
     },
     "13566": {
       "full_name": "Max Llewellyn",
@@ -9090,7 +9090,7 @@
       "active": true,
       "age": 27,
       "years_exp": 5,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "number": 44,
       "news_updated": 1787182516868
@@ -9963,14 +9963,14 @@
       ],
       "team": "WAS",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "active": true,
       "age": 22,
       "years_exp": 0,
-      "depth_chart_order": 2,
+      "depth_chart_order": 10,
       "depth_chart_position": "LWR",
       "number": 14,
-      "news_updated": 1796063750598
+      "news_updated": 1796233501016
     },
     "7274": {
       "full_name": "Tyler Simmons",
@@ -11055,7 +11055,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "number": 14,
-      "news_updated": 1795788926281
+      "news_updated": 1796136350787
     },
     "5052": {
       "full_name": "Ronald Jones",
@@ -11750,7 +11750,7 @@
       "active": true,
       "age": 22,
       "years_exp": 1,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "TE",
       "number": 84,
       "news_updated": 1796063752054
@@ -12925,7 +12925,7 @@
       ],
       "team": "CIN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 0,
@@ -12961,7 +12961,7 @@
       ],
       "team": "WAS",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 25,
       "years_exp": 1,
@@ -13226,11 +13226,11 @@
       ],
       "team": "ATL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 26,
       "years_exp": 4,
-      "depth_chart_order": 5,
+      "depth_chart_order": 2,
       "depth_chart_position": "RWR",
       "number": 4,
       "news_updated": 1795806927661
@@ -13342,7 +13342,7 @@
       ],
       "team": "KC",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 26,
       "years_exp": 2,
@@ -14134,11 +14134,11 @@
       ],
       "team": "WAS",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 24,
       "years_exp": 0,
-      "depth_chart_order": 6,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "number": 34,
       "news_updated": 1793751029279
@@ -14255,7 +14255,7 @@
       "depth_chart_order": 4,
       "depth_chart_position": "SWR",
       "number": 86,
-      "news_updated": 1796052051181
+      "news_updated": 1796102748022
     },
     "3549": {
       "full_name": "Pearce Slater",
@@ -14493,7 +14493,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": "MIN",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -14502,7 +14502,7 @@
       "depth_chart_order": null,
       "depth_chart_position": null,
       "number": 14,
-      "news_updated": 1796087747386
+      "news_updated": 1796162153156
     },
     "2310": {
       "full_name": "Brandon Scherff",
@@ -14675,7 +14675,7 @@
       "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "number": 1,
-      "news_updated": 1796054751111
+      "news_updated": 1796192156181
     },
     "6496": {
       "full_name": "Cole Hedlund",
@@ -14724,15 +14724,15 @@
         "WR"
       ],
       "team": "MIA",
-      "status": "Active",
-      "injury_status": "Out",
+      "status": "Inactive",
+      "injury_status": "IR",
       "active": true,
       "age": 25,
       "years_exp": 2,
-      "depth_chart_order": 2,
-      "depth_chart_position": "SWR",
+      "depth_chart_order": 7,
+      "depth_chart_position": null,
       "number": 6,
-      "news_updated": 1796059251914
+      "news_updated": 1796159753278
     },
     "5543": {
       "full_name": "C.J. Johnson",
@@ -15223,7 +15223,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "SS",
       "number": 39,
-      "news_updated": 1794625220640
+      "news_updated": 1796145951722
     },
     "860": {
       "full_name": "Armon Binns",
@@ -15620,7 +15620,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "number": 14,
-      "news_updated": 1796081447098
+      "news_updated": 1796139050783
     },
     "5809": {
       "full_name": "Ja'Quan Gardner",
@@ -15725,16 +15725,16 @@
       "fantasy_positions": [
         "DL"
       ],
-      "team": "NYJ",
+      "team": null,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 24,
       "years_exp": 2,
-      "depth_chart_order": 2,
-      "depth_chart_position": "RDE",
+      "depth_chart_order": null,
+      "depth_chart_position": null,
       "number": 92,
-      "news_updated": 1791418202237
+      "news_updated": 1796161553125
     },
     "1353": {
       "full_name": "Mike Gillislee",
@@ -15765,7 +15765,7 @@
       ],
       "team": "DEN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 22,
       "years_exp": 0,
@@ -15975,7 +15975,7 @@
       ],
       "team": "DAL",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "active": true,
       "age": 27,
       "years_exp": 3,
@@ -17099,7 +17099,7 @@
       "active": true,
       "age": 26,
       "years_exp": 3,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "number": 30,
       "news_updated": 1795708216798
@@ -17768,7 +17768,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "TE",
       "number": 88,
-      "news_updated": 1795923336526
+      "news_updated": 1796123451325
     },
     "2929": {
       "full_name": "Adrian Coxson",
@@ -18161,7 +18161,7 @@
       ],
       "team": "SEA",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 30,
       "years_exp": 8,
@@ -18203,7 +18203,7 @@
       "active": true,
       "age": 23,
       "years_exp": 0,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "RWR",
       "number": 18,
       "news_updated": 1795971941652
@@ -18509,7 +18509,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "RWR",
       "number": 6,
-      "news_updated": 1795714217442
+      "news_updated": 1796145051528
     },
     "8566": {
       "full_name": "T.D. Moultry",
@@ -18748,7 +18748,7 @@
       "fantasy_positions": [
         "DL"
       ],
-      "team": "DAL",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -18941,11 +18941,11 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "active": true,
       "age": 25,
       "years_exp": 2,
-      "depth_chart_order": 2,
+      "depth_chart_order": 6,
       "depth_chart_position": "RB",
       "number": 28,
       "news_updated": 1796087747398
@@ -19785,7 +19785,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "number": 25,
-      "news_updated": 1795856730826
+      "news_updated": 1796179255290
     },
     "11274": {
       "full_name": "Trevor Reid",
@@ -20449,7 +20449,7 @@
       "active": true,
       "age": 25,
       "years_exp": 3,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "number": 31,
       "news_updated": 1792288249433
@@ -20621,7 +20621,7 @@
       "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "number": 32,
-      "news_updated": 1795409112280
+      "news_updated": 1796177454944
     },
     "562": {
       "full_name": "J.D. Walton",
@@ -21064,7 +21064,7 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 24,
       "years_exp": 2,
@@ -21632,7 +21632,7 @@
       "fantasy_positions": null,
       "team": "CLE",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 0,
@@ -21747,11 +21747,11 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 23,
       "years_exp": 0,
-      "depth_chart_order": 9,
+      "depth_chart_order": 6,
       "depth_chart_position": "RWR",
       "number": 89,
       "news_updated": 1795981842643
@@ -22352,11 +22352,11 @@
       ],
       "team": "MIA",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 22,
       "years_exp": 0,
-      "depth_chart_order": 6,
+      "depth_chart_order": 3,
       "depth_chart_position": "TE",
       "number": 80,
       "news_updated": 1795972241605
@@ -23001,7 +23001,7 @@
       "years_exp": 7,
       "depth_chart_order": null,
       "depth_chart_position": null,
-      "number": 17,
+      "number": 6,
       "news_updated": 1796064950669
     },
     "457": {
@@ -23345,7 +23345,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "RDE",
       "number": 98,
-      "news_updated": 1792340756788
+      "news_updated": 1796145051601
     },
     "13421": {
       "full_name": "Eli Raridon",
@@ -23364,7 +23364,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "TE",
       "number": 82,
-      "news_updated": 1796052051199
+      "news_updated": 1796179254773
     },
     "12250": {
       "full_name": "Riley Sharp",
@@ -23528,14 +23528,14 @@
       ],
       "team": "DET",
       "status": "Active",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "active": true,
       "age": 28,
       "years_exp": 7,
       "depth_chart_order": 2,
       "depth_chart_position": "MLB",
       "number": 45,
-      "news_updated": 1796086246133
+      "news_updated": 1796115649810
     },
     "3568": {
       "full_name": "Marken Michel",
@@ -24076,16 +24076,16 @@
       "fantasy_positions": [
         "DB"
       ],
-      "team": "NYG",
+      "team": null,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 27,
       "years_exp": 5,
-      "depth_chart_order": 3,
-      "depth_chart_position": "FS",
+      "depth_chart_order": null,
+      "depth_chart_position": null,
       "number": 25,
-      "news_updated": 1795141805577
+      "news_updated": 1796142051272
     },
     "13688": {
       "full_name": "Jordan Crook",
@@ -24351,7 +24351,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "K",
       "number": 10,
-      "news_updated": 1795480220079
+      "news_updated": 1796176554851
     },
     "11947": {
       "full_name": "Austin Jones",
@@ -24523,7 +24523,7 @@
       "depth_chart_order": 5,
       "depth_chart_position": "RB",
       "number": 32,
-      "news_updated": 1794971748265
+      "news_updated": 1796226659965
     },
     "7385": {
       "full_name": "Christian Angulo",
@@ -25521,7 +25521,7 @@
       ],
       "team": "CHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 27,
       "years_exp": 3,
@@ -26211,7 +26211,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "number": 7,
-      "news_updated": 1796034049526
+      "news_updated": 1796152252155
     },
     "7162": {
       "full_name": "Ryan Becker",
@@ -26496,7 +26496,7 @@
       "depth_chart_order": null,
       "depth_chart_position": null,
       "number": 1,
-      "news_updated": 1796082045275
+      "news_updated": 1796115950483
     },
     "2828": {
       "full_name": "Erick Dargan",
@@ -26762,7 +26762,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "RCB",
       "number": 8,
-      "news_updated": 1795481420971
+      "news_updated": 1796156152572
     },
     "12356": {
       "full_name": "Jabari Small",
@@ -27383,7 +27383,7 @@
       ],
       "team": "NO",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 27,
       "years_exp": 5,
@@ -27438,7 +27438,7 @@
       "fantasy_positions": [
         "RB"
       ],
-      "team": "PHI",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -27447,7 +27447,7 @@
       "depth_chart_order": null,
       "depth_chart_position": null,
       "number": 49,
-      "news_updated": 1795019152723
+      "news_updated": 1796163053697
     },
     "1556": {
       "full_name": "Kenny Vaccaro",
@@ -28671,10 +28671,10 @@
       "active": true,
       "age": 27,
       "years_exp": 4,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "number": 15,
-      "news_updated": 1794087913772
+      "news_updated": 1796235601078
     },
     "4502": {
       "full_name": "Cameron Lee",
@@ -30016,7 +30016,7 @@
       ],
       "team": "DEN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 28,
       "years_exp": 5,
@@ -30108,7 +30108,7 @@
       "fantasy_positions": [
         "OL"
       ],
-      "team": "PHI",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -30575,7 +30575,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "number": 30,
-      "news_updated": 1795791326453
+      "news_updated": 1796145051601
     },
     "2085": {
       "full_name": "Kelcy Quarles",
@@ -31420,7 +31420,7 @@
       "fantasy_positions": [
         "LB"
       ],
-      "team": "NYJ",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -32706,7 +32706,7 @@
       "depth_chart_order": 3,
       "depth_chart_position": "LWR",
       "number": 13,
-      "news_updated": 1795488321644
+      "news_updated": 1796175054696
     },
     "8403": {
       "full_name": "Sterling Weatherford",
@@ -33272,7 +33272,7 @@
       ],
       "team": "BUF",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 30,
       "years_exp": 7,
@@ -33624,7 +33624,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "RDE",
       "number": 61,
-      "news_updated": 1776200102835
+      "news_updated": 1796158552831
     },
     "2940": {
       "full_name": "Des Lawrence",
@@ -34080,7 +34080,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "SWR",
       "number": 14,
-      "news_updated": 1795922136288
+      "news_updated": 1796123151030
     },
     "153": {
       "full_name": "Ahtyba Rubin",
@@ -34168,7 +34168,7 @@
       ],
       "team": "CLE",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 27,
       "years_exp": 6,
@@ -35214,7 +35214,7 @@
       "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "number": 45,
-      "news_updated": 1794877541307
+      "news_updated": 1796147451855
     },
     "12611": {
       "full_name": "Lathan Ransom",
@@ -35283,7 +35283,7 @@
       ],
       "team": "CHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 27,
       "years_exp": 4,
@@ -35328,7 +35328,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "SWR",
       "number": 80,
-      "news_updated": 1796055652028
+      "news_updated": 1796142951211
     },
     "14006": {
       "full_name": "Marcellus Marshall",
@@ -36000,7 +36000,7 @@
       ],
       "team": "DET",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 29,
       "years_exp": 6,
@@ -36019,7 +36019,7 @@
       ],
       "team": "DET",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 24,
       "years_exp": 2,
@@ -36273,7 +36273,7 @@
       "active": true,
       "age": 40,
       "years_exp": 18,
-      "depth_chart_order": 1,
+      "depth_chart_order": 3,
       "depth_chart_position": "QB",
       "number": 9,
       "news_updated": 1796055051754
@@ -36535,7 +36535,7 @@
       ],
       "team": "WAS",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 0,
@@ -37201,7 +37201,7 @@
       ],
       "team": "GB",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 27,
       "years_exp": 2,
@@ -37245,7 +37245,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "LOLB",
       "number": 31,
-      "news_updated": 1796084445799
+      "news_updated": 1796115649864
     },
     "11811": {
       "full_name": "Logan Lee",
@@ -37489,7 +37489,7 @@
       "status": "Active",
       "injury_status": null,
       "active": true,
-      "age": 22,
+      "age": 23,
       "years_exp": 1,
       "depth_chart_order": 1,
       "depth_chart_position": "FS",
@@ -37701,7 +37701,7 @@
       "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "number": 10,
-      "news_updated": 1793382313304
+      "news_updated": 1796235602717
     },
     "2713": {
       "full_name": "Josh Harper",
@@ -37870,7 +37870,7 @@
       "active": true,
       "age": 28,
       "years_exp": 4,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "LOLB",
       "number": 41,
       "news_updated": 1795491621856
@@ -38000,11 +38000,11 @@
       ],
       "team": "DAL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 27,
       "years_exp": 4,
-      "depth_chart_order": 4,
+      "depth_chart_order": 1,
       "depth_chart_position": "TE",
       "number": 87,
       "news_updated": 1796067051152
@@ -38191,14 +38191,14 @@
       ],
       "team": "SF",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "active": true,
       "age": 24,
       "years_exp": 1,
       "depth_chart_order": 2,
       "depth_chart_position": "LDT",
       "number": 90,
-      "news_updated": 1795307159635
+      "news_updated": 1796116850379
     },
     "1305": {
       "full_name": "Patrick DiMarco",
@@ -39666,7 +39666,7 @@
       ],
       "team": "GB",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 24,
       "years_exp": 0,
@@ -39740,7 +39740,7 @@
       ],
       "team": "NE",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 1,
@@ -39873,7 +39873,7 @@
       ],
       "team": "DEN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 28,
       "years_exp": 7,
@@ -40232,7 +40232,7 @@
       "fantasy_positions": null,
       "team": "CAR",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 0,
@@ -40312,7 +40312,7 @@
       "active": true,
       "age": 36,
       "years_exp": 13,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "TE",
       "number": 86,
       "news_updated": 1795842329783
@@ -40559,10 +40559,10 @@
       "active": true,
       "age": 28,
       "years_exp": 3,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "number": 38,
-      "news_updated": 1793487327623
+      "news_updated": 1796226059989
     },
     "5676": {
       "full_name": "Kyle Queiro",
@@ -40747,7 +40747,7 @@
       ],
       "team": "BUF",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 28,
       "years_exp": 6,
@@ -41132,10 +41132,10 @@
       "active": true,
       "age": 32,
       "years_exp": 10,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "LWR",
       "number": 11,
-      "news_updated": 1795393210789
+      "news_updated": 1796180155375
     },
     "3330": {
       "full_name": "Fahn Cooper",
@@ -41379,10 +41379,10 @@
       "active": true,
       "age": 24,
       "years_exp": 1,
-      "depth_chart_order": 3,
+      "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "number": 2,
-      "news_updated": 1796066151060
+      "news_updated": 1796139350770
     },
     "3996": {
       "full_name": "Matt Burke",
@@ -42132,11 +42132,11 @@
       ],
       "team": "PHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 27,
       "years_exp": 4,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "TE",
       "number": 81,
       "news_updated": 1793049611079
@@ -42611,10 +42611,10 @@
       "active": true,
       "age": 27,
       "years_exp": 5,
-      "depth_chart_order": 8,
+      "depth_chart_order": 7,
       "depth_chart_position": "RWR",
       "number": 6,
-      "news_updated": 1796085645975
+      "news_updated": 1796235602704
     },
     "13422": {
       "full_name": "Jaren Kanak",
@@ -43337,10 +43337,10 @@
       "active": true,
       "age": 27,
       "years_exp": 4,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "LWR",
       "number": 1,
-      "news_updated": 1795488921797
+      "news_updated": 1796178354863
     },
     "5177": {
       "full_name": "Aaron Davis",
@@ -43638,14 +43638,14 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 28,
       "years_exp": 6,
-      "depth_chart_order": 3,
+      "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "number": 10,
-      "news_updated": 1796088947859
+      "news_updated": 1796160653144
     },
     "8091": {
       "full_name": "J.T. Jones",
@@ -44036,14 +44036,14 @@
       ],
       "team": "CIN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 27,
       "years_exp": 6,
-      "depth_chart_order": 6,
+      "depth_chart_order": 2,
       "depth_chart_position": "RWR",
       "number": 5,
-      "news_updated": 1796088347784
+      "news_updated": 1796235301213
     },
     "2516": {
       "full_name": "Cody Wichmann",
@@ -45237,7 +45237,7 @@
       ],
       "team": "CAR",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 28,
       "years_exp": 5,
@@ -45444,7 +45444,7 @@
       ],
       "team": "MIA",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 32,
       "years_exp": 11,
@@ -45850,7 +45850,7 @@
       "years_exp": 0,
       "depth_chart_order": null,
       "depth_chart_position": null,
-      "number": 80,
+      "number": 45,
       "news_updated": 1795944040638
     },
     "12868": {
@@ -46079,7 +46079,7 @@
       "years_exp": 1,
       "depth_chart_order": null,
       "depth_chart_position": null,
-      "number": 17,
+      "number": 38,
       "news_updated": 1795942839659
     },
     "1167": {
@@ -46509,7 +46509,7 @@
       ],
       "team": "CHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 0,
@@ -46873,7 +46873,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "SS",
       "number": 3,
-      "news_updated": 1795575005010
+      "news_updated": 1796180455306
     },
     "7836": {
       "full_name": "Tony Fields II",
@@ -46946,7 +46946,7 @@
       "status": "Active",
       "injury_status": null,
       "active": true,
-      "age": 33,
+      "age": 34,
       "years_exp": 10,
       "depth_chart_order": null,
       "depth_chart_position": "LS",
@@ -47800,7 +47800,7 @@
       ],
       "team": "CHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 38,
       "years_exp": 14,
@@ -47874,16 +47874,16 @@
       "fantasy_positions": [
         "DB"
       ],
-      "team": null,
-      "status": "Inactive",
-      "injury_status": "Questionable",
+      "team": "JAX",
+      "status": "Active",
+      "injury_status": null,
       "active": true,
-      "age": 27,
+      "age": 28,
       "years_exp": 5,
       "depth_chart_order": null,
       "depth_chart_position": null,
       "number": 32,
-      "news_updated": 1781626825358
+      "news_updated": 1796159753282
     },
     "3993": {
       "full_name": "Pep Hamilton",
@@ -47988,14 +47988,14 @@
       ],
       "team": "SF",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "active": true,
       "age": 32,
       "years_exp": 10,
       "depth_chart_order": 1,
       "depth_chart_position": "RDT",
       "number": 99,
-      "news_updated": 1795994144129
+      "news_updated": 1796149552016
     },
     "11803": {
       "full_name": "Dylan McMahon",
@@ -48356,7 +48356,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "RWR",
       "number": 10,
-      "news_updated": 1795742721496
+      "news_updated": 1796159752835
     },
     "80": {
       "full_name": "Ed Reed",
@@ -49394,7 +49394,7 @@
       ],
       "team": "ARI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 25,
       "years_exp": 0,
@@ -49667,7 +49667,7 @@
       "active": true,
       "age": 23,
       "years_exp": 0,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "TE",
       "number": 87,
       "news_updated": 1795842629604
@@ -49689,7 +49689,7 @@
       "depth_chart_order": 7,
       "depth_chart_position": "LWR",
       "number": 11,
-      "news_updated": 1796076646453
+      "news_updated": 1796149853412
     },
     "8392": {
       "full_name": "Nick Cross",
@@ -49708,7 +49708,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "NB",
       "number": 25,
-      "news_updated": 1794625220621
+      "news_updated": 1796146851634
     },
     "6560": {
       "full_name": "Koda Martin",
@@ -49896,7 +49896,7 @@
       "active": true,
       "age": 30,
       "years_exp": 9,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "RB",
       "number": 26,
       "news_updated": 1793816737972
@@ -50630,7 +50630,7 @@
       "active": true,
       "age": 33,
       "years_exp": 12,
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "depth_chart_position": "LWR",
       "number": 17,
       "news_updated": 1795888834814
@@ -50652,7 +50652,7 @@
       "depth_chart_order": null,
       "depth_chart_position": null,
       "number": 8,
-      "news_updated": 1795971641742
+      "news_updated": 1796222159376
     },
     "13578": {
       "full_name": "Miles Scott",
@@ -50709,7 +50709,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "SWR",
       "number": 19,
-      "news_updated": 1796081445333
+      "news_updated": 1796166053525
     },
     "476": {
       "full_name": "Rashad Johnson",
@@ -51102,14 +51102,14 @@
       ],
       "team": "JAX",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 25,
       "years_exp": 3,
       "depth_chart_order": 1,
       "depth_chart_position": "TE",
       "number": 85,
-      "news_updated": 1796022948290
+      "news_updated": 1796230260516
     },
     "652": {
       "full_name": "Dwight Lowery",
@@ -51156,15 +51156,15 @@
         "QB"
       ],
       "team": "NO",
-      "status": "Active",
-      "injury_status": "Questionable",
+      "status": "Inactive",
+      "injury_status": "Out",
       "active": true,
       "age": 27,
       "years_exp": 1,
-      "depth_chart_order": 1,
+      "depth_chart_order": 3,
       "depth_chart_position": "QB",
       "number": 6,
-      "news_updated": 1796088947874
+      "news_updated": 1796233800651
     },
     "2006": {
       "full_name": "Matt Paradis",
@@ -51468,7 +51468,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "K",
       "number": 4,
-      "news_updated": 1795480820130
+      "news_updated": 1796176854837
     },
     "13667": {
       "full_name": "Marcus Burke",
@@ -51751,7 +51751,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "number": 6,
-      "news_updated": 1795919736174
+      "news_updated": 1796156752506
     },
     "4532": {
       "full_name": "Sojourn Shelton",
@@ -52813,10 +52813,10 @@
       "active": true,
       "age": 26,
       "years_exp": 0,
-      "depth_chart_order": 2,
+      "depth_chart_order": 4,
       "depth_chart_position": "SWR",
       "number": 81,
-      "news_updated": 1796092847059
+      "news_updated": 1796182855114
     },
     "4232": {
       "full_name": "Matthew Dayes",
@@ -53359,7 +53359,7 @@
       ],
       "team": "DET",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "active": true,
       "age": 25,
       "years_exp": 1,
@@ -53587,12 +53587,12 @@
       ],
       "team": "ARI",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "active": true,
       "age": 24,
       "years_exp": 2,
-      "depth_chart_order": 2,
-      "depth_chart_position": "RCB",
+      "depth_chart_order": null,
+      "depth_chart_position": "DB",
       "number": 16,
       "news_updated": 1795996544439
     },
@@ -53899,7 +53899,7 @@
       "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "number": 44,
-      "news_updated": 1795408812629
+      "news_updated": 1796175954696
     },
     "7607": {
       "full_name": "Michael Carter",
@@ -53949,14 +53949,14 @@
       ],
       "team": "GB",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 27,
       "years_exp": 4,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "LWR",
       "number": 9,
-      "news_updated": 1796076645089
+      "news_updated": 1796234403012
     },
     "7253": {
       "full_name": "Ron'Dell Carter",
@@ -54350,7 +54350,7 @@
       ],
       "team": "PIT",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 29,
       "years_exp": 6,
@@ -54792,7 +54792,7 @@
       "depth_chart_order": 3,
       "depth_chart_position": "RWR",
       "number": 9,
-      "news_updated": 1796052951441
+      "news_updated": 1796102747333
     },
     "968": {
       "full_name": "Greg Salas",
@@ -56007,7 +56007,7 @@
       "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "number": 34,
-      "news_updated": null
+      "news_updated": 1796146851633
     },
     "7906": {
       "full_name": "Mike Brown",
@@ -56305,7 +56305,7 @@
       ],
       "team": "JAX",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 0,
@@ -56666,11 +56666,11 @@
       ],
       "team": "ARI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 24,
       "years_exp": 0,
-      "depth_chart_order": 4,
+      "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "number": 19,
       "news_updated": 1796076645090
@@ -57544,14 +57544,14 @@
       ],
       "team": "LAR",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 33,
       "years_exp": 10,
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "depth_chart_position": "TE",
       "number": 89,
-      "news_updated": 1796093747943
+      "news_updated": 1796156152577
     },
     "2131": {
       "full_name": "Larry Webster",
@@ -58344,7 +58344,7 @@
       "active": true,
       "age": 26,
       "years_exp": 2,
-      "depth_chart_order": 9,
+      "depth_chart_order": 10,
       "depth_chart_position": null,
       "number": 1,
       "news_updated": 1791081638912
@@ -58366,7 +58366,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "LWR",
       "number": 2,
-      "news_updated": 1795921536359
+      "news_updated": 1796122851286
     },
     "7605": {
       "full_name": "Kyle Trask",
@@ -59327,7 +59327,7 @@
       ],
       "team": "CAR",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 27,
       "years_exp": 5,
@@ -59751,7 +59751,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "number": 9,
-      "news_updated": 1795894233981
+      "news_updated": 1796120450646
     },
     "12598": {
       "full_name": "Jonah Savaiinaea",
@@ -60094,7 +60094,7 @@
       "depth_chart_order": 3,
       "depth_chart_position": "ROLB",
       "number": 48,
-      "news_updated": 1796083845621
+      "news_updated": 1796116850415
     },
     "6889": {
       "full_name": "Colton McKivitz",
@@ -60926,7 +60926,7 @@
       ],
       "team": "MIN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 27,
       "years_exp": 5,
@@ -60964,11 +60964,11 @@
       ],
       "team": "WAS",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 25,
       "years_exp": 2,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "SWR",
       "number": 11,
       "news_updated": 1796085645963
@@ -61923,7 +61923,7 @@
       "active": true,
       "age": 25,
       "years_exp": 2,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "SWR",
       "number": 14,
       "news_updated": 1796049050661
@@ -62056,7 +62056,7 @@
       "active": true,
       "age": 25,
       "years_exp": 1,
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "depth_chart_position": "TE",
       "number": 84,
       "news_updated": 1795734319556
@@ -62221,14 +62221,14 @@
       "fantasy_positions": null,
       "team": null,
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "active": true,
       "age": 26,
       "years_exp": 2,
       "depth_chart_order": null,
       "depth_chart_position": null,
       "number": 76,
-      "news_updated": 1778803836132
+      "news_updated": 1796165753623
     },
     "8137": {
       "full_name": "George Pickens",
@@ -62247,7 +62247,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "RWR",
       "number": 3,
-      "news_updated": 1795792526371
+      "news_updated": 1796223959981
     },
     "800": {
       "full_name": "Aaron Williams",
@@ -62909,10 +62909,10 @@
       "active": true,
       "age": 26,
       "years_exp": 4,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "RWR",
       "number": 13,
-      "news_updated": 1796095248332
+      "news_updated": 1796161555347
     },
     "8683": {
       "full_name": "Joey Blount",
@@ -63026,7 +63026,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "TE",
       "number": 82,
-      "news_updated": 1795892433801
+      "news_updated": 1796174754558
     },
     "8656": {
       "full_name": "Tyshaun James",
@@ -63197,7 +63197,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "TE",
       "number": 85,
-      "news_updated": 1795703417575
+      "news_updated": 1796230560317
     },
     "838": {
       "full_name": "Phillip Taylor",
@@ -63252,10 +63252,10 @@
       "active": true,
       "age": 27,
       "years_exp": 3,
-      "depth_chart_order": null,
-      "depth_chart_position": null,
+      "depth_chart_order": 3,
+      "depth_chart_position": "QB",
       "number": 13,
-      "news_updated": 1794100813826
+      "news_updated": 1796163953707
     },
     "2574": {
       "full_name": "Duplicate Player",
@@ -63325,11 +63325,11 @@
       ],
       "team": "NYG",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 25,
       "years_exp": 2,
-      "depth_chart_order": 4,
+      "depth_chart_order": 2,
       "depth_chart_position": "TE",
       "number": 84,
       "news_updated": 1795971041764
@@ -63389,7 +63389,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "LDT",
       "number": 92,
-      "news_updated": 1786085712142
+      "news_updated": 1796149852037
     },
     "11270": {
       "full_name": "Hassan Hall",
@@ -63515,7 +63515,7 @@
       ],
       "team": "ATL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 23,
       "years_exp": 1,
@@ -64315,11 +64315,11 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 24,
       "years_exp": 3,
-      "depth_chart_order": 5,
+      "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "number": 34,
       "news_updated": 1795819229034
@@ -64430,7 +64430,7 @@
       ],
       "team": "PHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 28,
       "years_exp": 6,
@@ -64453,10 +64453,10 @@
       "active": true,
       "age": 22,
       "years_exp": 0,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "LWR",
       "number": 18,
-      "news_updated": 1796093147720
+      "news_updated": 1796157652736
     },
     "13560": {
       "full_name": "Uar Bernard",
@@ -64529,7 +64529,7 @@
       "active": true,
       "age": 29,
       "years_exp": 5,
-      "depth_chart_order": 3,
+      "depth_chart_order": 5,
       "depth_chart_position": "LWR",
       "number": 19,
       "news_updated": 1794789633131
@@ -64657,7 +64657,7 @@
       ],
       "team": "CAR",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 30,
       "years_exp": 7,
@@ -64809,7 +64809,7 @@
       ],
       "team": "SEA",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 33,
       "years_exp": 10,
@@ -64904,7 +64904,7 @@
       ],
       "team": "WAS",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 28,
       "years_exp": 6,
@@ -64980,7 +64980,7 @@
       ],
       "team": "HOU",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 2,
@@ -65006,7 +65006,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "TE",
       "number": 87,
-      "news_updated": 1795456517388
+      "news_updated": 1796144151492
     },
     "736": {
       "full_name": "Joique Bell",
@@ -65345,7 +65345,7 @@
       "active": true,
       "age": 26,
       "years_exp": 4,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "number": 28,
       "news_updated": 1796048450966
@@ -65669,10 +65669,10 @@
       "active": true,
       "age": 26,
       "years_exp": 2,
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "depth_chart_position": "RB",
       "number": 24,
-      "news_updated": 1795707017988
+      "news_updated": 1796226960204
     },
     "1644": {
       "full_name": "Jeff Tuel",
@@ -66005,7 +66005,7 @@
       ],
       "team": "DEN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 28,
       "years_exp": 7,
@@ -66050,7 +66050,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "LILB",
       "number": 0,
-      "news_updated": 1796088946267
+      "news_updated": 1796115950445
     },
     "8252": {
       "full_name": "Travell Harris",
@@ -66352,10 +66352,10 @@
       "active": true,
       "age": 23,
       "years_exp": 1,
-      "depth_chart_order": 1,
+      "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "number": 26,
-      "news_updated": 1795703417586
+      "news_updated": 1796140550820
     },
     "12585": {
       "full_name": "James Pearce Jr.",
@@ -67374,7 +67374,7 @@
       "fantasy_positions": [
         "RB"
       ],
-      "team": null,
+      "team": "DEN",
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -67383,7 +67383,7 @@
       "depth_chart_order": null,
       "depth_chart_position": null,
       "number": 25,
-      "news_updated": 1795914935877
+      "news_updated": 1796162453239
     },
     "6465": {
       "full_name": "Thomas Ives",
@@ -68289,7 +68289,7 @@
       ],
       "team": "CAR",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 25,
       "years_exp": 0,
@@ -68346,7 +68346,7 @@
       ],
       "team": "TB",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 31,
       "years_exp": 7,
@@ -68420,16 +68420,16 @@
       "fantasy_positions": [
         "DB"
       ],
-      "team": "CHI",
+      "team": null,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 30,
       "years_exp": 8,
-      "depth_chart_order": 3,
-      "depth_chart_position": "NB",
+      "depth_chart_order": null,
+      "depth_chart_position": null,
       "number": 16,
-      "news_updated": 1795591206710
+      "news_updated": 1796165753625
     },
     "6361": {
       "full_name": "Raphael Leonard",
@@ -69030,7 +69030,7 @@
       ],
       "team": "ARI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 27,
       "years_exp": 3,
@@ -69851,7 +69851,7 @@
       "active": true,
       "age": 25,
       "years_exp": 1,
-      "depth_chart_order": 6,
+      "depth_chart_order": 7,
       "depth_chart_position": "RB",
       "number": 12,
       "news_updated": 1796053549731
@@ -70644,15 +70644,15 @@
         "DB"
       ],
       "team": "DAL",
-      "status": "Inactive",
-      "injury_status": "IR",
+      "status": "Active",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 0,
       "depth_chart_order": 3,
       "depth_chart_position": "LCB",
       "number": 29,
-      "news_updated": 1795663213078
+      "news_updated": 1796159753292
     },
     "7998": {
       "full_name": "Riley Cole",
@@ -70721,7 +70721,7 @@
       ],
       "team": "ARI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 26,
       "years_exp": 3,
@@ -71736,7 +71736,7 @@
       "depth_chart_order": 3,
       "depth_chart_position": "SWR",
       "number": 83,
-      "news_updated": 1795708817022
+      "news_updated": 1796179854814
     },
     "13680": {
       "full_name": "Bishop Fitzgerald",
@@ -71746,7 +71746,7 @@
       "fantasy_positions": [
         "DB"
       ],
-      "team": "TEN",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -72052,7 +72052,7 @@
       ],
       "team": "KC",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Out",
       "active": true,
       "age": 27,
       "years_exp": 5,
@@ -72166,11 +72166,11 @@
       ],
       "team": "PIT",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 0,
-      "depth_chart_order": 6,
+      "depth_chart_order": 5,
       "depth_chart_position": "RB",
       "number": 29,
       "news_updated": 1792339556440
@@ -72602,7 +72602,7 @@
       ],
       "team": "PIT",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 29,
       "years_exp": 7,
@@ -72811,16 +72811,16 @@
       "fantasy_positions": [
         "DL"
       ],
-      "team": "TB",
+      "team": null,
       "status": "Inactive",
-      "injury_status": "IR",
+      "injury_status": "Questionable",
       "active": true,
       "age": 27,
       "years_exp": 2,
       "depth_chart_order": null,
-      "depth_chart_position": "LB",
+      "depth_chart_position": null,
       "number": 59,
-      "news_updated": 1788234916167
+      "news_updated": 1796166353579
     },
     "3243": {
       "full_name": "KeiVarae Russell",
@@ -72969,7 +72969,7 @@
       "active": true,
       "age": 25,
       "years_exp": 0,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "number": 20,
       "news_updated": 1795809028142
@@ -73422,7 +73422,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "SS",
       "number": 3,
-      "news_updated": 1796087746187
+      "news_updated": 1796157052781
     },
     "8253": {
       "full_name": "Deven Thompkins",
@@ -74347,16 +74347,16 @@
       "fantasy_positions": [
         "LB"
       ],
-      "team": null,
+      "team": "DET",
       "status": "Active",
       "injury_status": null,
       "active": true,
-      "age": 35,
+      "age": 36,
       "years_exp": 14,
       "depth_chart_order": null,
       "depth_chart_position": null,
       "number": 54,
-      "news_updated": 1768246536608
+      "news_updated": 1796235602691
     },
     "5346": {
       "full_name": "Zaire Franklin",
@@ -74368,7 +74368,7 @@
       ],
       "team": "GB",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 30,
       "years_exp": 8,
@@ -75245,7 +75245,7 @@
       ],
       "team": "PHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 24,
       "years_exp": 0,
@@ -75516,7 +75516,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "TE",
       "number": 82,
-      "news_updated": 1795570503711
+      "news_updated": 1796180155349
     },
     "1038": {
       "full_name": "Chandler Jones",
@@ -75936,7 +75936,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "number": 1,
-      "news_updated": 1796021748312
+      "news_updated": 1796135450459
     },
     "7687": {
       "full_name": "Nahshon Wright",
@@ -76371,7 +76371,7 @@
       "active": true,
       "age": 23,
       "years_exp": 1,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "RWR",
       "number": 13,
       "news_updated": 1796094647698
@@ -77087,16 +77087,16 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": "ARI",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
       "age": 29,
       "years_exp": 6,
-      "depth_chart_order": 5,
-      "depth_chart_position": "SWR",
+      "depth_chart_order": null,
+      "depth_chart_position": null,
       "number": 81,
-      "news_updated": 1795490421596
+      "news_updated": 1796161555313
     },
     "14071": {
       "full_name": "Grant Finley",
@@ -77264,7 +77264,7 @@
       "active": true,
       "age": 25,
       "years_exp": 3,
-      "depth_chart_order": 7,
+      "depth_chart_order": 8,
       "depth_chart_position": null,
       "number": 12,
       "news_updated": 1795877132503
@@ -77628,7 +77628,7 @@
       "depth_chart_order": 3,
       "depth_chart_position": "SWR",
       "number": 80,
-      "news_updated": 1795995644467
+      "news_updated": 1796138750716
     },
     "12177": {
       "full_name": "Michael Bertoia",
@@ -78547,7 +78547,7 @@
       "last_name": "Hartwig",
       "position": "C",
       "fantasy_positions": null,
-      "team": "ATL",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -79103,10 +79103,10 @@
       "active": true,
       "age": 24,
       "years_exp": 2,
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "depth_chart_position": "SWR",
       "number": 11,
-      "news_updated": 1796018746545
+      "news_updated": 1796234403038
     },
     "13465": {
       "full_name": "Markel Bell",
@@ -79715,7 +79715,7 @@
       "years_exp": 5,
       "depth_chart_order": 4,
       "depth_chart_position": "TE",
-      "number": 83,
+      "number": 43,
       "news_updated": 1795913436103
     },
     "669": {
@@ -79905,7 +79905,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "LCB",
       "number": 23,
-      "news_updated": 1773078632616
+      "news_updated": 1796158253125
     },
     "4619": {
       "full_name": "Dee Virgin",
@@ -79974,7 +79974,7 @@
       ],
       "team": "NE",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 24,
       "years_exp": 1,
@@ -80248,7 +80248,7 @@
       "depth_chart_order": 11,
       "depth_chart_position": "SWR",
       "number": 7,
-      "news_updated": 1795639510057
+      "news_updated": 1796138150609
     },
     "13241": {
       "full_name": "D.K. Kaufman",
@@ -80892,7 +80892,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "TE",
       "number": 80,
-      "news_updated": 1795902935250
+      "news_updated": 1796121050853
     },
     "4168": {
       "full_name": "Grover Stewart",
@@ -80980,14 +80980,14 @@
       ],
       "team": "TEN",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "active": true,
       "age": 24,
       "years_exp": 1,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "SWR",
       "number": 17,
-      "news_updated": 1796056850105
+      "news_updated": 1796235002705
     },
     "2622": {
       "full_name": "Warren Herring",
@@ -81082,7 +81082,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "LCB",
       "number": 0,
-      "news_updated": 1795996244306
+      "news_updated": 1796116850404
     },
     "1113": {
       "full_name": "Bryan Anger",
@@ -81481,7 +81481,7 @@
       "years_exp": 0,
       "depth_chart_order": 3,
       "depth_chart_position": "LCB",
-      "number": 27,
+      "number": 46,
       "news_updated": 1795643412036
     },
     "11965": {
@@ -82126,7 +82126,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "ROLB",
       "number": 95,
-      "news_updated": 1796093747917
+      "news_updated": 1796157054909
     },
     "6725": {
       "full_name": "Rishard Cook",
@@ -84711,7 +84711,7 @@
       "active": true,
       "age": 27,
       "years_exp": 4,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "TE",
       "number": 84,
       "news_updated": 1795454717089
@@ -86443,7 +86443,7 @@
       "depth_chart_order": null,
       "depth_chart_position": null,
       "number": 6,
-      "news_updated": 1796085946177
+      "news_updated": 1796116850432
     },
     "3392": {
       "full_name": "Daniel Lasco",
@@ -86803,7 +86803,7 @@
       "active": true,
       "age": 24,
       "years_exp": 1,
-      "depth_chart_order": 9,
+      "depth_chart_order": 8,
       "depth_chart_position": null,
       "number": 83,
       "news_updated": 1792630252992
@@ -86949,7 +86949,7 @@
       ],
       "team": "DAL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 33,
       "years_exp": 10,
@@ -87470,7 +87470,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "RWR",
       "number": 1,
-      "news_updated": 1796092847039
+      "news_updated": 1796190055898
     },
     "452": {
       "full_name": "Bradley Fletcher",
@@ -88489,16 +88489,16 @@
         "DL",
         "LB"
       ],
-      "team": "DAL",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
       "age": 37,
       "years_exp": 15,
-      "depth_chart_order": 2,
-      "depth_chart_position": "LOLB",
+      "depth_chart_order": null,
+      "depth_chart_position": null,
       "number": 40,
-      "news_updated": 1787010637578
+      "news_updated": 1796160352842
     },
     "7616": {
       "full_name": "Kai Locksley",
@@ -89143,10 +89143,10 @@
       "active": true,
       "age": 25,
       "years_exp": 2,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "QB",
       "number": 15,
-      "news_updated": 1796078745426
+      "news_updated": 1796116250506
     },
     "7754": {
       "full_name": "Marquiss Spencer",
@@ -90510,7 +90510,7 @@
       ],
       "team": "DET",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 31,
       "years_exp": 9,
@@ -91583,7 +91583,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "LWR",
       "number": 83,
-      "news_updated": 1796080545496
+      "news_updated": 1796184955360
     },
     "6467": {
       "full_name": "Jonathan Harris",
@@ -91809,7 +91809,7 @@
       "active": true,
       "age": 34,
       "years_exp": 11,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "TE",
       "number": 85,
       "news_updated": 1795623608507
@@ -92309,7 +92309,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "LCB",
       "number": 24,
-      "news_updated": 1795047655916
+      "news_updated": 1796184055642
     },
     "5903": {
       "full_name": "Will Grier",
@@ -93447,7 +93447,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "RCB",
       "number": 29,
-      "news_updated": 1789711236439
+      "news_updated": 1796181655237
     },
     "3148": {
       "full_name": "Anthony Dable",
@@ -93772,7 +93772,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "number": 18,
-      "news_updated": 1795998945578
+      "news_updated": 1796140851064
     },
     "11057": {
       "full_name": "Duplicate Player",
@@ -94390,10 +94390,10 @@
       "active": true,
       "age": 29,
       "years_exp": 7,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "SWR",
       "number": 14,
-      "news_updated": 1796097047635
+      "news_updated": 1796142351145
     },
     "4879": {
       "full_name": "Francis Owusu",
@@ -95741,7 +95741,7 @@
       "status": "Active",
       "injury_status": null,
       "active": true,
-      "age": 22,
+      "age": 23,
       "years_exp": 1,
       "depth_chart_order": 1,
       "depth_chart_position": "RB",
@@ -95796,7 +95796,7 @@
       ],
       "team": "DAL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 25,
       "years_exp": 3,
@@ -95898,7 +95898,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "RCB",
       "number": 21,
-      "news_updated": 1785992444548
+      "news_updated": 1796152252391
     },
     "4859": {
       "full_name": "Ahmad Thomas",
@@ -96278,7 +96278,7 @@
       "depth_chart_order": 3,
       "depth_chart_position": "TE",
       "number": 84,
-      "news_updated": 1795892433800
+      "news_updated": 1796173854399
     },
     "8428": {
       "full_name": "Zander Horvath",
@@ -96541,10 +96541,10 @@
       "active": true,
       "age": 27,
       "years_exp": 3,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "number": 24,
-      "news_updated": 1796022647893
+      "news_updated": 1796229360283
     },
     "10933": {
       "full_name": "DeMarvion Overshown",
@@ -96708,11 +96708,11 @@
       ],
       "team": "NO",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 22,
       "years_exp": 0,
-      "depth_chart_order": 6,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "number": 43,
       "news_updated": 1795971641571
@@ -97067,7 +97067,7 @@
       ],
       "team": "DAL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 29,
       "years_exp": 7,
@@ -97151,7 +97151,7 @@
       "depth_chart_order": 3,
       "depth_chart_position": "LDE",
       "number": 61,
-      "news_updated": 1796088346349
+      "news_updated": 1796115649840
     },
     "2945": {
       "full_name": "Lee Ward",
@@ -97294,7 +97294,7 @@
       ],
       "team": "PHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 31,
       "years_exp": 8,
@@ -98470,15 +98470,15 @@
       "fantasy_positions": [
         "DL"
       ],
-      "team": null,
+      "team": "PIT",
       "status": "Active",
       "injury_status": null,
       "active": true,
-      "age": 23,
+      "age": 24,
       "years_exp": 1,
       "depth_chart_order": null,
       "depth_chart_position": null,
-      "number": 58,
+      "number": 98,
       "news_updated": 1793856042153
     },
     "8768": {
@@ -98565,7 +98565,7 @@
       "fantasy_positions": [
         "OL"
       ],
-      "team": "NYJ",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -99453,7 +99453,7 @@
       ],
       "team": "TEN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 25,
       "years_exp": 4,
@@ -100289,7 +100289,7 @@
       ],
       "team": "NYG",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 25,
       "years_exp": 2,
@@ -100591,7 +100591,7 @@
       ],
       "team": "MIA",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "active": true,
       "age": 22,
       "years_exp": 1,
@@ -100674,7 +100674,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "SS",
       "number": 8,
-      "news_updated": 1794625220641
+      "news_updated": 1796182555309
     },
     "575": {
       "full_name": "Barry Church",
@@ -100915,7 +100915,7 @@
       ],
       "team": "BUF",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 0,
@@ -101183,10 +101183,10 @@
       "active": true,
       "age": 27,
       "years_exp": 4,
-      "depth_chart_order": null,
-      "depth_chart_position": null,
+      "depth_chart_order": 4,
+      "depth_chart_position": "NT",
       "number": 93,
-      "news_updated": 1773115236224
+      "news_updated": 1796148951942
     },
     "2541": {
       "full_name": "Dexter McDonald",
@@ -102280,7 +102280,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "RILB",
       "number": 33,
-      "news_updated": 1795574404456
+      "news_updated": 1796143851684
     },
     "13100": {
       "full_name": "Eli Wilson",
@@ -103024,7 +103024,7 @@
       "depth_chart_order": 5,
       "depth_chart_position": "RB",
       "number": 29,
-      "news_updated": 1796088347825
+      "news_updated": 1796165453359
     },
     "5345": {
       "full_name": "Matthew Adams",
@@ -103110,7 +103110,7 @@
       ],
       "team": "MIN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 25,
       "years_exp": 1,
@@ -103336,7 +103336,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": null,
+      "team": "TEN",
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -103344,8 +103344,8 @@
       "years_exp": 6,
       "depth_chart_order": null,
       "depth_chart_position": null,
-      "number": 37,
-      "news_updated": 1794965447952
+      "number": 13,
+      "news_updated": 1796157352683
     },
     "7410": {
       "full_name": "David Bada",
@@ -103583,9 +103583,9 @@
       "fantasy_positions": [
         "K"
       ],
-      "team": "TEN",
+      "team": null,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 30,
       "years_exp": 7,
@@ -104429,7 +104429,7 @@
       "depth_chart_order": null,
       "depth_chart_position": null,
       "number": 42,
-      "news_updated": 1788025247902
+      "news_updated": 1796115649896
     },
     "6685": {
       "full_name": "Jalen Greene",
@@ -105112,7 +105112,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "number": 9,
-      "news_updated": 1796064350725
+      "news_updated": 1796143551320
     },
     "1454": {
       "full_name": "Montee Ball",
@@ -107450,7 +107450,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "LDE",
       "number": 57,
-      "news_updated": 1773332743061
+      "news_updated": 1796183155428
     },
     "12216": {
       "full_name": "Steven Jones",
@@ -108028,7 +108028,7 @@
       ],
       "team": "SEA",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 28,
       "years_exp": 4,
@@ -108893,7 +108893,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "RCB",
       "number": 12,
-      "news_updated": 1796099446956
+      "news_updated": 1796231400375
     },
     "2918": {
       "full_name": "Demetrius Wilson",
@@ -108988,7 +108988,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "number": 16,
-      "news_updated": 1796051450886
+      "news_updated": 1796161553104
     },
     "6300": {
       "full_name": "Cortez Broughton",
@@ -110200,14 +110200,14 @@
       ],
       "team": "JAX",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 23,
       "years_exp": 1,
-      "depth_chart_order": 4,
+      "depth_chart_order": 1,
       "depth_chart_position": "RB",
       "number": 33,
-      "news_updated": 1795974041799
+      "news_updated": 1796235602666
     },
     "3585": {
       "full_name": "Isiah Cage",
@@ -110578,16 +110578,16 @@
       "fantasy_positions": [
         "RB"
       ],
-      "team": "PHI",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
       "age": 22,
       "years_exp": 1,
-      "depth_chart_order": 3,
-      "depth_chart_position": "RB",
+      "depth_chart_order": null,
+      "depth_chart_position": null,
       "number": 30,
-      "news_updated": 1795842029728
+      "news_updated": 1796164554938
     },
     "7659": {
       "full_name": "Tre'von Moehrig",
@@ -111209,7 +111209,7 @@
       "depth_chart_order": 6,
       "depth_chart_position": "SWR",
       "number": 82,
-      "news_updated": 1796086246122
+      "news_updated": 1796115950470
     },
     "2238": {
       "full_name": "John Brown",
@@ -111685,7 +111685,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "RILB",
       "number": 0,
-      "news_updated": 1795496722492
+      "news_updated": 1796148652018
     },
     "8606": {
       "full_name": "Jamir Johnson",
@@ -111986,7 +111986,7 @@
       "depth_chart_order": null,
       "depth_chart_position": null,
       "number": 36,
-      "news_updated": 1790811630664
+      "news_updated": 1796160353153
     },
     "3705": {
       "full_name": "Jeremiah McKinnon",
@@ -113392,7 +113392,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "MLB",
       "number": 10,
-      "news_updated": 1795495522055
+      "news_updated": 1796157352682
     },
     "7101": {
       "full_name": "Rodney Smith",
@@ -113427,7 +113427,7 @@
       "active": true,
       "age": 24,
       "years_exp": 1,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "TE",
       "number": 86,
       "news_updated": 1796097947630
@@ -113774,7 +113774,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "number": 5,
-      "news_updated": 1795999545412
+      "news_updated": 1796137550664
     },
     "11071": {
       "full_name": "Mason Brooks",
@@ -113870,7 +113870,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "number": 9,
-      "news_updated": 1796088347798
+      "news_updated": 1796235301211
     },
     "1274": {
       "full_name": "Gerell Robinson",
@@ -114745,7 +114745,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "LILB",
       "number": 45,
-      "news_updated": 1795825828237
+      "news_updated": 1796183455371
     },
     "2522": {
       "full_name": "Deon Simon",
@@ -115218,7 +115218,7 @@
       "active": true,
       "age": 23,
       "years_exp": 1,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "LWR",
       "number": 5,
       "news_updated": 1796096146666
@@ -115918,7 +115918,7 @@
       ],
       "team": "SF",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 0,
@@ -117334,7 +117334,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "ROLB",
       "number": 1,
-      "news_updated": 1795651212325
+      "news_updated": 1796150752009
     },
     "11777": {
       "full_name": "Jaylon Carlies",
@@ -117555,15 +117555,15 @@
         "DB"
       ],
       "team": "MIA",
-      "status": "Active",
-      "injury_status": "Questionable",
+      "status": "Inactive",
+      "injury_status": "IR",
       "active": true,
       "age": 29,
       "years_exp": 8,
       "depth_chart_order": 2,
       "depth_chart_position": "LOLB",
       "number": 56,
-      "news_updated": 1795986943336
+      "news_updated": 1796161253329
     },
     "3617": {
       "full_name": "Dominique Tovell",
@@ -117906,7 +117906,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "SWR",
       "number": 10,
-      "news_updated": 1796091347524
+      "news_updated": 1796139950905
     },
     "3688": {
       "full_name": "Tra Carson",
@@ -118017,7 +118017,7 @@
       "active": true,
       "age": 26,
       "years_exp": 5,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "QB",
       "number": 5,
       "news_updated": 1791935733816
@@ -118584,7 +118584,7 @@
       ],
       "team": "HOU",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 32,
       "years_exp": 11,
@@ -118964,7 +118964,7 @@
       ],
       "team": "HOU",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 26,
       "years_exp": 5,
@@ -119285,7 +119285,7 @@
       "fantasy_positions": [
         "LB"
       ],
-      "team": null,
+      "team": "ARI",
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -119293,7 +119293,7 @@
       "years_exp": 2,
       "depth_chart_order": null,
       "depth_chart_position": null,
-      "number": 41,
+      "number": 92,
       "news_updated": null
     },
     "4568": {
@@ -119693,7 +119693,7 @@
       "depth_chart_order": 3,
       "depth_chart_position": "LOLB",
       "number": 97,
-      "news_updated": null
+      "news_updated": 1796148352078
     },
     "5518": {
       "full_name": "Elijah Battle",
@@ -119823,7 +119823,7 @@
       "active": true,
       "age": 24,
       "years_exp": 0,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "TE",
       "number": 83,
       "news_updated": 1794843936819
@@ -120423,7 +120423,7 @@
       ],
       "team": "MIN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 28,
       "years_exp": 4,
@@ -120442,7 +120442,7 @@
       ],
       "team": "NE",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 25,
       "years_exp": 2,
@@ -120537,7 +120537,7 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 26,
       "years_exp": 3,
@@ -120596,7 +120596,7 @@
       ],
       "team": "BUF",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 26,
       "years_exp": 4,
@@ -121835,7 +121835,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "RWR",
       "number": 1,
-      "news_updated": 1795745121854
+      "news_updated": 1796229960254
     },
     "1318": {
       "full_name": "Austin Pasztor",
@@ -123159,7 +123159,7 @@
       ],
       "team": "SF",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 28,
       "years_exp": 6,
@@ -123220,7 +123220,7 @@
       "active": true,
       "age": 24,
       "years_exp": 2,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "LWR",
       "number": 18,
       "news_updated": 1796057150037
@@ -123299,7 +123299,7 @@
       "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "number": 45,
-      "news_updated": 1780615237009
+      "news_updated": 1796147751740
     },
     "4645": {
       "full_name": "Evan Schwan",
@@ -123445,7 +123445,7 @@
       ],
       "team": "JAX",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 31,
       "years_exp": 8,
@@ -123521,14 +123521,14 @@
       ],
       "team": "NYG",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "active": true,
       "age": 32,
       "years_exp": 11,
       "depth_chart_order": 2,
       "depth_chart_position": "QB",
       "number": 19,
-      "news_updated": 1795019752821
+      "news_updated": 1796227860177
     },
     "8675": {
       "full_name": "Derek Schweiger",
@@ -123602,7 +123602,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "LCB",
       "number": 27,
-      "news_updated": 1793554535162
+      "news_updated": 1796148652016
     },
     "3502": {
       "full_name": "Romeo Okwara",
@@ -123994,7 +123994,7 @@
       "fantasy_positions": [
         "LB"
       ],
-      "team": "GB",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -124633,7 +124633,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "ROLB",
       "number": 57,
-      "news_updated": 1796082345805
+      "news_updated": 1796114750192
     },
     "4381": {
       "full_name": "Taysom Hill",
@@ -125118,7 +125118,7 @@
       "fantasy_positions": [
         "OL"
       ],
-      "team": null,
+      "team": "JAX",
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -125347,7 +125347,7 @@
       ],
       "team": "NYG",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 35,
       "years_exp": 12,
@@ -125427,7 +125427,7 @@
       "active": true,
       "age": 23,
       "years_exp": 0,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "SWR",
       "number": 19,
       "news_updated": 1796052649706
@@ -125543,7 +125543,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "number": 23,
-      "news_updated": 1795488321665
+      "news_updated": 1796173254767
     },
     "2861": {
       "full_name": "Jacoby Glenn",
@@ -127975,7 +127975,7 @@
       ],
       "team": "ARI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 25,
       "years_exp": 2,
@@ -128507,7 +128507,7 @@
       ],
       "team": "LAR",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 0,
@@ -128628,7 +128628,7 @@
       "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "number": 34,
-      "news_updated": 1794967848202
+      "news_updated": 1796101548401
     },
     "8423": {
       "full_name": "Brittain Brown",
@@ -128644,7 +128644,7 @@
       "active": true,
       "age": 29,
       "years_exp": 4,
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "depth_chart_position": "RB",
       "number": 38,
       "news_updated": 1788193513409
@@ -129214,14 +129214,14 @@
       ],
       "team": "SF",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 26,
       "years_exp": 4,
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "number": 13,
-      "news_updated": 1796073944800
+      "news_updated": 1796164254797
     },
     "432": {
       "full_name": "William Moore",
@@ -129651,11 +129651,11 @@
       ],
       "team": "ATL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 22,
       "years_exp": 0,
-      "depth_chart_order": 8,
+      "depth_chart_order": 4,
       "depth_chart_position": "SWR",
       "number": 17,
       "news_updated": 1795808426634
@@ -129734,7 +129734,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "RCB",
       "number": 7,
-      "news_updated": 1793769631480
+      "news_updated": 1796159153279
     },
     "6457": {
       "full_name": "Calvin Anderson",
@@ -129884,7 +129884,7 @@
       "active": true,
       "age": 24,
       "years_exp": 1,
-      "depth_chart_order": 7,
+      "depth_chart_order": 5,
       "depth_chart_position": "LWR",
       "number": 10,
       "news_updated": 1795378508501
@@ -130134,7 +130134,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "number": 15,
-      "news_updated": 1796056851807
+      "news_updated": 1796158552868
     },
     "5492": {
       "full_name": "Donovan Olumba",
@@ -130226,10 +130226,10 @@
       "active": true,
       "age": 24,
       "years_exp": 0,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "SWR",
       "number": 18,
-      "news_updated": 1795490721686
+      "news_updated": 1796178354861
     },
     "7362": {
       "full_name": "David Moa",
@@ -130512,7 +130512,7 @@
       "active": true,
       "age": 26,
       "years_exp": 2,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "TE",
       "number": 89,
       "news_updated": 1795791926561
@@ -130869,14 +130869,14 @@
       ],
       "team": "SF",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 24,
       "years_exp": 1,
-      "depth_chart_order": 10,
+      "depth_chart_order": 4,
       "depth_chart_position": "RWR",
       "number": 17,
-      "news_updated": 1796078445244
+      "news_updated": 1796116850443
     },
     "343": {
       "full_name": "Patrick Chung",
@@ -131741,7 +131741,7 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": "ARI",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -131750,7 +131750,7 @@
       "depth_chart_order": null,
       "depth_chart_position": null,
       "number": 30,
-      "news_updated": 1792019109132
+      "news_updated": 1796160653045
     },
     "4008": {
       "full_name": "Greg Manusky",
@@ -132510,7 +132510,7 @@
       "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "number": 34,
-      "news_updated": 1792975812426
+      "news_updated": 1796145951733
     },
     "2786": {
       "full_name": "Jarryd Hayne",
@@ -133132,7 +133132,7 @@
       ],
       "team": "NE",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 25,
       "years_exp": 0,
@@ -133208,14 +133208,14 @@
       ],
       "team": "KC",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 26,
       "years_exp": 4,
-      "depth_chart_order": 3,
+      "depth_chart_order": 1,
       "depth_chart_position": "RB",
       "number": 9,
-      "news_updated": 1796080845292
+      "news_updated": 1796235602679
     },
     "13773": {
       "full_name": "Isaiah Jacobs",
@@ -133436,14 +133436,14 @@
       ],
       "team": "DET",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "active": true,
       "age": 27,
       "years_exp": 4,
       "depth_chart_order": 1,
       "depth_chart_position": "LOLB",
       "number": 44,
-      "news_updated": 1795978542472
+      "news_updated": 1796115050483
     },
     "7215": {
       "full_name": "Corliss Waitman",
@@ -133512,7 +133512,7 @@
       ],
       "team": "PIT",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 0,
@@ -133596,7 +133596,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "SS",
       "number": 34,
-      "news_updated": 1795765524094
+      "news_updated": 1796154952447
     },
     "7077": {
       "full_name": "Jacob Bobenmoyer",
@@ -134212,7 +134212,7 @@
       ],
       "team": "KC",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 24,
       "years_exp": 1,
@@ -135896,7 +135896,7 @@
       "active": true,
       "age": 25,
       "years_exp": 1,
-      "depth_chart_order": 1,
+      "depth_chart_order": 4,
       "depth_chart_position": "QB",
       "number": 7,
       "news_updated": 1796089548306
@@ -136159,7 +136159,7 @@
       ],
       "team": "TB",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 26,
       "years_exp": 2,
@@ -136253,15 +136253,15 @@
         "DL"
       ],
       "team": "PIT",
-      "status": "Active",
-      "injury_status": null,
+      "status": "Inactive",
+      "injury_status": "IR",
       "active": true,
       "age": 23,
       "years_exp": 1,
       "depth_chart_order": 1,
       "depth_chart_position": "LDE",
       "number": 99,
-      "news_updated": 1794788431957
+      "news_updated": 1796187055408
     },
     "500": {
       "full_name": "Billy Cundiff",
@@ -136444,7 +136444,7 @@
       ],
       "team": "SEA",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "active": true,
       "age": 25,
       "years_exp": 3,
@@ -136769,7 +136769,7 @@
       "active": true,
       "age": 23,
       "years_exp": 0,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "number": 34,
       "news_updated": 1795485621366
@@ -137702,7 +137702,7 @@
       "years_exp": 4,
       "depth_chart_order": null,
       "depth_chart_position": null,
-      "number": 39,
+      "number": 33,
       "news_updated": 1796079945408
     },
     "8434": {
@@ -137979,7 +137979,7 @@
       ],
       "team": "TB",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 24,
       "years_exp": 0,
@@ -138806,7 +138806,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "number": 32,
-      "news_updated": 1795706416565
+      "news_updated": 1796182255026
     },
     "11038": {
       "full_name": "Derek Parish",
@@ -139686,7 +139686,7 @@
       ],
       "team": "HOU",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 25,
       "years_exp": 2,
@@ -139961,7 +139961,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "FS",
       "number": 6,
-      "news_updated": 1795489821730
+      "news_updated": 1796182855448
     },
     "8877": {
       "full_name": "Abu Daramy-Swaray",
@@ -141133,7 +141133,7 @@
       ],
       "team": "PIT",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Out",
       "active": true,
       "age": 29,
       "years_exp": 8,
@@ -141266,16 +141266,16 @@
       "fantasy_positions": [
         "TE"
       ],
-      "team": "ARI",
+      "team": null,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 28,
       "years_exp": 5,
-      "depth_chart_order": 5,
-      "depth_chart_position": "TE",
+      "depth_chart_order": null,
+      "depth_chart_position": null,
       "number": 45,
-      "news_updated": 1793746828879
+      "news_updated": 1796176254656
     },
     "3213": {
       "full_name": "Trevone Boykin",
@@ -141900,7 +141900,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "LWR",
       "number": 4,
-      "news_updated": 1796100947831
+      "news_updated": 1796120750269
     },
     "2528": {
       "full_name": "Ben Koyack",
@@ -142064,7 +142064,7 @@
       ],
       "team": "MIA",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 26,
       "years_exp": 2,
@@ -142701,7 +142701,7 @@
       "depth_chart_order": 8,
       "depth_chart_position": "SWR",
       "number": 11,
-      "news_updated": 1795799127013
+      "news_updated": 1796225759936
     },
     "5942": {
       "full_name": "Austin Bryant",
@@ -143042,7 +143042,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "MLB",
       "number": 17,
-      "news_updated": 1795494922036
+      "news_updated": 1796182855440
     },
     "11725": {
       "full_name": "Jarrian Jones",
@@ -143706,7 +143706,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "RILB",
       "number": 1,
-      "news_updated": 1795574704929
+      "news_updated": 1796181055347
     },
     "3534": {
       "full_name": "Adrian McDonald",
@@ -144731,7 +144731,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "number": 1,
-      "news_updated": 1796098848487
+      "news_updated": 1796122251513
     },
     "6540": {
       "full_name": "DeAndre Thompkins",
@@ -145332,7 +145332,7 @@
       "fantasy_positions": [
         "DL"
       ],
-      "team": "JAX",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -145605,7 +145605,7 @@
       "active": true,
       "age": 29,
       "years_exp": 5,
-      "depth_chart_order": 7,
+      "depth_chart_order": 8,
       "depth_chart_position": "RWR",
       "number": 15,
       "news_updated": 1795737020922
@@ -146537,7 +146537,7 @@
       "active": true,
       "age": 30,
       "years_exp": 7,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "RB",
       "number": 30,
       "news_updated": 1792095031411
@@ -147235,7 +147235,7 @@
       "fantasy_positions": [
         "OL"
       ],
-      "team": "ARI",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -147851,7 +147851,7 @@
       "active": true,
       "age": 24,
       "years_exp": 0,
-      "depth_chart_order": 10,
+      "depth_chart_order": 9,
       "depth_chart_position": null,
       "number": 81,
       "news_updated": 1793230824958
@@ -148193,10 +148193,10 @@
       "active": true,
       "age": 26,
       "years_exp": 3,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "number": 44,
-      "news_updated": 1791745818489
+      "news_updated": 1796146551585
     },
     "5527": {
       "full_name": "Ramon Richards",
@@ -148954,7 +148954,7 @@
       "active": true,
       "age": 22,
       "years_exp": 0,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "SWR",
       "number": 19,
       "news_updated": 1795395311539
@@ -149619,7 +149619,7 @@
       "active": true,
       "age": 23,
       "years_exp": 0,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "number": 10,
       "news_updated": 1796083245886
@@ -150134,10 +150134,10 @@
       "active": true,
       "age": 24,
       "years_exp": 2,
-      "depth_chart_order": 2,
+      "depth_chart_order": 4,
       "depth_chart_position": "LWR",
       "number": 7,
-      "news_updated": 1796022948264
+      "news_updated": 1796138150606
     },
     "1791": {
       "full_name": "Karim Barton",
@@ -150225,7 +150225,7 @@
       ],
       "team": "LAR",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 27,
       "years_exp": 3,
@@ -150871,15 +150871,15 @@
       "fantasy_positions": [
         "LB"
       ],
-      "team": null,
-      "status": "Inactive",
+      "team": "ARI",
+      "status": "Active",
       "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 1,
       "depth_chart_order": null,
       "depth_chart_position": null,
-      "number": 45,
+      "number": 48,
       "news_updated": 1788318025912
     },
     "12407": {
@@ -152298,14 +152298,14 @@
       ],
       "team": "CAR",
       "status": "Inactive",
-      "injury_status": "IR",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 2,
       "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "number": 25,
-      "news_updated": 1796085345797
+      "news_updated": 1796235601237
     },
     "13710": {
       "full_name": "Gabriel Plascencia",
@@ -152355,7 +152355,7 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 27,
       "years_exp": 3,
@@ -152571,7 +152571,7 @@
       "depth_chart_order": 4,
       "depth_chart_position": "RWR",
       "number": 15,
-      "news_updated": 1794883840719
+      "news_updated": 1796177454971
     },
     "7728": {
       "full_name": "James Hudson III",
@@ -152706,7 +152706,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "RDE",
       "number": 41,
-      "news_updated": 1782598812995
+      "news_updated": 1796161853158
     },
     "13857": {
       "full_name": "Bryce Phillips",
@@ -152987,7 +152987,7 @@
       ],
       "team": "TB",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 26,
       "years_exp": 3,
@@ -153560,7 +153560,7 @@
       ],
       "team": "NYG",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 0,
@@ -153617,7 +153617,7 @@
       ],
       "team": "TEN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 28,
       "years_exp": 6,
@@ -153864,7 +153864,7 @@
       ],
       "team": "MIA",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 26,
       "years_exp": 2,
@@ -154839,10 +154839,10 @@
       "active": true,
       "age": 22,
       "years_exp": 0,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "RWR",
       "number": 82,
-      "news_updated": 1795489821732
+      "news_updated": 1796179555105
     },
     "6928": {
       "full_name": "Kindle Vildor",
@@ -155368,7 +155368,7 @@
       ],
       "team": "CHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 26,
       "years_exp": 4,
@@ -155537,7 +155537,7 @@
       "fantasy_positions": [
         "DB"
       ],
-      "team": "WAS",
+      "team": "ATL",
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -155545,7 +155545,7 @@
       "years_exp": 5,
       "depth_chart_order": null,
       "depth_chart_position": null,
-      "number": 36,
+      "number": 35,
       "news_updated": 1791444340297
     },
     "4547": {
@@ -156076,7 +156076,7 @@
       "active": true,
       "age": 26,
       "years_exp": 3,
-      "depth_chart_order": 10,
+      "depth_chart_order": 11,
       "depth_chart_position": null,
       "number": 85,
       "news_updated": 1785977142507
@@ -156091,11 +156091,11 @@
       ],
       "team": "DEN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 25,
       "years_exp": 0,
-      "depth_chart_order": 6,
+      "depth_chart_order": 4,
       "depth_chart_position": "TE",
       "number": 89,
       "news_updated": 1791141912429
@@ -156227,7 +156227,7 @@
       "age": 26,
       "years_exp": 2,
       "depth_chart_order": null,
-      "depth_chart_position": null,
+      "depth_chart_position": "OL",
       "number": 67,
       "news_updated": 1784218860256
     },
@@ -156686,10 +156686,10 @@
       "active": true,
       "age": 25,
       "years_exp": 3,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "SWR",
       "number": 80,
-      "news_updated": 1796052949861
+      "news_updated": 1796121350798
     },
     "1600": {
       "full_name": "Jared Smith",
@@ -156782,7 +156782,7 @@
       "active": true,
       "age": 31,
       "years_exp": 7,
-      "depth_chart_order": 6,
+      "depth_chart_order": 5,
       "depth_chart_position": null,
       "number": 17,
       "news_updated": 1793380513095
@@ -157175,7 +157175,7 @@
       "status": "Active",
       "injury_status": null,
       "active": true,
-      "age": 31,
+      "age": 32,
       "years_exp": 9,
       "depth_chart_order": 2,
       "depth_chart_position": "RB",
@@ -157541,7 +157541,7 @@
       "active": true,
       "age": 30,
       "years_exp": 8,
-      "depth_chart_order": 7,
+      "depth_chart_order": 8,
       "depth_chart_position": "SWR",
       "number": 3,
       "news_updated": 1795107903146
@@ -158018,7 +158018,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "SWR",
       "number": 18,
-      "news_updated": 1796100647893
+      "news_updated": 1796121050834
     },
     "7832": {
       "full_name": "Daviyon Nixon",
@@ -158806,7 +158806,7 @@
       "active": true,
       "age": 26,
       "years_exp": 3,
-      "depth_chart_order": 2,
+      "depth_chart_order": 4,
       "depth_chart_position": "SWR",
       "number": 19,
       "news_updated": 1796095547720
@@ -159172,7 +159172,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "FS",
       "number": 27,
-      "news_updated": 1795573204758
+      "news_updated": 1796151052132
     },
     "2597": {
       "full_name": "Michael Dyer",
@@ -159435,7 +159435,7 @@
       "active": true,
       "age": 26,
       "years_exp": 2,
-      "depth_chart_order": 9,
+      "depth_chart_order": 10,
       "depth_chart_position": "KR",
       "number": 88,
       "news_updated": 1794468033074
@@ -160499,10 +160499,10 @@
       "active": true,
       "age": 24,
       "years_exp": 3,
-      "depth_chart_order": 5,
+      "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "number": 8,
-      "news_updated": 1791345302570
+      "news_updated": 1796235000937
     },
     "10935": {
       "full_name": "Trenton Simpson",
@@ -161563,14 +161563,14 @@
       ],
       "team": "MIN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 28,
       "years_exp": 6,
       "depth_chart_order": 1,
       "depth_chart_position": "LCB",
       "number": 2,
-      "news_updated": 1795824628161
+      "news_updated": 1796116250462
     },
     "8746": {
       "full_name": "Benton Whitley",
@@ -161814,7 +161814,7 @@
       "active": true,
       "age": 27,
       "years_exp": 5,
-      "depth_chart_order": 7,
+      "depth_chart_order": 8,
       "depth_chart_position": "RWR",
       "number": 5,
       "news_updated": 1794376823461
@@ -162632,7 +162632,7 @@
       "depth_chart_order": 3,
       "depth_chart_position": "SWR",
       "number": 18,
-      "news_updated": 1794967848204
+      "news_updated": 1796102448819
     },
     "13469": {
       "full_name": "Tacario Davis",
@@ -162879,7 +162879,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "RILB",
       "number": 0,
-      "news_updated": 1790536254954
+      "news_updated": 1796159453091
     },
     "1075": {
       "full_name": "Emmanuel Acho",
@@ -163354,7 +163354,7 @@
       "years_exp": 5,
       "depth_chart_order": null,
       "depth_chart_position": null,
-      "number": 38,
+      "number": 20,
       "news_updated": 1795766124237
     },
     "4766": {
@@ -163693,10 +163693,10 @@
       "active": true,
       "age": 26,
       "years_exp": 4,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "number": 23,
-      "news_updated": 1796093747930
+      "news_updated": 1796155854597
     },
     "PHI": {
       "full_name": null,
@@ -163993,7 +163993,7 @@
       ],
       "team": "MIN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 33,
       "years_exp": 10,
@@ -164381,7 +164381,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "FS",
       "number": 6,
-      "news_updated": 1795121102746
+      "news_updated": 1796181355439
     },
     "717": {
       "full_name": "Chris Ivory",
@@ -165676,11 +165676,11 @@
       ],
       "team": "CLE",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 25,
       "years_exp": 1,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "QB",
       "number": 6,
       "news_updated": 1796082345819
@@ -165796,8 +165796,8 @@
       "years_exp": 3,
       "depth_chart_order": null,
       "depth_chart_position": null,
-      "number": 45,
-      "news_updated": 1795765524065
+      "number": 35,
+      "news_updated": 1796115649954
     },
     "11381": {
       "full_name": "Travis Vokolek",
@@ -166197,7 +166197,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "number": 33,
-      "news_updated": 1795744821953
+      "news_updated": 1796142051226
     },
     "11483": {
       "full_name": "Ellis Merriweather",
@@ -166341,7 +166341,7 @@
       "fantasy_positions": [
         "DL"
       ],
-      "team": "JAX",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -166385,10 +166385,10 @@
       "active": true,
       "age": 26,
       "years_exp": 2,
-      "depth_chart_order": 3,
+      "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "number": 2,
-      "news_updated": 1796078145126
+      "news_updated": 1796158255716
     },
     "12309": {
       "full_name": "Andrew Chatfield",
@@ -166480,7 +166480,7 @@
       "active": true,
       "age": 28,
       "years_exp": 4,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "RB",
       "number": 32,
       "news_updated": 1787697641245
@@ -166611,7 +166611,7 @@
       "active": true,
       "age": 30,
       "years_exp": 7,
-      "depth_chart_order": 2,
+      "depth_chart_order": 4,
       "depth_chart_position": "QB",
       "number": 15,
       "news_updated": 1795011952083
@@ -167242,7 +167242,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "number": 14,
-      "news_updated": 1796035250291
+      "news_updated": 1796178654685
     },
     "6912": {
       "full_name": "Davion Taylor",
@@ -167584,7 +167584,7 @@
       "depth_chart_order": 3,
       "depth_chart_position": "LWR",
       "number": 0,
-      "news_updated": 1795792825162
+      "news_updated": 1796179554807
     },
     "13224": {
       "full_name": "Anthony Campbell",
@@ -168188,7 +168188,7 @@
       "active": true,
       "age": 29,
       "years_exp": 7,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "TE",
       "number": 87,
       "news_updated": 1796092247941
@@ -169192,7 +169192,7 @@
       "active": true,
       "age": 27,
       "years_exp": 4,
-      "depth_chart_order": 6,
+      "depth_chart_order": 5,
       "depth_chart_position": "LWR",
       "number": 16,
       "news_updated": 1795709716865
@@ -169306,7 +169306,7 @@
       "active": true,
       "age": 24,
       "years_exp": 0,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "LWR",
       "number": 86,
       "news_updated": 1796092547791
@@ -169863,7 +169863,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "TE",
       "number": 89,
-      "news_updated": 1796012446106
+      "news_updated": 1796189455736
     },
     "8027": {
       "full_name": "Tre Harbison",
@@ -170012,7 +170012,7 @@
       "active": true,
       "age": 27,
       "years_exp": 5,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "RWR",
       "number": 16,
       "news_updated": 1796096747575
@@ -170103,7 +170103,7 @@
       ],
       "team": "KC",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 24,
       "years_exp": 0,
@@ -170844,7 +170844,7 @@
       ],
       "team": "MIA",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 26,
       "years_exp": 3,
@@ -170920,14 +170920,14 @@
       ],
       "team": "MIN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 30,
       "years_exp": 7,
       "depth_chart_order": 1,
       "depth_chart_position": "RILB",
       "number": 51,
-      "news_updated": 1795970741553
+      "news_updated": 1796116250491
     },
     "12750": {
       "full_name": "Jonathan Kim",
@@ -171754,7 +171754,7 @@
       ],
       "team": "PIT",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 30,
       "years_exp": 7,
@@ -172305,7 +172305,7 @@
       "fantasy_positions": [
         "DB"
       ],
-      "team": null,
+      "team": "CIN",
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -172992,7 +172992,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "FS",
       "number": 29,
-      "news_updated": 1793155816807
+      "news_updated": 1796152252370
     },
     "9230": {
       "full_name": "Tanner McKee",
@@ -173591,7 +173591,7 @@
       ],
       "team": "TEN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 26,
       "years_exp": 1,
@@ -173750,7 +173750,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "SS",
       "number": 23,
-      "news_updated": 1795575904479
+      "news_updated": 1796184055631
     },
     "7834": {
       "full_name": "Jaylon Moore",
@@ -174767,7 +174767,7 @@
       ],
       "team": "NYG",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 28,
       "years_exp": 4,
@@ -174866,7 +174866,7 @@
       "active": true,
       "age": 22,
       "years_exp": 1,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "SWR",
       "number": 0,
       "news_updated": 1793635246075
@@ -175456,10 +175456,10 @@
       "active": true,
       "age": 24,
       "years_exp": 0,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "number": 37,
-      "news_updated": 1781216404734
+      "news_updated": 1796148052052
     },
     "13210": {
       "full_name": "Drake Dabney",
@@ -176191,16 +176191,16 @@
       "fantasy_positions": [
         "DL"
       ],
-      "team": "ARI",
+      "team": null,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 31,
       "years_exp": 10,
-      "depth_chart_order": 2,
-      "depth_chart_position": "NT",
+      "depth_chart_order": null,
+      "depth_chart_position": null,
       "number": 95,
-      "news_updated": 1790215232649
+      "news_updated": 1796160653047
     },
     "3281": {
       "full_name": "David Onyemata",
@@ -176822,7 +176822,7 @@
       ],
       "team": "CAR",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 25,
       "years_exp": 1,
@@ -176881,12 +176881,12 @@
       "status": "Active",
       "injury_status": null,
       "active": true,
-      "age": 22,
+      "age": 23,
       "years_exp": 0,
       "depth_chart_order": 2,
       "depth_chart_position": "RWR",
       "number": 17,
-      "news_updated": 1796049050670
+      "news_updated": 1796231400371
     },
     "5851": {
       "full_name": "Jachai Polite",
@@ -177800,7 +177800,7 @@
       "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "number": 29,
-      "news_updated": 1795490121505
+      "news_updated": 1796103048257
     },
     "2909": {
       "full_name": "Beau Gardner",
@@ -179340,7 +179340,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "MLB",
       "number": 49,
-      "news_updated": 1795056956552
+      "news_updated": 1796142351436
     },
     "4188": {
       "full_name": "Damontae Kazee",
@@ -179911,7 +179911,7 @@
       "active": true,
       "age": 28,
       "years_exp": 5,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "TE",
       "number": 86,
       "news_updated": 1795628109046
@@ -180158,7 +180158,7 @@
       "active": true,
       "age": 26,
       "years_exp": 2,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "TE",
       "number": 88,
       "news_updated": 1795627810569
@@ -180653,7 +180653,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "number": 26,
-      "news_updated": 1795997145440
+      "news_updated": 1796140250867
     },
     "6803": {
       "full_name": "Brandon Aiyuk",
@@ -180836,7 +180836,7 @@
       ],
       "team": "DAL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 22,
       "years_exp": 1,
@@ -180897,10 +180897,10 @@
       "active": true,
       "age": 22,
       "years_exp": 1,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "RB",
       "number": 5,
-      "news_updated": 1795490721698
+      "news_updated": 1796178955148
     },
     "5571": {
       "full_name": "Jeromy Irwin",
@@ -181257,7 +181257,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "TE",
       "number": 85,
-      "news_updated": 1796036449585
+      "news_updated": 1796141151033
     },
     "1672": {
       "full_name": "Nickell Robey-Coleman",
@@ -181761,14 +181761,14 @@
       ],
       "team": "CLE",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "active": true,
       "age": 22,
       "years_exp": 1,
       "depth_chart_order": 1,
       "depth_chart_position": "TE",
       "number": 44,
-      "news_updated": 1796058051955
+      "news_updated": 1796234403046
     },
     "2623": {
       "full_name": "Robenson Therezie",
@@ -181883,7 +181883,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "LOLB",
       "number": 5,
-      "news_updated": 1795982742849
+      "news_updated": 1796183755427
     },
     "13368": {
       "full_name": "Jermod McCoy",
@@ -182165,7 +182165,7 @@
       "status": "Active",
       "injury_status": null,
       "active": true,
-      "age": 28,
+      "age": 29,
       "years_exp": 5,
       "depth_chart_order": 3,
       "depth_chart_position": "RILB",
@@ -182322,8 +182322,8 @@
       "years_exp": 6,
       "depth_chart_order": null,
       "depth_chart_position": null,
-      "number": 82,
-      "news_updated": 1796085645964
+      "number": 83,
+      "news_updated": 1796116850423
     },
     "6135": {
       "full_name": "D'Andre Walker",
@@ -182447,9 +182447,9 @@
       "fantasy_positions": [
         "LB"
       ],
-      "team": "TEN",
+      "team": null,
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 25,
       "years_exp": 3,
@@ -182941,14 +182941,14 @@
       ],
       "team": "CLE",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 22,
       "years_exp": 0,
-      "depth_chart_order": 8,
+      "depth_chart_order": 1,
       "depth_chart_position": "LWR",
       "number": 12,
-      "news_updated": 1795997144447
+      "news_updated": 1796234403026
     },
     "1799": {
       "full_name": "Wade Keliikipi",
@@ -183040,7 +183040,7 @@
       "active": true,
       "age": 25,
       "years_exp": 4,
-      "depth_chart_order": 7,
+      "depth_chart_order": 8,
       "depth_chart_position": null,
       "number": 4,
       "news_updated": 1795026655145
@@ -183214,7 +183214,7 @@
       "depth_chart_order": 7,
       "depth_chart_position": "TE",
       "number": 43,
-      "news_updated": 1788306323960
+      "news_updated": 1796154052401
     },
     "12672": {
       "full_name": "Jeffrey Bassa",
@@ -183385,7 +183385,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "RB",
       "number": 20,
-      "news_updated": 1796047850755
+      "news_updated": 1796227260051
     },
     "11168": {
       "full_name": "Xavier Smith",
@@ -183515,10 +183515,10 @@
       "active": true,
       "age": 30,
       "years_exp": 6,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "LWR",
       "number": 12,
-      "news_updated": 1795570205183
+      "news_updated": 1796184055426
     },
     "8775": {
       "full_name": "Andrew Mevis",
@@ -185416,7 +185416,7 @@
       "active": true,
       "age": 26,
       "years_exp": 4,
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "depth_chart_position": "SWR",
       "number": 23,
       "news_updated": 1795710017139
@@ -185716,7 +185716,7 @@
       ],
       "team": "SEA",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 26,
       "years_exp": 1,
@@ -186025,7 +186025,7 @@
       "active": true,
       "age": 25,
       "years_exp": 3,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "RWR",
       "number": 81,
       "news_updated": 1794115516612
@@ -186642,7 +186642,7 @@
       ],
       "team": "TEN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 24,
       "years_exp": 1,
@@ -186964,7 +186964,7 @@
       ],
       "team": "ARI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Doubtful",
       "active": true,
       "age": 25,
       "years_exp": 4,
@@ -187028,7 +187028,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "RB",
       "number": 30,
-      "news_updated": 1796099747717
+      "news_updated": 1796120750277
     },
     "1086": {
       "full_name": "Billy Winn",
@@ -187229,7 +187229,7 @@
       ],
       "team": "SF",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 0,
@@ -187590,7 +187590,7 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "active": true,
       "age": 34,
       "years_exp": 13,
@@ -188122,7 +188122,7 @@
       ],
       "team": "DET",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 21,
       "years_exp": 0,
@@ -188709,7 +188709,7 @@
       ],
       "team": "CIN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 24,
       "years_exp": 1,
@@ -188828,7 +188828,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "LOLB",
       "number": 53,
-      "news_updated": 1795366206779
+      "news_updated": 1796181355439
     },
     "3348": {
       "full_name": "Kolby Listenbee",
@@ -189237,7 +189237,7 @@
       "fantasy_positions": [
         "DB"
       ],
-      "team": "ARI",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -189334,11 +189334,11 @@
       ],
       "team": "BUF",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 24,
       "years_exp": 0,
-      "depth_chart_order": 9,
+      "depth_chart_order": 6,
       "depth_chart_position": "SWR",
       "number": 13,
       "news_updated": 1795366807324
@@ -190634,7 +190634,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "LDE",
       "number": 97,
-      "news_updated": 1794168922272
+      "news_updated": 1796151352220
     },
     "2588": {
       "full_name": "Malcolm Brown",
@@ -191269,7 +191269,7 @@
       "fantasy_positions": null,
       "team": "TB",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 22,
       "years_exp": 0,
@@ -191675,7 +191675,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "FS",
       "number": 2,
-      "news_updated": 1793231724839
+      "news_updated": 1796151352222
     },
     "444": {
       "full_name": "Malcolm Jenkins",
@@ -192241,7 +192241,7 @@
       ],
       "team": "KC",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 0,
@@ -192470,7 +192470,7 @@
       ],
       "team": "NO",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 26,
       "years_exp": 3,
@@ -193684,7 +193684,7 @@
       ],
       "team": "KC",
       "status": "Active",
-      "injury_status": null,
+      "injury_status": "Questionable",
       "active": true,
       "age": 21,
       "years_exp": 0,
@@ -193726,8 +193726,8 @@
       "active": true,
       "age": 26,
       "years_exp": 3,
-      "depth_chart_order": 3,
-      "depth_chart_position": "LOLB",
+      "depth_chart_order": null,
+      "depth_chart_position": null,
       "number": 39,
       "news_updated": 1795301160466
     },
@@ -194195,11 +194195,11 @@
       ],
       "team": "CHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 25,
       "years_exp": 3,
-      "depth_chart_order": 6,
+      "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "number": 23,
       "news_updated": 1795645211812
@@ -194809,7 +194809,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "number": 18,
-      "news_updated": 1795880432810
+      "news_updated": 1796222759401
     },
     "8009": {
       "full_name": "Dylan Moses",
@@ -195322,7 +195322,7 @@
       "active": true,
       "age": 28,
       "years_exp": 7,
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "depth_chart_position": "RB",
       "number": 21,
       "news_updated": 1790983540985
@@ -195357,7 +195357,7 @@
       ],
       "team": "CIN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 31,
       "years_exp": 7,
@@ -196040,7 +196040,7 @@
       ],
       "team": "ATL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 26,
       "years_exp": 3,
@@ -196382,7 +196382,7 @@
       ],
       "team": "HOU",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 23,
       "years_exp": 0,
@@ -196705,7 +196705,7 @@
       ],
       "team": "NE",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 29,
       "years_exp": 8,
@@ -196824,7 +196824,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "number": 41,
-      "news_updated": 1796012745994
+      "news_updated": 1796223959981
     },
     "4006": {
       "full_name": "John Pagano",
@@ -197478,7 +197478,7 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 0,
@@ -198071,7 +198071,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "SS",
       "number": 20,
-      "news_updated": 1793764530846
+      "news_updated": 1796144451799
     },
     "12698": {
       "full_name": "Ajani Cornelius",
@@ -198083,7 +198083,7 @@
       ],
       "team": "PHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 24,
       "years_exp": 1,
@@ -198202,7 +198202,7 @@
       "active": true,
       "age": 27,
       "years_exp": 3,
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "depth_chart_position": "SWR",
       "number": 88,
       "news_updated": 1794608418562
@@ -198339,7 +198339,7 @@
       "depth_chart_order": 3,
       "depth_chart_position": "TE",
       "number": 84,
-      "news_updated": 1795627509037
+      "news_updated": 1796177154896
     },
     "12097": {
       "full_name": "Ayir Asante",
@@ -198412,7 +198412,7 @@
       "active": true,
       "age": 25,
       "years_exp": 2,
-      "depth_chart_order": 6,
+      "depth_chart_order": 5,
       "depth_chart_position": "TE",
       "number": 87,
       "news_updated": 1793054111718
@@ -198565,7 +198565,7 @@
       "active": true,
       "age": 23,
       "years_exp": 0,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "TE",
       "number": 4,
       "news_updated": 1795883732944
@@ -198929,7 +198929,7 @@
       "depth_chart_order": 3,
       "depth_chart_position": "SWR",
       "number": 19,
-      "news_updated": 1795842929655
+      "news_updated": 1796192756011
     },
     "13862": {
       "full_name": "Treyvhon Saunders",
@@ -199451,7 +199451,7 @@
       ],
       "team": "CLE",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 26,
       "years_exp": 2,
@@ -199582,16 +199582,16 @@
       "fantasy_positions": [
         "DB"
       ],
-      "team": "HOU",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
       "age": 29,
       "years_exp": 4,
-      "depth_chart_order": 3,
-      "depth_chart_position": "LCB",
+      "depth_chart_order": null,
+      "depth_chart_position": null,
       "number": 20,
-      "news_updated": 1792325754232
+      "news_updated": 1796161253326
     },
     "13863": {
       "full_name": "Murvin Kenion",
@@ -199812,7 +199812,7 @@
       ],
       "team": "LAR",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 29,
       "years_exp": 6,
@@ -200115,7 +200115,7 @@
       ],
       "team": "JAX",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 24,
       "years_exp": 1,
@@ -200159,8 +200159,8 @@
       "years_exp": 2,
       "depth_chart_order": 2,
       "depth_chart_position": "MLB",
-      "number": 48,
-      "news_updated": 1796089246880
+      "number": 58,
+      "news_updated": 1796115950497
     },
     "12879": {
       "full_name": "Chaz Chambliss",
@@ -200480,7 +200480,7 @@
       "active": true,
       "age": 28,
       "years_exp": 3,
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "depth_chart_position": "TE",
       "number": 86,
       "news_updated": 1795843229719
@@ -200570,7 +200570,7 @@
       ],
       "team": "GB",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 27,
       "years_exp": 6,
@@ -200931,11 +200931,11 @@
       ],
       "team": "SEA",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 27,
       "years_exp": 3,
-      "depth_chart_order": 6,
+      "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "number": 23,
       "news_updated": 1795983042791
@@ -201128,7 +201128,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "number": 11,
-      "news_updated": 1796000745923
+      "news_updated": 1796149852007
     },
     "6518": {
       "full_name": "Greg Roberts",
@@ -201950,7 +201950,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "TE",
       "number": 84,
-      "news_updated": 1795486821647
+      "news_updated": 1796102748033
     },
     "12682": {
       "full_name": "Cam Jackson",
@@ -202197,7 +202197,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "QB",
       "number": 2,
-      "news_updated": 1796049050710
+      "news_updated": 1796178355044
     },
     "4400": {
       "full_name": "Maurice Smith",
@@ -202369,7 +202369,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "RDE",
       "number": 53,
-      "news_updated": 1793154016831
+      "news_updated": 1796226359968
     },
     "7779": {
       "full_name": "JaCoby Stevens",
@@ -204132,7 +204132,7 @@
       "active": true,
       "age": 24,
       "years_exp": 1,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "SWR",
       "number": 4,
       "news_updated": 1796094647710
@@ -204992,7 +204992,7 @@
       "active": true,
       "age": 27,
       "years_exp": 3,
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "depth_chart_position": "RWR",
       "number": 1,
       "news_updated": 1796055349882
@@ -205177,7 +205177,7 @@
       "fantasy_positions": [
         "DB"
       ],
-      "team": "IND",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -205408,7 +205408,7 @@
       ],
       "team": "PHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 30,
       "years_exp": 7,
@@ -205453,7 +205453,7 @@
       "depth_chart_order": 2,
       "depth_chart_position": "QB",
       "number": 8,
-      "news_updated": 1793229624580
+      "news_updated": 1796229660387
     },
     "8178": {
       "full_name": "Braylon Sanders",
@@ -205561,7 +205561,7 @@
       ],
       "team": "MIA",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 26,
       "years_exp": 3,
@@ -205639,7 +205639,7 @@
       "status": "Active",
       "injury_status": null,
       "active": true,
-      "age": 26,
+      "age": 27,
       "years_exp": 2,
       "depth_chart_order": null,
       "depth_chart_position": "OL",
@@ -206133,7 +206133,7 @@
       "active": true,
       "age": 26,
       "years_exp": 4,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "TE",
       "number": 87,
       "news_updated": 1787874054706
@@ -206659,15 +206659,15 @@
         "QB"
       ],
       "team": "CLE",
-      "status": "Active",
-      "injury_status": "Out",
+      "status": "Inactive",
+      "injury_status": "IR",
       "active": true,
       "age": 31,
       "years_exp": 9,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "QB",
       "number": 4,
-      "news_updated": 1796086845710
+      "news_updated": 1796229660147
     },
     "4464": {
       "full_name": "Nick Mullens",
@@ -206778,7 +206778,7 @@
       "active": true,
       "age": 24,
       "years_exp": 1,
-      "depth_chart_order": 10,
+      "depth_chart_order": 5,
       "depth_chart_position": "RWR",
       "number": 81,
       "news_updated": 1795943439609
@@ -206871,7 +206871,7 @@
       "active": true,
       "age": 24,
       "years_exp": 0,
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "depth_chart_position": "SWR",
       "number": 19,
       "news_updated": 1794772830331
@@ -207359,14 +207359,14 @@
       ],
       "team": "SEA",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 1,
       "depth_chart_order": 4,
       "depth_chart_position": "QB",
       "number": 6,
-      "news_updated": 1795983342937
+      "news_updated": 1796164853849
     },
     "4637": {
       "full_name": "DaShaun Amos",
@@ -207611,7 +207611,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "TE",
       "number": 88,
-      "news_updated": 1795894834024
+      "news_updated": 1796121050819
     },
     "2422": {
       "full_name": "Blake Bell",
@@ -207759,7 +207759,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "RILB",
       "number": 13,
-      "news_updated": 1795830328610
+      "news_updated": 1796181955239
     },
     "146": {
       "full_name": "Tramon Williams",
@@ -208576,7 +208576,7 @@
       "years_exp": 4,
       "depth_chart_order": null,
       "depth_chart_position": null,
-      "number": 36,
+      "number": 40,
       "news_updated": 1793659849104
     },
     "5236": {
@@ -208722,7 +208722,7 @@
       ],
       "team": "CLE",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 24,
       "years_exp": 0,
@@ -208938,7 +208938,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "RCB",
       "number": 4,
-      "news_updated": 1795644011703
+      "news_updated": 1796115050504
     },
     "7260": {
       "full_name": "Jeremiah Dinson",
@@ -209223,7 +209223,7 @@
       "depth_chart_order": null,
       "depth_chart_position": null,
       "number": 83,
-      "news_updated": 1795944040624
+      "news_updated": 1796235602729
     },
     "11010": {
       "full_name": "Brad Robbins",
@@ -209526,7 +209526,7 @@
       "active": true,
       "age": 26,
       "years_exp": 2,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "LWR",
       "number": 82,
       "news_updated": 1795334703813
@@ -210248,10 +210248,10 @@
       "active": true,
       "age": 22,
       "years_exp": 0,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "RWR",
       "number": 17,
-      "news_updated": 1795922736517
+      "news_updated": 1796139051173
     },
     "8891": {
       "full_name": "Ryan McDaniel",
@@ -210532,7 +210532,7 @@
       "active": true,
       "age": 24,
       "years_exp": 0,
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "depth_chart_position": "TE",
       "number": 18,
       "news_updated": 1788125758011
@@ -211177,14 +211177,14 @@
       ],
       "team": "TB",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 28,
       "years_exp": 6,
       "depth_chart_order": 1,
       "depth_chart_position": "FS",
       "number": 31,
-      "news_updated": 1795909835576
+      "news_updated": 1796149853403
     },
     "3280": {
       "full_name": "Tyler Ervin",
@@ -211630,14 +211630,14 @@
       ],
       "team": "GB",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 28,
       "years_exp": 7,
-      "depth_chart_order": 4,
+      "depth_chart_order": 1,
       "depth_chart_position": "RB",
       "number": 8,
-      "news_updated": 1796077546734
+      "news_updated": 1796232900749
     },
     "4086": {
       "full_name": "DeMarcus Walker",
@@ -211993,7 +211993,7 @@
       ],
       "team": "SEA",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "active": true,
       "age": 25,
       "years_exp": 3,
@@ -212603,7 +212603,7 @@
       "active": true,
       "age": 32,
       "years_exp": 9,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "depth_chart_position": "TE",
       "number": 83,
       "news_updated": 1795842329772
@@ -212622,10 +212622,10 @@
       "active": true,
       "age": 28,
       "years_exp": 5,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "QB",
       "number": 10,
-      "news_updated": 1796020547970
+      "news_updated": 1796140550817
     },
     "3875": {
       "full_name": "Nila Kasitati",
@@ -213512,11 +213512,11 @@
       ],
       "team": "PIT",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 24,
       "years_exp": 0,
-      "depth_chart_order": 11,
+      "depth_chart_order": 6,
       "depth_chart_position": "SWR",
       "number": 10,
       "news_updated": 1795807526515
@@ -213550,7 +213550,7 @@
       ],
       "team": "PIT",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 22,
       "years_exp": 0,
@@ -213605,7 +213605,7 @@
       ],
       "team": "JAX",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 0,
@@ -214332,7 +214332,7 @@
       "active": true,
       "age": 23,
       "years_exp": 0,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "SWR",
       "number": 21,
       "news_updated": 1796099747720
@@ -214637,10 +214637,10 @@
       "active": true,
       "age": 23,
       "years_exp": 0,
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "depth_chart_position": "TE",
       "number": 87,
-      "news_updated": 1795808126789
+      "news_updated": 1796138750720
     },
     "4205": {
       "full_name": "Ukeme Eligwe",
@@ -215089,7 +215089,7 @@
       ],
       "team": "PHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 33,
       "years_exp": 10,
@@ -215564,14 +215564,14 @@
       ],
       "team": "LAR",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 27,
       "years_exp": 3,
       "depth_chart_order": null,
       "depth_chart_position": "OL",
       "number": 73,
-      "news_updated": 1795916136228
+      "news_updated": 1796157952920
     },
     "12094": {
       "full_name": "Alex Johnson",
@@ -216004,7 +216004,7 @@
       ],
       "team": "NO",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 24,
       "years_exp": 2,
@@ -216173,7 +216173,7 @@
       "fantasy_positions": [
         "OL"
       ],
-      "team": null,
+      "team": "LV",
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -216181,7 +216181,7 @@
       "years_exp": 1,
       "depth_chart_order": null,
       "depth_chart_position": null,
-      "number": 65,
+      "number": 63,
       "news_updated": null
     },
     "12395": {
@@ -216220,7 +216220,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "TE",
       "number": 86,
-      "news_updated": 1796015446401
+      "news_updated": 1796136650633
     },
     "9485": {
       "full_name": "Player Invalid",
@@ -216914,7 +216914,7 @@
       ],
       "team": "ATL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 22,
       "years_exp": 0,
@@ -217954,7 +217954,7 @@
       ],
       "team": "LAR",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 0,
@@ -218354,14 +218354,14 @@
       ],
       "team": "MIN",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 24,
       "years_exp": 3,
-      "depth_chart_order": 8,
+      "depth_chart_order": 2,
       "depth_chart_position": "RWR",
       "number": 3,
-      "news_updated": 1795809926841
+      "news_updated": 1796224859788
     },
     "5508": {
       "full_name": "Chris Lammons",
@@ -218523,7 +218523,7 @@
       ],
       "team": "BUF",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 21,
       "years_exp": 0,
@@ -218905,16 +218905,16 @@
       "fantasy_positions": [
         "WR"
       ],
-      "team": "MIN",
+      "team": "CLE",
       "status": "Active",
       "injury_status": null,
       "active": true,
       "age": 23,
       "years_exp": 0,
-      "depth_chart_order": null,
-      "depth_chart_position": null,
+      "depth_chart_order": 7,
+      "depth_chart_position": "LWR",
       "number": 89,
-      "news_updated": 1790041254432
+      "news_updated": 1796161555329
     },
     "13732": {
       "full_name": "Aaron Graves",
@@ -219307,7 +219307,7 @@
       ],
       "team": "LAC",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 25,
       "years_exp": 0,
@@ -219501,7 +219501,7 @@
       "active": true,
       "age": 22,
       "years_exp": 0,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "SWR",
       "number": 1,
       "news_updated": 1796058051940
@@ -220245,7 +220245,7 @@
       "active": true,
       "age": 23,
       "years_exp": 1,
-      "depth_chart_order": 4,
+      "depth_chart_order": 6,
       "depth_chart_position": "RWR",
       "number": 88,
       "news_updated": 1794789032981
@@ -220260,7 +220260,7 @@
       ],
       "team": "PHI",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 27,
       "years_exp": 4,
@@ -220737,7 +220737,7 @@
       "active": true,
       "age": 27,
       "years_exp": 3,
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "depth_chart_position": "SWR",
       "number": 82,
       "news_updated": 1793552134967
@@ -221020,10 +221020,10 @@
       "active": true,
       "age": 29,
       "years_exp": 6,
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "depth_chart_position": "RWR",
       "number": 11,
-      "news_updated": 1796049050651
+      "news_updated": 1796225759935
     },
     "6124": {
       "full_name": "Montez Sweat",
@@ -221251,7 +221251,7 @@
       "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "number": 7,
-      "news_updated": 1795821027853
+      "news_updated": 1796145051528
     },
     "7334": {
       "full_name": "Earnest Edwards",
@@ -221508,11 +221508,11 @@
       ],
       "team": "NO",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 30,
       "years_exp": 6,
-      "depth_chart_order": 4,
+      "depth_chart_order": 1,
       "depth_chart_position": "TE",
       "number": 83,
       "news_updated": 1795810228571
@@ -221569,10 +221569,10 @@
       "active": true,
       "age": 24,
       "years_exp": 1,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "depth_chart_position": "SWR",
       "number": 15,
-      "news_updated": 1796083245886
+      "news_updated": 1796176254658
     },
     "8885": {
       "full_name": "Tucker Fisk",
@@ -222268,7 +222268,7 @@
       ],
       "team": "DAL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 22,
       "years_exp": 0,
@@ -223327,7 +223327,7 @@
       "fantasy_positions": [
         "LB"
       ],
-      "team": "NE",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -223336,7 +223336,7 @@
       "depth_chart_order": null,
       "depth_chart_position": null,
       "number": 35,
-      "news_updated": 1793949951269
+      "news_updated": 1796115649921
     },
     "11137": {
       "full_name": "Dequan Jackson",
@@ -224288,7 +224288,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "LDT",
       "number": 96,
-      "news_updated": 1794421228595
+      "news_updated": 1796142951380
     },
     "12972": {
       "full_name": "Roc Taylor",
@@ -224681,7 +224681,7 @@
       ],
       "team": "SF",
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": "Doubtful",
       "active": true,
       "age": 26,
       "years_exp": 2,
@@ -226069,14 +226069,14 @@
       ],
       "team": "DEN",
       "status": "Active",
-      "injury_status": "Sus",
+      "injury_status": null,
       "active": true,
       "age": 27,
       "years_exp": 6,
-      "depth_chart_order": 4,
+      "depth_chart_order": 2,
       "depth_chart_position": "RB",
       "number": 27,
-      "news_updated": 1795905334954
+      "news_updated": 1796191256109
     },
     "3944": {
       "full_name": "Khaynin Mosley-Smith",
@@ -226773,7 +226773,7 @@
       "fantasy_positions": [
         "RB"
       ],
-      "team": "CAR",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -227731,7 +227731,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "MLB",
       "number": 50,
-      "news_updated": 1795232151961
+      "news_updated": 1796182555311
     },
     "11248": {
       "full_name": "Chris Stoll",
@@ -227826,7 +227826,7 @@
       "depth_chart_order": 1,
       "depth_chart_position": "RILB",
       "number": 41,
-      "news_updated": 1795496122262
+      "news_updated": 1796181955237
     },
     "8053": {
       "full_name": "Dareuan Parker",
@@ -228143,7 +228143,7 @@
       ],
       "team": "MIA",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": null,
       "active": true,
       "age": 26,
       "years_exp": 2,
@@ -228369,7 +228369,7 @@
       "fantasy_positions": [
         "DB"
       ],
-      "team": "CHI",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
@@ -228378,7 +228378,7 @@
       "depth_chart_order": null,
       "depth_chart_position": null,
       "number": 33,
-      "news_updated": 1790230835304
+      "news_updated": 1796115950459
     },
     "13231": {
       "full_name": "Luke Felix-Fualalo",
@@ -229646,7 +229646,7 @@
       ],
       "team": "ATL",
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "active": true,
       "age": 26,
       "years_exp": 3,
@@ -229859,10 +229859,10 @@
       "active": true,
       "age": 27,
       "years_exp": 6,
-      "depth_chart_order": 1,
+      "depth_chart_order": 2,
       "depth_chart_position": "TE",
       "number": 84,
-      "news_updated": 1796093747959
+      "news_updated": 1796144151492
     },
     "3957": {
       "full_name": "Blake Sims",
@@ -230852,7 +230852,7 @@
       "depth_chart_order": 5,
       "depth_chart_position": "SWR",
       "number": 11,
-      "news_updated": 1796094347872
+      "news_updated": 1796157054895
     },
     "4917": {
       "full_name": "Daryl Virgies",
@@ -230963,7 +230963,7 @@
       "active": true,
       "age": 23,
       "years_exp": 1,
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "depth_chart_position": "RWR",
       "number": 0,
       "news_updated": 1796087747366
@@ -231204,16 +231204,16 @@
       "fantasy_positions": [
         "DB"
       ],
-      "team": "DAL",
+      "team": null,
       "status": "Active",
       "injury_status": null,
       "active": true,
       "age": 26,
       "years_exp": 4,
-      "depth_chart_order": 3,
-      "depth_chart_position": "FS",
+      "depth_chart_order": null,
+      "depth_chart_position": null,
       "number": 43,
-      "news_updated": 1792538146930
+      "news_updated": 1796160353135
     },
     "13412": {
       "full_name": "Kendrick Law",
