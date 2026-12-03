@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:34:19.036285Z",
+  "generated_at": "2026-12-03T19:57:55.309024Z",
   "season": 2026,
   "league": {
     "league_id": "1312845245053939712",
@@ -269,7 +269,7 @@
           "name": "David Montgomery",
           "position": "RB",
           "team": "HOU",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": true,
           "draft_round": 7
         },
@@ -342,7 +342,7 @@
           "name": "David Montgomery",
           "position": "RB",
           "team": "HOU",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": true,
           "draft_round": 7
         }
@@ -373,8 +373,8 @@
         "10219",
         "6786",
         "5947",
-        "11604",
-        "13286",
+        "4993",
+        "8408",
         "11792",
         "LAR"
       ],
@@ -383,12 +383,12 @@
         "11564",
         "11576",
         "11604",
-        "11631",
         "11792",
         "12490",
         "12534",
         "13286",
         "13414",
+        "4993",
         "5947",
         "6786",
         "7523",
@@ -438,27 +438,26 @@
           "name": "Jakobi Meyers",
           "position": "WR",
           "team": "JAX",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": false,
           "draft_round": 7
         },
         {
-          "player_id": "11604",
-          "name": "Brock Bowers",
+          "player_id": "4993",
+          "name": "Mike Gesicki",
           "position": "TE",
-          "team": "LV",
-          "injury_status": "Out",
-          "keeper": true,
-          "draft_round": 5
+          "team": "CIN",
+          "injury_status": null,
+          "keeper": false
         },
         {
-          "player_id": "13286",
-          "name": "Jadarian Price",
+          "player_id": "8408",
+          "name": "Jordan Mason",
           "position": "RB",
-          "team": "SEA",
+          "team": "MIN",
           "injury_status": null,
           "keeper": false,
-          "draft_round": 1
+          "draft_round": 3
         },
         {
           "player_id": "11792",
@@ -499,13 +498,13 @@
           "draft_round": 15
         },
         {
-          "player_id": "11631",
-          "name": "Brian Thomas Jr.",
-          "position": "WR",
-          "team": "JAX",
-          "injury_status": null,
+          "player_id": "11604",
+          "name": "Brock Bowers",
+          "position": "TE",
+          "team": "LV",
+          "injury_status": "Out",
           "keeper": true,
-          "draft_round": 7
+          "draft_round": 5
         },
         {
           "player_id": "12490",
@@ -526,6 +525,15 @@
           "draft_round": 13
         },
         {
+          "player_id": "13286",
+          "name": "Jadarian Price",
+          "position": "RB",
+          "team": "SEA",
+          "injury_status": null,
+          "keeper": false,
+          "draft_round": 1
+        },
+        {
           "player_id": "13414",
           "name": "Kaelon Black",
           "position": "RB",
@@ -533,27 +541,9 @@
           "injury_status": null,
           "keeper": false,
           "draft_round": 10
-        },
-        {
-          "player_id": "8408",
-          "name": "Jordan Mason",
-          "position": "RB",
-          "team": "MIN",
-          "injury_status": null,
-          "keeper": false,
-          "draft_round": 3
         }
       ],
       "keepers": [
-        {
-          "player_id": "11604",
-          "name": "Brock Bowers",
-          "position": "TE",
-          "team": "LV",
-          "injury_status": "Out",
-          "keeper": true,
-          "draft_round": 5
-        },
         {
           "player_id": "11564",
           "name": "Drake Maye",
@@ -564,13 +554,13 @@
           "draft_round": 8
         },
         {
-          "player_id": "11631",
-          "name": "Brian Thomas Jr.",
-          "position": "WR",
-          "team": "JAX",
-          "injury_status": null,
+          "player_id": "11604",
+          "name": "Brock Bowers",
+          "position": "TE",
+          "team": "LV",
+          "injury_status": "Out",
           "keeper": true,
-          "draft_round": 7
+          "draft_round": 5
         },
         {
           "player_id": "12490",
@@ -781,7 +771,7 @@
           "name": "Kenny Gainwell",
           "position": "RB",
           "team": "TB",
-          "injury_status": "Questionable",
+          "injury_status": "IR",
           "keeper": false,
           "draft_round": 11
         },
@@ -941,7 +931,7 @@
           "name": "Malik Nabers",
           "position": "WR",
           "team": "NYG",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": false,
           "draft_round": 2
         },
@@ -1136,7 +1126,7 @@
         "7569",
         "7564",
         "4217",
-        "12495",
+        "11586",
         "2747",
         "PHI"
       ],
@@ -1183,7 +1173,7 @@
           "name": "Kyren Williams",
           "position": "RB",
           "team": "LAR",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "keeper": true,
           "draft_round": 13
         },
@@ -1215,12 +1205,13 @@
           "draft_round": 9
         },
         {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
+          "player_id": "11586",
+          "name": "Blake Corum",
           "position": "RB",
-          "team": "MIA",
+          "team": "LAR",
           "injury_status": null,
-          "keeper": false
+          "keeper": true,
+          "draft_round": 12
         },
         {
           "player_id": "2747",
@@ -1243,13 +1234,12 @@
       ],
       "bench": [
         {
-          "player_id": "11586",
-          "name": "Blake Corum",
+          "player_id": "12495",
+          "name": "Ollie Gordon II",
           "position": "RB",
-          "team": "LAR",
-          "injury_status": null,
-          "keeper": true,
-          "draft_round": 12
+          "team": "MIA",
+          "injury_status": "Questionable",
+          "keeper": false
         },
         {
           "player_id": "12518",
@@ -1265,7 +1255,7 @@
           "name": "KC Concepcion Jr.",
           "position": "WR",
           "team": "CLE",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": false,
           "draft_round": 6
         },
@@ -1338,7 +1328,7 @@
           "name": "Kyren Williams",
           "position": "RB",
           "team": "LAR",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "keeper": true,
           "draft_round": 13
         },
@@ -1662,11 +1652,11 @@
       "starters_current": [
         "3294",
         "9221",
-        "5850",
+        "5967",
         "7547",
         "12501",
         "8210",
-        "5967",
+        "5850",
         "11533",
         "GB"
       ],
@@ -1708,13 +1698,13 @@
           "draft_round": 4
         },
         {
-          "player_id": "5850",
-          "name": "Josh Jacobs",
+          "player_id": "5967",
+          "name": "Tony Pollard",
           "position": "RB",
-          "team": "GB",
-          "injury_status": "Questionable",
+          "team": "TEN",
+          "injury_status": null,
           "keeper": false,
-          "draft_round": 2
+          "draft_round": 3
         },
         {
           "player_id": "7547",
@@ -1730,7 +1720,7 @@
           "name": "Matthew Golden",
           "position": "WR",
           "team": "GB",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": false,
           "draft_round": 5
         },
@@ -1743,13 +1733,13 @@
           "keeper": false
         },
         {
-          "player_id": "5967",
-          "name": "Tony Pollard",
+          "player_id": "5850",
+          "name": "Josh Jacobs",
           "position": "RB",
-          "team": "TEN",
-          "injury_status": null,
+          "team": "GB",
+          "injury_status": "Questionable",
           "keeper": false,
-          "draft_round": 3
+          "draft_round": 2
         },
         {
           "player_id": "11533",
@@ -1895,7 +1885,7 @@
       "owner": {
         "display_name": "dealin",
         "username": null,
-        "team_name": "Staff Infections"
+        "team_name": "Poppin chubas"
       },
       "record": {
         "wins": 5,
@@ -2052,7 +2042,7 @@
           "name": "Dallas Goedert",
           "position": "TE",
           "team": "PHI",
-          "injury_status": "Questionable",
+          "injury_status": "Doubtful",
           "keeper": false,
           "draft_round": 6
         },
@@ -2205,7 +2195,7 @@
           "name": "Caleb Williams",
           "position": "QB",
           "team": "CHI",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "keeper": true,
           "draft_round": 7
         },
@@ -2249,7 +2239,7 @@
           "name": "Darren Waller",
           "position": "TE",
           "team": "CAR",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": false
         },
         {
@@ -2301,7 +2291,7 @@
           "name": "Marvin Harrison Jr.",
           "position": "WR",
           "team": "HOU",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": false,
           "draft_round": 4
         },
@@ -2364,7 +2354,7 @@
           "name": "Caleb Williams",
           "position": "QB",
           "team": "CHI",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "keeper": true,
           "draft_round": 7
         },
@@ -2561,7 +2551,7 @@
           "name": "Carnell Tate",
           "position": "WR",
           "team": "TEN",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": false,
           "draft_round": 2
         },
@@ -2662,15 +2652,14 @@
         "CLE"
       ],
       "players_current": [
-        "11199",
         "11583",
+        "11655",
         "12185",
         "12474",
         "12492",
         "13296",
         "13301",
-        "6797",
-        "6806",
+        "13968",
         "6813",
         "7526",
         "8131",
@@ -2763,14 +2752,6 @@
       ],
       "bench": [
         {
-          "player_id": "11199",
-          "name": "Emari Demercado",
-          "position": "RB",
-          "team": "HOU",
-          "injury_status": null,
-          "keeper": false
-        },
-        {
           "player_id": "11583",
           "name": "Jonathon Brooks",
           "position": "RB",
@@ -2778,6 +2759,15 @@
           "injury_status": null,
           "keeper": false,
           "draft_round": 2
+        },
+        {
+          "player_id": "11655",
+          "name": "Tyrone Tracy Jr.",
+          "position": "RB",
+          "team": "NYG",
+          "injury_status": "IR",
+          "keeper": false,
+          "draft_round": 15
         },
         {
           "player_id": "12492",
@@ -2805,22 +2795,12 @@
           "keeper": false
         },
         {
-          "player_id": "6797",
-          "name": "Justin Herbert",
-          "position": "QB",
-          "team": "LAC",
-          "injury_status": "Questionable",
-          "keeper": true,
-          "draft_round": 7
-        },
-        {
-          "player_id": "6806",
-          "name": "J.K. Dobbins",
-          "position": "RB",
-          "team": "DEN",
+          "player_id": "13968",
+          "name": "Drew Stevens",
+          "position": "K",
+          "team": "WAS",
           "injury_status": null,
-          "keeper": true,
-          "draft_round": 9
+          "keeper": false
         },
         {
           "player_id": "9484",
@@ -2859,24 +2839,6 @@
           "injury_status": null,
           "keeper": true,
           "draft_round": 14
-        },
-        {
-          "player_id": "6797",
-          "name": "Justin Herbert",
-          "position": "QB",
-          "team": "LAC",
-          "injury_status": "Questionable",
-          "keeper": true,
-          "draft_round": 7
-        },
-        {
-          "player_id": "6806",
-          "name": "J.K. Dobbins",
-          "position": "RB",
-          "team": "DEN",
-          "injury_status": null,
-          "keeper": true,
-          "draft_round": 9
         }
       ]
     },
@@ -2962,7 +2924,7 @@
           "name": "Mike Evans",
           "position": "WR",
           "team": "SF",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": true,
           "draft_round": 6
         },
@@ -3052,7 +3014,7 @@
           "name": "Austin Ekeler",
           "position": "RB",
           "team": "WAS",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": false
         },
         {
@@ -3115,7 +3077,7 @@
           "name": "Mike Evans",
           "position": "WR",
           "team": "SF",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": true,
           "draft_round": 6
         },
@@ -4239,10 +4201,10 @@
     "html": "available_players.html",
     "csv": "available_players.csv",
     "all_json": "available_players_all.json",
-    "player_count": 2832,
+    "player_count": 2834,
     "valid": true,
     "is_provisional": false,
-    "generated_at": "2026-12-02T18:34:19.036285Z",
-    "stale_after": "2026-12-02T19:34:19.036285Z"
+    "generated_at": "2026-12-03T19:57:55.309024Z",
+    "stale_after": "2026-12-03T20:57:55.309024Z"
   }
 }

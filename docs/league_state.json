@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:34:15.039093Z",
+  "generated_at": "2026-12-03T19:57:49.066423Z",
   "season": 2026,
   "league": {
     "league_id": "1389347524489277440",
@@ -184,7 +184,7 @@
       "starters_current": [
         "6804",
         "12507",
-        "12495",
+        "8132",
         "6794",
         "12526",
         "8130",
@@ -230,12 +230,13 @@
           "draft_round": 2
         },
         {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
+          "player_id": "8132",
+          "name": "Tyler Allgeier",
           "position": "RB",
-          "team": "MIA",
+          "team": "ARI",
           "injury_status": null,
-          "keeper": false
+          "keeper": false,
+          "draft_round": 12
         },
         {
           "player_id": "6794",
@@ -269,7 +270,7 @@
           "name": "Carnell Tate",
           "position": "WR",
           "team": "TEN",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": false,
           "draft_round": 6
         },
@@ -311,6 +312,14 @@
           "draft_round": 3
         },
         {
+          "player_id": "12495",
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "team": "MIA",
+          "injury_status": "Questionable",
+          "keeper": false
+        },
+        {
           "player_id": "1945",
           "name": "Chris Boswell",
           "position": "K",
@@ -335,15 +344,6 @@
           "injury_status": null,
           "keeper": false,
           "draft_round": 7
-        },
-        {
-          "player_id": "8132",
-          "name": "Tyler Allgeier",
-          "position": "RB",
-          "team": "ARI",
-          "injury_status": null,
-          "keeper": false,
-          "draft_round": 12
         },
         {
           "player_id": "9758",
@@ -428,7 +428,7 @@
           "name": "Kyren Williams",
           "position": "RB",
           "team": "LAR",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "keeper": false,
           "draft_round": 3
         },
@@ -527,7 +527,7 @@
           "name": "David Montgomery",
           "position": "RB",
           "team": "HOU",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": false,
           "draft_round": 4
         },
@@ -535,7 +535,7 @@
           "player_id": "6806",
           "name": "J.K. Dobbins",
           "position": "RB",
-          "team": "DEN",
+          "team": null,
           "injury_status": null,
           "keeper": false,
           "draft_round": 8
@@ -749,7 +749,7 @@
           "name": "Tyler Higbee",
           "position": "TE",
           "team": "LAR",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "keeper": false
         },
         {
@@ -854,7 +854,7 @@
           "name": "Malik Nabers",
           "position": "WR",
           "team": "NYG",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": false,
           "draft_round": 3
         },
@@ -1119,7 +1119,7 @@
           "name": "Matthew Golden",
           "position": "WR",
           "team": "GB",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": false,
           "draft_round": 10
         },
@@ -1146,7 +1146,7 @@
           "name": "Austin Ekeler",
           "position": "RB",
           "team": "WAS",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": false
         },
         {
@@ -1192,9 +1192,9 @@
         "9221",
         "11584",
         "8144",
-        "8146",
-        "5844",
         "2216",
+        "5844",
+        "11586",
         "13968",
         "TB"
       ],
@@ -1254,13 +1254,13 @@
           "draft_round": 2
         },
         {
-          "player_id": "8146",
-          "name": "Garrett Wilson",
+          "player_id": "2216",
+          "name": "Mike Evans",
           "position": "WR",
-          "team": "NYJ",
-          "injury_status": null,
+          "team": "SF",
+          "injury_status": "Questionable",
           "keeper": false,
-          "draft_round": 4
+          "draft_round": 7
         },
         {
           "player_id": "5844",
@@ -1272,13 +1272,13 @@
           "draft_round": 15
         },
         {
-          "player_id": "2216",
-          "name": "Mike Evans",
-          "position": "WR",
-          "team": "SF",
+          "player_id": "11586",
+          "name": "Blake Corum",
+          "position": "RB",
+          "team": "LAR",
           "injury_status": null,
           "keeper": false,
-          "draft_round": 7
+          "draft_round": 8
         },
         {
           "player_id": "13968",
@@ -1298,15 +1298,6 @@
         }
       ],
       "bench": [
-        {
-          "player_id": "11586",
-          "name": "Blake Corum",
-          "position": "RB",
-          "team": "LAR",
-          "injury_status": null,
-          "keeper": false,
-          "draft_round": 8
-        },
         {
           "player_id": "11624",
           "name": "Xavier Worthy",
@@ -1339,9 +1330,18 @@
           "name": "Jakobi Meyers",
           "position": "WR",
           "team": "JAX",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": false,
           "draft_round": 10
+        },
+        {
+          "player_id": "8146",
+          "name": "Garrett Wilson",
+          "position": "WR",
+          "team": "NYJ",
+          "injury_status": null,
+          "keeper": false,
+          "draft_round": 4
         },
         {
           "player_id": "9500",
@@ -1383,7 +1383,7 @@
         "budget_used": 0
       },
       "starters_current": [
-        "9228",
+        "4943",
         "4199",
         "6790",
         "7547",
@@ -1391,7 +1391,7 @@
         "8131",
         "12514",
         "7839",
-        "0"
+        "BUF"
       ],
       "players_current": [
         "11620",
@@ -1413,10 +1413,10 @@
       ],
       "starters": [
         {
-          "player_id": "9228",
-          "name": "Bryce Young",
+          "player_id": "4943",
+          "name": "Sam Darnold",
           "position": "QB",
-          "team": "CAR",
+          "team": "SEA",
           "injury_status": null,
           "keeper": false
         },
@@ -1482,6 +1482,14 @@
           "injury_status": null,
           "keeper": false,
           "draft_round": 15
+        },
+        {
+          "player_id": "BUF",
+          "name": "Buffalo",
+          "position": "DEF",
+          "team": "BUF",
+          "injury_status": null,
+          "keeper": false
         }
       ],
       "bench": [
@@ -1498,7 +1506,7 @@
           "name": "Marvin Harrison Jr.",
           "position": "WR",
           "team": "HOU",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": false,
           "draft_round": 7
         },
@@ -1530,14 +1538,6 @@
           "draft_round": 9
         },
         {
-          "player_id": "4943",
-          "name": "Sam Darnold",
-          "position": "QB",
-          "team": "SEA",
-          "injury_status": null,
-          "keeper": false
-        },
-        {
           "player_id": "7543",
           "name": "Travis Etienne Jr.",
           "position": "RB",
@@ -1547,10 +1547,10 @@
           "draft_round": 4
         },
         {
-          "player_id": "BUF",
-          "name": "Buffalo",
-          "position": "DEF",
-          "team": "BUF",
+          "player_id": "9228",
+          "name": "Bryce Young",
+          "position": "QB",
+          "team": "CAR",
           "injury_status": null,
           "keeper": false
         }
@@ -1639,7 +1639,7 @@
           "name": "KC Concepcion Jr.",
           "position": "WR",
           "team": "CLE",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": false,
           "draft_round": 8
         },
@@ -1898,7 +1898,7 @@
           "name": "Caleb Williams",
           "position": "QB",
           "team": "CHI",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "keeper": false,
           "draft_round": 7
         },
@@ -1980,7 +1980,7 @@
         "8151",
         "5967",
         "11635",
-        "13281",
+        "13294",
         "0",
         "8138",
         "3678",
@@ -2042,13 +2042,13 @@
           "draft_round": 3
         },
         {
-          "player_id": "13281",
-          "name": "Jordyn Tyson",
+          "player_id": "13294",
+          "name": "Makai Lemon",
           "position": "WR",
-          "team": "NO",
+          "team": "PHI",
           "injury_status": null,
           "keeper": false,
-          "draft_round": 9
+          "draft_round": 8
         },
         {
           "player_id": "8138",
@@ -2114,6 +2114,15 @@
           "draft_round": 4
         },
         {
+          "player_id": "13281",
+          "name": "Jordyn Tyson",
+          "position": "WR",
+          "team": "NO",
+          "injury_status": null,
+          "keeper": false,
+          "draft_round": 9
+        },
+        {
           "player_id": "13286",
           "name": "Jadarian Price",
           "position": "RB",
@@ -2130,15 +2139,6 @@
           "injury_status": null,
           "keeper": false,
           "draft_round": 12
-        },
-        {
-          "player_id": "13294",
-          "name": "Makai Lemon",
-          "position": "WR",
-          "team": "PHI",
-          "injury_status": null,
-          "keeper": false,
-          "draft_round": 8
         },
         {
           "player_id": "5995",
@@ -2240,7 +2240,7 @@
           "name": "Jerry Jeudy",
           "position": "WR",
           "team": "CLE",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": false
         },
         {
@@ -3657,10 +3657,10 @@
     "html": "available_players.html",
     "csv": "available_players.csv",
     "all_json": "available_players_all.json",
-    "player_count": 2833,
+    "player_count": 2834,
     "valid": true,
     "is_provisional": false,
-    "generated_at": "2026-12-02T18:34:15.039093Z",
-    "stale_after": "2026-12-02T19:34:15.039093Z"
+    "generated_at": "2026-12-03T19:57:49.066423Z",
+    "stale_after": "2026-12-03T20:57:49.066423Z"
   }
 }
