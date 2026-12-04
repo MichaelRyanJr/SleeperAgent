@@ -130,7 +130,7 @@
   {
     "roster_id": 8,
     "opponent_roster_id": 1,
-    "points": 0.0,
+    "points": 8.0,
     "starters": [
       {
         "player_id": "7523",
@@ -258,7 +258,7 @@
   {
     "roster_id": 2,
     "opponent_roster_id": 11,
-    "points": 0.0,
+    "points": 2.0,
     "starters": [
       {
         "player_id": "3163",
@@ -564,13 +564,6 @@
         "position": "K",
         "team": "NYG",
         "injury_status": null
-      },
-      {
-        "player_id": "CHI",
-        "name": "Chicago",
-        "position": "DEF",
-        "team": "CHI",
-        "injury_status": null
       }
     ],
     "bench": [
@@ -629,19 +622,26 @@
         "position": "RB",
         "team": "NYG",
         "injury_status": null
+      },
+      {
+        "player_id": "PHI",
+        "name": "Philadelphia",
+        "position": "DEF",
+        "team": "PHI",
+        "injury_status": null
       }
     ]
   },
   {
     "roster_id": 10,
     "opponent_roster_id": 3,
-    "points": 0.0,
+    "points": 17.5,
     "starters": [
       {
-        "player_id": "12522",
-        "name": "Cam Ward",
+        "player_id": "11565",
+        "name": "J.J. McCarthy",
         "position": "QB",
-        "team": "TEN",
+        "team": "NYG",
         "injury_status": null
       },
       {
@@ -696,13 +696,6 @@
     ],
     "bench": [
       {
-        "player_id": "11565",
-        "name": "J.J. McCarthy",
-        "position": "QB",
-        "team": "NYG",
-        "injury_status": null
-      },
-      {
         "player_id": "12492",
         "name": "Pat Bryant",
         "position": "WR",
@@ -722,6 +715,13 @@
         "position": "TE",
         "team": "CHI",
         "injury_status": "Out"
+      },
+      {
+        "player_id": "12522",
+        "name": "Cam Ward",
+        "position": "QB",
+        "team": "TEN",
+        "injury_status": null
       },
       {
         "player_id": "13281",
@@ -901,17 +901,17 @@
         "injury_status": null
       },
       {
-        "player_id": "6813",
-        "name": "Jonathan Taylor",
+        "player_id": "7611",
+        "name": "Rhamondre Stevenson",
         "position": "RB",
-        "team": "IND",
+        "team": "NE",
         "injury_status": null
       },
       {
-        "player_id": "3198",
-        "name": "Derrick Henry",
+        "player_id": "8136",
+        "name": "Rachaad White",
         "position": "RB",
-        "team": "BAL",
+        "team": "WAS",
         "injury_status": null
       },
       {
@@ -943,10 +943,10 @@
         "injury_status": "Questionable"
       },
       {
-        "player_id": "5119",
-        "name": "Jason Sanders",
+        "player_id": "13545",
+        "name": "Trey Smack",
         "position": "K",
-        "team": "NYJ",
+        "team": "GB",
         "injury_status": null
       },
       {
@@ -973,6 +973,20 @@
         "injury_status": null
       },
       {
+        "player_id": "3198",
+        "name": "Derrick Henry",
+        "position": "RB",
+        "team": "BAL",
+        "injury_status": null
+      },
+      {
+        "player_id": "6813",
+        "name": "Jonathan Taylor",
+        "position": "RB",
+        "team": "IND",
+        "injury_status": null
+      },
+      {
         "player_id": "6865",
         "name": "Colby Parkinson",
         "position": "TE",
@@ -985,20 +999,6 @@
         "position": "QB",
         "team": "PHI",
         "injury_status": "IR"
-      },
-      {
-        "player_id": "7611",
-        "name": "Rhamondre Stevenson",
-        "position": "RB",
-        "team": "NE",
-        "injury_status": null
-      },
-      {
-        "player_id": "8136",
-        "name": "Rachaad White",
-        "position": "RB",
-        "team": "WAS",
-        "injury_status": null
       },
       {
         "player_id": "9511",
@@ -1140,7 +1140,7 @@
   {
     "roster_id": 6,
     "opponent_roster_id": 5,
-    "points": 0.0,
+    "points": 12.0,
     "starters": [
       {
         "player_id": "4984",
@@ -1382,7 +1382,7 @@
   {
     "roster_id": 9,
     "opponent_roster_id": 7,
-    "points": 0.0,
+    "points": 13.2,
     "starters": [
       {
         "player_id": "4046",
