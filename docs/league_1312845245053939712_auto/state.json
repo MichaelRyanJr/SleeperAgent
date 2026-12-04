@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:11:47.128795Z",
+  "generated_at": "2026-12-04T19:08:27.798975Z",
   "season": 2026,
   "league": {
     "league_id": "1312845245053939712",
@@ -861,7 +861,7 @@
       },
       "starters_current": [
         "9228",
-        "12533",
+        "2359",
         "11643",
         "9502",
         "11632",
@@ -881,12 +881,12 @@
         "13294",
         "13322",
         "13424",
+        "2359",
         "7042",
         "9226",
         "9228",
         "9493",
         "9502",
-        "9756",
         "HOU",
         "SEA"
       ],
@@ -900,13 +900,12 @@
           "keeper": false
         },
         {
-          "player_id": "12533",
-          "name": "Jacory Croskey-Merritt",
+          "player_id": "2359",
+          "name": "Ameer Abdullah",
           "position": "RB",
-          "team": "WAS",
+          "team": "JAX",
           "injury_status": null,
-          "keeper": true,
-          "draft_round": 9
+          "keeper": false
         },
         {
           "player_id": "11643",
@@ -988,6 +987,15 @@
           "draft_round": 7
         },
         {
+          "player_id": "12533",
+          "name": "Jacory Croskey-Merritt",
+          "position": "RB",
+          "team": "WAS",
+          "injury_status": null,
+          "keeper": true,
+          "draft_round": 9
+        },
+        {
           "player_id": "13269",
           "name": "Fernando Mendoza",
           "position": "QB",
@@ -1032,15 +1040,6 @@
           "draft_round": 14
         },
         {
-          "player_id": "9756",
-          "name": "Jordan Addison",
-          "position": "WR",
-          "team": "MIN",
-          "injury_status": "Questionable",
-          "keeper": false,
-          "draft_round": 6
-        },
-        {
           "player_id": "SEA",
           "name": "Seattle",
           "position": "DEF",
@@ -1051,15 +1050,6 @@
         }
       ],
       "keepers": [
-        {
-          "player_id": "12533",
-          "name": "Jacory Croskey-Merritt",
-          "position": "RB",
-          "team": "WAS",
-          "injury_status": null,
-          "keeper": true,
-          "draft_round": 9
-        },
         {
           "player_id": "11620",
           "name": "Rome Odunze",
@@ -1086,6 +1076,15 @@
           "injury_status": "Out",
           "keeper": true,
           "draft_round": 7
+        },
+        {
+          "player_id": "12533",
+          "name": "Jacory Croskey-Merritt",
+          "position": "RB",
+          "team": "WAS",
+          "injury_status": null,
+          "keeper": true,
+          "draft_round": 9
         },
         {
           "player_id": "9226",
@@ -1665,10 +1664,10 @@
         "12501",
         "3294",
         "3321",
-        "4147",
         "5846",
         "5850",
         "5967",
+        "5995",
         "7021",
         "7547",
         "8134",
@@ -1785,14 +1784,6 @@
           "keeper": false
         },
         {
-          "player_id": "4147",
-          "name": "Samaje Perine",
-          "position": "RB",
-          "team": "CIN",
-          "injury_status": null,
-          "keeper": false
-        },
-        {
           "player_id": "5846",
           "name": "DK Metcalf",
           "position": "WR",
@@ -1800,6 +1791,14 @@
           "injury_status": null,
           "keeper": false,
           "draft_round": 3
+        },
+        {
+          "player_id": "5995",
+          "name": "Justice Hill",
+          "position": "RB",
+          "team": "BAL",
+          "injury_status": null,
+          "keeper": false
         },
         {
           "player_id": "7021",
@@ -4202,7 +4201,7 @@
     "player_count": 2833,
     "valid": true,
     "is_provisional": false,
-    "generated_at": "2026-12-04T10:11:47.128795Z",
-    "stale_after": "2026-12-04T11:11:47.128795Z"
+    "generated_at": "2026-12-04T19:08:27.798975Z",
+    "stale_after": "2026-12-04T20:08:27.798975Z"
   }
 }
