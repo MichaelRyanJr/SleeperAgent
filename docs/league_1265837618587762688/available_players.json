@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T09:51:36.307107Z",
-  "stale_after": "2026-12-05T10:51:36.307107Z",
+  "generated_at": "2026-12-05T18:31:39.696848Z",
+  "stale_after": "2026-12-05T19:31:39.696848Z",
   "league_id": "1389347524489277440",
   "league_name": "Ryan Fantasy Football",
   "season": "2026",
@@ -10,24 +10,24 @@
   "is_provisional": false,
   "availability_basis": "current_rosters",
   "sources": {
-    "snapshot_started_at": "2026-12-05T09:51:32.830456Z",
+    "snapshot_started_at": "2026-12-05T18:31:34.614106Z",
     "league": {
       "url": "https://api.sleeper.app/v1/league/1389347524489277440",
-      "fetched_at": "2026-12-05T09:51:32.935913Z"
+      "fetched_at": "2026-12-05T18:31:34.770108Z"
     },
     "drafts": {
       "url": "https://api.sleeper.app/v1/league/1389347524489277440/drafts",
-      "fetched_at": "2026-12-05T09:51:33.069432Z"
+      "fetched_at": "2026-12-05T18:31:35.062433Z"
     },
     "draft_picks": [
       {
         "url": "https://api.sleeper.app/v1/draft/1389347524489277441/picks",
-        "fetched_at": "2026-12-05T09:51:33.171023Z"
+        "fetched_at": "2026-12-05T18:31:35.203598Z"
       }
     ],
     "rosters": {
       "url": "https://api.sleeper.app/v1/league/1389347524489277440/rosters",
-      "fetched_at": "2026-12-05T09:51:33.236771Z"
+      "fetched_at": "2026-12-05T18:31:35.342485Z"
     },
     "players": {
       "url": "https://api.sleeper.app/v1/players/nfl",
@@ -51,9 +51,9 @@
   "excluded_draft_only_count": 0,
   "excluded_owned_ids_missing_from_catalog": [],
   "catalog_player_count": 12229,
-  "default_player_count": 2834,
+  "default_player_count": 2833,
   "all_player_count": 4189,
-  "player_count": 2834,
+  "player_count": 2833,
   "position_counts": {
     "CB": 1,
     "DB": 1,
@@ -65,7 +65,7 @@
     "RB": 560,
     "SS": 1,
     "TE": 550,
-    "WR": 1182
+    "WR": 1181
   },
   "view": "active_or_nfl_affiliated_candidates",
   "players": [
@@ -46015,32 +46015,6 @@
       "depth_chart_order": null,
       "depth_chart_position": null,
       "news_updated": 1793855442001,
-      "in_default_view": true,
-      "availability": "unrostered_at_snapshot",
-      "waiver_status": "unknown",
-      "claim_deadline": null,
-      "can_add_now": null,
-      "current_season_draft_round": null
-    },
-    {
-      "player_id": "13394",
-      "name": "Josh Cameron",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "eligible_positions": [
-        "WR"
-      ],
-      "team": "JAX",
-      "age": 23,
-      "years_exp": 0,
-      "status": "Active",
-      "injury_status": null,
-      "active": true,
-      "depth_chart_order": 2,
-      "depth_chart_position": "SWR",
-      "news_updated": 1796429412169,
       "in_default_view": true,
       "availability": "unrostered_at_snapshot",
       "waiver_status": "unknown",

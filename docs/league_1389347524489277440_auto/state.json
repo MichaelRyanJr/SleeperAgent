@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:51:36.307107Z",
+  "generated_at": "2026-12-05T18:31:39.696848Z",
   "season": 2026,
   "league": {
     "league_id": "1389347524489277440",
@@ -807,13 +807,13 @@
         "11566",
         "11632",
         "12474",
+        "13394",
         "1479",
         "4147",
         "6801",
         "7042",
         "7569",
         "8142",
-        "8154",
         "8155",
         "8183",
         "8210",
@@ -913,6 +913,14 @@
           "draft_round": 10
         },
         {
+          "player_id": "13394",
+          "name": "Josh Cameron",
+          "position": "WR",
+          "team": "JAX",
+          "injury_status": null,
+          "keeper": false
+        },
+        {
           "player_id": "1479",
           "name": "Keenan Allen",
           "position": "WR",
@@ -938,15 +946,6 @@
           "injury_status": "IR",
           "keeper": false,
           "draft_round": 8
-        },
-        {
-          "player_id": "8154",
-          "name": "Brian Robinson Jr.",
-          "position": "RB",
-          "team": "ATL",
-          "injury_status": "IR",
-          "keeper": false,
-          "draft_round": 14
         },
         {
           "player_id": "8183",
@@ -1194,7 +1193,7 @@
         "11584",
         "8144",
         "5947",
-        "5844",
+        "12506",
         "11586",
         "13968",
         "TB"
@@ -1264,13 +1263,13 @@
           "draft_round": 10
         },
         {
-          "player_id": "5844",
-          "name": "T.J. Hockenson",
+          "player_id": "12506",
+          "name": "Harold Fannin Jr.",
           "position": "TE",
-          "team": "MIN",
-          "injury_status": null,
+          "team": "CLE",
+          "injury_status": "Questionable",
           "keeper": false,
-          "draft_round": 15
+          "draft_round": 6
         },
         {
           "player_id": "11586",
@@ -1309,15 +1308,6 @@
           "draft_round": 13
         },
         {
-          "player_id": "12506",
-          "name": "Harold Fannin Jr.",
-          "position": "TE",
-          "team": "CLE",
-          "injury_status": "Questionable",
-          "keeper": false,
-          "draft_round": 6
-        },
-        {
           "player_id": "2216",
           "name": "Mike Evans",
           "position": "WR",
@@ -1334,6 +1324,15 @@
           "injury_status": null,
           "keeper": false,
           "draft_round": 12
+        },
+        {
+          "player_id": "5844",
+          "name": "T.J. Hockenson",
+          "position": "TE",
+          "team": "MIN",
+          "injury_status": null,
+          "keeper": false,
+          "draft_round": 15
         },
         {
           "player_id": "8146",
@@ -3658,10 +3657,10 @@
     "html": "available_players.html",
     "csv": "available_players.csv",
     "all_json": "available_players_all.json",
-    "player_count": 2834,
+    "player_count": 2833,
     "valid": true,
     "is_provisional": false,
-    "generated_at": "2026-12-05T09:51:36.307107Z",
-    "stale_after": "2026-12-05T10:51:36.307107Z"
+    "generated_at": "2026-12-05T18:31:39.696848Z",
+    "stale_after": "2026-12-05T19:31:39.696848Z"
   }
 }

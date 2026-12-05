@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:51:40.203851Z",
+  "generated_at": "2026-12-05T18:31:45.359920Z",
   "season": 2026,
   "league": {
     "league_id": "1312845245053939712",
@@ -602,13 +602,13 @@
         "budget_used": 0
       },
       "starters_current": [
-        "0",
+        "8183",
         "11584",
         "7588",
         "12526",
         "10229",
         "8130",
-        "12527",
+        "13394",
         "6650",
         "TB"
       ],
@@ -633,6 +633,15 @@
         "TB"
       ],
       "starters": [
+        {
+          "player_id": "8183",
+          "name": "Brock Purdy",
+          "position": "QB",
+          "team": "SF",
+          "injury_status": "Questionable",
+          "keeper": false,
+          "draft_round": 14
+        },
         {
           "player_id": "11584",
           "name": "Bucky Irving",
@@ -679,13 +688,12 @@
           "draft_round": 12
         },
         {
-          "player_id": "12527",
-          "name": "Ashton Jeanty",
-          "position": "RB",
-          "team": "LV",
+          "player_id": "13394",
+          "name": "Josh Cameron",
+          "position": "WR",
+          "team": "JAX",
           "injury_status": null,
-          "keeper": false,
-          "draft_round": 1
+          "keeper": false
         },
         {
           "player_id": "6650",
@@ -713,6 +721,15 @@
           "injury_status": "IR",
           "keeper": false,
           "draft_round": 9
+        },
+        {
+          "player_id": "12527",
+          "name": "Ashton Jeanty",
+          "position": "RB",
+          "team": "LV",
+          "injury_status": null,
+          "keeper": false,
+          "draft_round": 1
         },
         {
           "player_id": "13274",
@@ -749,14 +766,6 @@
           "draft_round": 12
         },
         {
-          "player_id": "13394",
-          "name": "Josh Cameron",
-          "position": "WR",
-          "team": "JAX",
-          "injury_status": null,
-          "keeper": false
-        },
-        {
           "player_id": "13417",
           "name": "De'Zhaun Stribling",
           "position": "WR",
@@ -764,15 +773,6 @@
           "injury_status": "IR",
           "keeper": false,
           "draft_round": 4
-        },
-        {
-          "player_id": "8183",
-          "name": "Brock Purdy",
-          "position": "QB",
-          "team": "SF",
-          "injury_status": "Questionable",
-          "keeper": false,
-          "draft_round": 14
         },
         {
           "player_id": "9487",
@@ -4200,7 +4200,7 @@
     "player_count": 2833,
     "valid": true,
     "is_provisional": false,
-    "generated_at": "2026-12-05T09:51:40.203851Z",
-    "stale_after": "2026-12-05T10:51:40.203851Z"
+    "generated_at": "2026-12-05T18:31:45.359920Z",
+    "stale_after": "2026-12-05T19:31:45.359920Z"
   }
 }
