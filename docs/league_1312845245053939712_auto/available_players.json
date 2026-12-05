@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T01:46:33.862271Z",
-  "stale_after": "2026-12-05T02:46:33.862271Z",
+  "generated_at": "2026-12-05T09:51:40.203851Z",
+  "stale_after": "2026-12-05T10:51:40.203851Z",
   "league_id": "1312845245053939712",
   "league_name": "Grub from the Fantasy",
   "season": "2026",
@@ -10,24 +10,24 @@
   "is_provisional": false,
   "availability_basis": "current_rosters",
   "sources": {
-    "snapshot_started_at": "2026-12-05T01:46:30.263115Z",
+    "snapshot_started_at": "2026-12-05T09:51:36.786853Z",
     "league": {
       "url": "https://api.sleeper.app/v1/league/1312845245053939712",
-      "fetched_at": "2026-12-05T01:46:30.336456Z"
+      "fetched_at": "2026-12-05T09:51:36.842017Z"
     },
     "drafts": {
       "url": "https://api.sleeper.app/v1/league/1312845245053939712/drafts",
-      "fetched_at": "2026-12-05T01:46:30.511375Z"
+      "fetched_at": "2026-12-05T09:51:36.987953Z"
     },
     "draft_picks": [
       {
         "url": "https://api.sleeper.app/v1/draft/1312845245062348800/picks",
-        "fetched_at": "2026-12-05T01:46:30.646027Z"
+        "fetched_at": "2026-12-05T09:51:37.040277Z"
       }
     ],
     "rosters": {
       "url": "https://api.sleeper.app/v1/league/1312845245053939712/rosters",
-      "fetched_at": "2026-12-05T01:46:30.739632Z"
+      "fetched_at": "2026-12-05T09:51:37.129715Z"
     },
     "players": {
       "url": "https://api.sleeper.app/v1/players/nfl",
@@ -62,10 +62,10 @@
     "K": 136,
     "P": 4,
     "QB": 322,
-    "RB": 559,
+    "RB": 558,
     "SS": 1,
     "TE": 547,
-    "WR": 1181
+    "WR": 1182
   },
   "view": "active_or_nfl_affiliated_candidates",
   "players": [
@@ -14838,32 +14838,6 @@
       "depth_chart_order": null,
       "depth_chart_position": null,
       "news_updated": 1791922849188,
-      "in_default_view": true,
-      "availability": "unrostered_at_snapshot",
-      "waiver_status": "unknown",
-      "claim_deadline": null,
-      "can_add_now": null,
-      "current_season_draft_round": null
-    },
-    {
-      "player_id": "6130",
-      "name": "Devin Singletary",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "eligible_positions": [
-        "RB"
-      ],
-      "team": "NYG",
-      "age": 29,
-      "years_exp": 7,
-      "status": "Active",
-      "injury_status": null,
-      "active": true,
-      "depth_chart_order": 1,
-      "depth_chart_position": "RB",
-      "news_updated": 1796423111303,
       "in_default_view": true,
       "availability": "unrostered_at_snapshot",
       "waiver_status": "unknown",
@@ -43993,6 +43967,32 @@
       "claim_deadline": null,
       "can_add_now": null,
       "current_season_draft_round": null
+    },
+    {
+      "player_id": "4037",
+      "name": "Chris Godwin Jr.",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "eligible_positions": [
+        "WR"
+      ],
+      "team": "TB",
+      "age": 30,
+      "years_exp": 9,
+      "status": "Active",
+      "injury_status": null,
+      "active": true,
+      "depth_chart_order": 2,
+      "depth_chart_position": "SWR",
+      "news_updated": 1796418910743,
+      "in_default_view": true,
+      "availability": "unrostered_at_snapshot",
+      "waiver_status": "unknown",
+      "claim_deadline": null,
+      "can_add_now": null,
+      "current_season_draft_round": 7
     },
     {
       "player_id": "3269",
