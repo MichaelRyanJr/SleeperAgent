@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:08:21.551644Z",
+  "generated_at": "2026-12-05T01:46:29.676235Z",
   "season": 2026,
   "league": {
     "league_id": "1389347524489277440",
@@ -307,7 +307,7 @@
           "name": "Cam Skattebo",
           "position": "RB",
           "team": "NYG",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "keeper": false,
           "draft_round": 3
         },
@@ -316,7 +316,7 @@
           "name": "Ollie Gordon II",
           "position": "RB",
           "team": "MIA",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "keeper": false
         },
         {
@@ -455,7 +455,7 @@
           "name": "Deebo Samuel Sr.",
           "position": "WR",
           "team": "SF",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "keeper": false,
           "draft_round": 11
         },
@@ -527,7 +527,7 @@
           "name": "David Montgomery",
           "position": "RB",
           "team": "HOU",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "keeper": false,
           "draft_round": 4
         },
@@ -1048,7 +1048,7 @@
           "name": "Bhayshul Tuten",
           "position": "RB",
           "team": "JAX",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "keeper": false,
           "draft_round": 5
         },
@@ -1075,7 +1075,7 @@
           "name": "Brenton Strange",
           "position": "TE",
           "team": "JAX",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "keeper": false,
           "draft_round": 15
         },
@@ -1147,7 +1147,7 @@
           "name": "Austin Ekeler",
           "position": "RB",
           "team": "WAS",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "keeper": false
         },
         {
@@ -1193,7 +1193,7 @@
         "9221",
         "11584",
         "8144",
-        "2216",
+        "5947",
         "5844",
         "11586",
         "13968",
@@ -1255,13 +1255,13 @@
           "draft_round": 2
         },
         {
-          "player_id": "2216",
-          "name": "Mike Evans",
+          "player_id": "5947",
+          "name": "Jakobi Meyers",
           "position": "WR",
-          "team": "SF",
-          "injury_status": "Questionable",
+          "team": "JAX",
+          "injury_status": null,
           "keeper": false,
-          "draft_round": 7
+          "draft_round": 10
         },
         {
           "player_id": "5844",
@@ -1318,6 +1318,15 @@
           "draft_round": 6
         },
         {
+          "player_id": "2216",
+          "name": "Mike Evans",
+          "position": "WR",
+          "team": "SF",
+          "injury_status": "Questionable",
+          "keeper": false,
+          "draft_round": 7
+        },
+        {
           "player_id": "4035",
           "name": "Alvin Kamara",
           "position": "RB",
@@ -1325,15 +1334,6 @@
           "injury_status": null,
           "keeper": false,
           "draft_round": 12
-        },
-        {
-          "player_id": "5947",
-          "name": "Jakobi Meyers",
-          "position": "WR",
-          "team": "JAX",
-          "injury_status": "Questionable",
-          "keeper": false,
-          "draft_round": 10
         },
         {
           "player_id": "8146",
@@ -1534,7 +1534,7 @@
           "name": "Matthew Stafford",
           "position": "QB",
           "team": "LAR",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": false,
           "draft_round": 9
         },
@@ -1640,7 +1640,7 @@
           "name": "KC Concepcion Jr.",
           "position": "WR",
           "team": "CLE",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "keeper": false,
           "draft_round": 8
         },
@@ -1825,7 +1825,7 @@
           "name": "Saquon Barkley",
           "position": "RB",
           "team": "PHI",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "keeper": false,
           "draft_round": 1
         },
@@ -1852,7 +1852,7 @@
           "name": "Tank Dell",
           "position": "WR",
           "team": "HOU",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": false,
           "draft_round": 13
         },
@@ -2128,7 +2128,7 @@
           "name": "Jadarian Price",
           "position": "RB",
           "team": "SEA",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "keeper": false,
           "draft_round": 5
         },
@@ -2154,7 +2154,7 @@
           "name": "Parker Washington",
           "position": "WR",
           "team": "JAX",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "keeper": false,
           "draft_round": 6
         }
@@ -2241,7 +2241,7 @@
           "name": "Jerry Jeudy",
           "position": "WR",
           "team": "CLE",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "keeper": false
         },
         {
@@ -2542,7 +2542,7 @@
           "name": "Keaton Mitchell",
           "position": "RB",
           "team": "LAC",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "keeper": false,
           "draft_round": 13
         },
@@ -3661,7 +3661,7 @@
     "player_count": 2834,
     "valid": true,
     "is_provisional": false,
-    "generated_at": "2026-12-04T19:08:21.551644Z",
-    "stale_after": "2026-12-04T20:08:21.551644Z"
+    "generated_at": "2026-12-05T01:46:29.676235Z",
+    "stale_after": "2026-12-05T02:46:29.676235Z"
   }
 }

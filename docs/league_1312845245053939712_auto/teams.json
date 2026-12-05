@@ -68,7 +68,7 @@
         "name": "David Montgomery",
         "position": "RB",
         "team": "HOU",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "keeper": true,
         "draft_round": 7
       }
@@ -116,7 +116,7 @@
         "name": "Bhayshul Tuten",
         "position": "RB",
         "team": "JAX",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "keeper": true,
         "draft_round": 10
       },
@@ -557,7 +557,7 @@
         "name": "Matthew Stafford",
         "position": "QB",
         "team": "LAR",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "keeper": true,
         "draft_round": 13
       },
@@ -763,15 +763,6 @@
         "draft_round": 14
       },
       {
-        "player_id": "12481",
-        "name": "Cam Skattebo",
-        "position": "RB",
-        "team": "NYG",
-        "injury_status": "Questionable",
-        "keeper": true,
-        "draft_round": 4
-      },
-      {
         "player_id": "8136",
         "name": "Rachaad White",
         "position": "RB",
@@ -797,6 +788,15 @@
         "injury_status": null,
         "keeper": true,
         "draft_round": 13
+      },
+      {
+        "player_id": "12481",
+        "name": "Cam Skattebo",
+        "position": "RB",
+        "team": "NYG",
+        "injury_status": "Out",
+        "keeper": true,
+        "draft_round": 4
       },
       {
         "player_id": "8155",

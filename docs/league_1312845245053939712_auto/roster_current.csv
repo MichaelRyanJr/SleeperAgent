@@ -14,14 +14,14 @@ roster_id,slot,player_id,name,position,team,injury_status,is_starter,keeper
 1,,12718,Konata Mumpfield,WR,LAR,,0,0
 1,,13305,Mike Washington Jr.,RB,LV,,0,0
 1,,4035,Alvin Kamara,RB,NO,,0,0
-1,,5892,David Montgomery,RB,HOU,Questionable,0,1
+1,,5892,David Montgomery,RB,HOU,,0,1
 1,,8142,Alec Pierce,WR,IND,IR,0,0
 1,,9482,Michael Mayer,TE,LV,,0,0
 2,1,7523,Trevor Lawrence,QB,JAX,,1,0
 2,2,9753,Zach Charbonnet,RB,SEA,,1,0
 2,3,10219,Chris Rodriguez Jr.,RB,JAX,,1,0
 2,4,6786,CeeDee Lamb,WR,DAL,,1,0
-2,5,5947,Jakobi Meyers,WR,JAX,Questionable,1,0
+2,5,5947,Jakobi Meyers,WR,JAX,,1,0
 2,6,4993,Mike Gesicki,TE,CIN,,1,0
 2,7,8408,Jordan Mason,RB,MIN,,1,0
 2,8,11792,Will Reichard,K,MIN,,1,0
@@ -29,9 +29,9 @@ roster_id,slot,player_id,name,position,team,injury_status,is_starter,keeper
 2,,11564,Drake Maye,QB,NE,Out,0,1
 2,,11576,Braelon Allen,RB,NYJ,,0,0
 2,,11604,Brock Bowers,TE,LV,Out,0,1
-2,,12490,Bhayshul Tuten,RB,JAX,Questionable,0,1
+2,,12490,Bhayshul Tuten,RB,JAX,Out,0,1
 2,,12534,Kyle Monangai,RB,CHI,,0,1
-2,,13286,Jadarian Price,RB,SEA,,0,0
+2,,13286,Jadarian Price,RB,SEA,Questionable,0,0
 2,,13414,Kaelon Black,RB,SF,,0,0
 3,1,11584,Bucky Irving,RB,TB,,1,1
 3,2,7588,Javonte Williams,RB,DAL,,1,1
@@ -49,12 +49,12 @@ roster_id,slot,player_id,name,position,team,injury_status,is_starter,keeper
 3,,13394,Josh Cameron,WR,JAX,,0,0
 3,,13417,De'Zhaun Stribling,WR,SF,IR,0,0
 3,,8183,Brock Purdy,QB,SF,Questionable,0,0
-3,,9487,Parker Washington,WR,JAX,Questionable,0,0
+3,,9487,Parker Washington,WR,JAX,Out,0,0
 3,,9506,Sean Tucker,RB,TB,,0,0
 4,1,9228,Bryce Young,QB,CAR,,1,0
 4,2,2359,Ameer Abdullah,RB,JAX,,1,0
 4,3,11643,Jaylen Wright,RB,MIA,,1,0
-4,4,9502,Tank Dell,WR,HOU,,1,0
+4,4,9502,Tank Dell,WR,HOU,Questionable,1,0
 4,5,11632,Malik Nabers,WR,NYG,Questionable,1,0
 4,6,13322,Sam Roush,TE,CHI,,1,0
 4,7,11620,Rome Odunze,WR,CHI,,1,1
@@ -78,9 +78,9 @@ roster_id,slot,player_id,name,position,team,injury_status,is_starter,keeper
 5,7,11586,Blake Corum,RB,LAR,,1,1
 5,8,2747,Jason Myers,K,SEA,,1,0
 5,9,PHI,Philadelphia,DEF,PHI,,1,0
-5,,12495,Ollie Gordon II,RB,MIA,Questionable,0,0
+5,,12495,Ollie Gordon II,RB,MIA,,0,0
 5,,12518,Tyler Warren,TE,IND,,0,1
-5,,13298,KC Concepcion Jr.,WR,CLE,Questionable,0,0
+5,,13298,KC Concepcion Jr.,WR,CLE,,0,0
 5,,13337,Emmett Johnson,RB,KC,,0,0
 5,,2133,Davante Adams,WR,LAR,IR,0,0
 5,,4881,Lamar Jackson,QB,BAL,IR,0,1
@@ -96,12 +96,12 @@ roster_id,slot,player_id,name,position,team,injury_status,is_starter,keeper
 6,7,12512,Quinshon Judkins,RB,CLE,,1,1
 6,8,1945,Chris Boswell,K,PIT,,1,0
 6,9,SF,San Francisco,DEF,SF,,1,0
-6,,11559,Michael Penix Jr.,QB,ATL,,0,0
+6,,11559,Michael Penix Jr.,QB,ATL,Questionable,0,0
 6,,11624,Xavier Worthy,WR,KC,,0,0
 6,,11635,Ladd McConkey,WR,LAC,,0,1
 6,,11646,Jalen Coker,WR,CAR,,0,1
 6,,5001,Dalton Schultz,TE,HOU,,0,0
-6,,5872,Deebo Samuel Sr.,WR,SF,Questionable,0,0
+6,,5872,Deebo Samuel Sr.,WR,SF,Out,0,0
 6,,6904,Jalen Hurts,QB,PHI,IR,0,0
 6,,8132,Tyler Allgeier,RB,ARI,,0,0
 7,1,3294,Dak Prescott,QB,DAL,,1,1
@@ -131,17 +131,17 @@ roster_id,slot,player_id,name,position,team,injury_status,is_starter,keeper
 8,9,CIN,Cincinnati,DEF,CIN,,1,0
 8,,11581,MarShawn Lloyd,RB,GB,,0,0
 8,,12469,Dylan Sampson,RB,CLE,,0,0
-8,,421,Matthew Stafford,QB,LAR,,0,1
-8,,5022,Dallas Goedert,TE,PHI,Doubtful,0,0
+8,,421,Matthew Stafford,QB,LAR,Questionable,0,1
+8,,5022,Dallas Goedert,TE,PHI,Out,0,0
 8,,9501,DeMario Douglas,WR,NE,,0,0
-8,,9511,Keaton Mitchell,RB,LAC,Questionable,0,0
+8,,9511,Keaton Mitchell,RB,LAC,,0,0
 8,,9997,Zay Flowers,WR,BAL,,0,1
 9,1,11560,Caleb Williams,QB,CHI,,1,1
 9,2,6790,D'Andre Swift,RB,CHI,,1,1
 9,3,9509,Bijan Robinson,RB,ATL,,1,0
-9,4,12540,Chimere Dike,WR,TEN,Questionable,1,0
+9,4,12540,Chimere Dike,WR,TEN,Out,1,0
 9,5,8112,Drake London,WR,ATL,,1,1
-9,6,2505,Darren Waller,TE,CAR,Questionable,1,0
+9,6,2505,Darren Waller,TE,CAR,,1,0
 9,7,7611,Rhamondre Stevenson,RB,NE,,1,1
 9,8,2020,Cairo Santos,K,CHI,,1,0
 9,9,KC,Kansas City,DEF,KC,,1,0
@@ -155,11 +155,11 @@ roster_id,slot,player_id,name,position,team,injury_status,is_starter,keeper
 9,,13330,Kenyon Sadiq,TE,NYJ,,0,0
 9,,8146,Garrett Wilson,WR,NYJ,,0,1
 10,1,6770,Joe Burrow,QB,CIN,Questionable,1,0
-10,2,4866,Saquon Barkley,RB,PHI,Questionable,1,0
+10,2,4866,Saquon Barkley,RB,PHI,,1,0
 10,3,4199,Aaron Jones Sr.,RB,MIN,,1,0
 10,4,6801,Tee Higgins,WR,CIN,Questionable,1,0
 10,5,8148,Jameson Williams,WR,DET,,1,1
-10,6,9480,Brenton Strange,TE,JAX,Questionable,1,0
+10,6,9480,Brenton Strange,TE,JAX,Out,1,0
 10,7,2449,Stefon Diggs,WR,WAS,,1,0
 10,8,7839,Evan McPherson,K,CIN,,1,0
 10,9,BAL,Baltimore,DEF,BAL,,1,0
@@ -168,7 +168,7 @@ roster_id,slot,player_id,name,position,team,injury_status,is_starter,keeper
 10,,13287,Jeremiyah Love,RB,ARI,IR,0,0
 10,,13346,Denzel Boston,WR,CLE,Questionable,0,0
 10,,7553,Kyle Pitts Sr.,TE,ATL,,0,1
-10,,8122,Zonovan Knight,RB,ARI,Doubtful,0,0
+10,,8122,Zonovan Knight,RB,ARI,Out,0,0
 10,,8126,Wan'Dale Robinson,WR,TEN,IR,0,0
 11,1,9758,C.J. Stroud,QB,HOU,,1,0
 11,2,11583,Jonathon Brooks,RB,CAR,,1,0
@@ -187,7 +187,7 @@ roster_id,slot,player_id,name,position,team,injury_status,is_starter,keeper
 11,,6813,Jonathan Taylor,RB,IND,,0,1
 11,,9484,Tucker Kraft,TE,GB,,0,0
 12,1,6804,Jordan Love,QB,GB,,1,1
-12,2,12481,Cam Skattebo,RB,NYG,Questionable,1,1
+12,2,4663,Austin Ekeler,RB,WAS,,1,0
 12,3,8136,Rachaad White,RB,WAS,,1,1
 12,4,2216,Mike Evans,WR,SF,Questionable,1,1
 12,5,4983,DJ Moore,WR,BUF,,1,0
@@ -196,10 +196,10 @@ roster_id,slot,player_id,name,position,team,injury_status,is_starter,keeper
 12,8,3451,Ka'imi Fairbairn,K,HOU,,1,1
 12,9,DEN,Denver,DEF,DEN,,1,0
 12,,11783,Ryan Flournoy,WR,DAL,,0,0
+12,,12481,Cam Skattebo,RB,NYG,Out,0,1
 12,,3198,Derrick Henry,RB,BAL,,0,0
 12,,4037,Chris Godwin Jr.,WR,TB,,0,0
 12,,4046,Patrick Mahomes,QB,KC,,0,0
-12,,4663,Austin Ekeler,RB,WAS,Questionable,0,0
 12,,8155,Breece Hall,RB,NYJ,,0,1
 12,,8205,Isiah Pacheco,RB,DET,IR,0,0
 12,,BUF,Buffalo,DEF,BUF,,0,0
