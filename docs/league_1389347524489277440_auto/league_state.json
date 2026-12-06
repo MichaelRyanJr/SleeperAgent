@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:04:00.320893Z",
+  "generated_at": "2026-12-06T17:01:38.943920Z",
   "season": 2026,
   "league": {
     "league_id": "1389347524489277440",
@@ -388,7 +388,7 @@
         "8150",
         "7594",
         "8137",
-        "5872",
+        "7526",
         "4993",
         "8408",
         "11539",
@@ -400,7 +400,6 @@
         "13330",
         "3163",
         "4993",
-        "5870",
         "5872",
         "5892",
         "6806",
@@ -451,13 +450,13 @@
           "draft_round": 2
         },
         {
-          "player_id": "5872",
-          "name": "Deebo Samuel Sr.",
+          "player_id": "7526",
+          "name": "Jaylen Waddle",
           "position": "WR",
-          "team": "SF",
-          "injury_status": "Out",
+          "team": "DEN",
+          "injury_status": null,
           "keeper": false,
-          "draft_round": 11
+          "draft_round": 5
         },
         {
           "player_id": "4993",
@@ -515,12 +514,13 @@
           "draft_round": 13
         },
         {
-          "player_id": "5870",
-          "name": "Daniel Jones",
-          "position": "QB",
-          "team": "ATL",
-          "injury_status": null,
-          "keeper": false
+          "player_id": "5872",
+          "name": "Deebo Samuel Sr.",
+          "position": "WR",
+          "team": "SF",
+          "injury_status": "Out",
+          "keeper": false,
+          "draft_round": 11
         },
         {
           "player_id": "5892",
@@ -539,15 +539,6 @@
           "injury_status": null,
           "keeper": false,
           "draft_round": 8
-        },
-        {
-          "player_id": "7526",
-          "name": "Jaylen Waddle",
-          "position": "WR",
-          "team": "DEN",
-          "injury_status": null,
-          "keeper": false,
-          "draft_round": 5
         },
         {
           "player_id": "8121",
@@ -2179,22 +2170,22 @@
         "budget_used": 0
       },
       "starters_current": [
-        "13269",
+        "12524",
+        "13345",
         "8228",
-        "12527",
         "6783",
         "9488",
         "4217",
-        "13345",
+        "13346",
         "3451",
         "HOU"
       ],
       "players_current": [
         "10229",
         "11783",
+        "12524",
         "12527",
         "13269",
-        "13305",
         "13345",
         "13346",
         "3451",
@@ -2209,12 +2200,21 @@
       ],
       "starters": [
         {
-          "player_id": "13269",
-          "name": "Fernando Mendoza",
+          "player_id": "12524",
+          "name": "Shedeur Sanders",
           "position": "QB",
-          "team": "LV",
+          "team": "CLE",
           "injury_status": null,
           "keeper": false
+        },
+        {
+          "player_id": "13345",
+          "name": "Jonah Coleman",
+          "position": "RB",
+          "team": "DEN",
+          "injury_status": null,
+          "keeper": false,
+          "draft_round": 12
         },
         {
           "player_id": "8228",
@@ -2224,15 +2224,6 @@
           "injury_status": null,
           "keeper": false,
           "draft_round": 6
-        },
-        {
-          "player_id": "12527",
-          "name": "Ashton Jeanty",
-          "position": "RB",
-          "team": "LV",
-          "injury_status": null,
-          "keeper": false,
-          "draft_round": 2
         },
         {
           "player_id": "6783",
@@ -2261,13 +2252,12 @@
           "draft_round": 7
         },
         {
-          "player_id": "13345",
-          "name": "Jonah Coleman",
-          "position": "RB",
-          "team": "DEN",
-          "injury_status": null,
-          "keeper": false,
-          "draft_round": 12
+          "player_id": "13346",
+          "name": "Denzel Boston",
+          "position": "WR",
+          "team": "CLE",
+          "injury_status": "Questionable",
+          "keeper": false
         },
         {
           "player_id": "3451",
@@ -2307,20 +2297,20 @@
           "keeper": false
         },
         {
-          "player_id": "13305",
-          "name": "Mike Washington Jr.",
+          "player_id": "12527",
+          "name": "Ashton Jeanty",
           "position": "RB",
           "team": "LV",
           "injury_status": null,
           "keeper": false,
-          "draft_round": 13
+          "draft_round": 2
         },
         {
-          "player_id": "13346",
-          "name": "Denzel Boston",
-          "position": "WR",
-          "team": "CLE",
-          "injury_status": "Questionable",
+          "player_id": "13269",
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV",
+          "injury_status": null,
           "keeper": false
         },
         {
@@ -3656,10 +3646,10 @@
     "html": "available_players.html",
     "csv": "available_players.csv",
     "all_json": "available_players_all.json",
-    "player_count": 2833,
+    "player_count": 2834,
     "valid": true,
     "is_provisional": false,
-    "generated_at": "2026-12-06T08:04:00.320893Z",
-    "stale_after": "2026-12-06T09:04:00.320893Z"
+    "generated_at": "2026-12-06T17:01:38.943920Z",
+    "stale_after": "2026-12-06T18:01:38.943920Z"
   }
 }

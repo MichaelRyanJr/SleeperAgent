@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:04:05.881666Z",
+  "generated_at": "2026-12-06T17:01:44.319708Z",
   "season": 2026,
   "league": {
     "league_id": "1312845245053939712",
@@ -1667,12 +1667,12 @@
         "5846",
         "5850",
         "5967",
-        "5995",
         "7021",
         "7547",
         "8134",
         "8210",
         "9221",
+        "9756",
         "GB"
       ],
       "starters": [
@@ -1793,14 +1793,6 @@
           "draft_round": 3
         },
         {
-          "player_id": "5995",
-          "name": "Justice Hill",
-          "position": "RB",
-          "team": "BAL",
-          "injury_status": null,
-          "keeper": false
-        },
-        {
           "player_id": "7021",
           "name": "Rico Dowdle",
           "position": "RB",
@@ -1817,6 +1809,15 @@
           "injury_status": null,
           "keeper": false,
           "draft_round": 12
+        },
+        {
+          "player_id": "9756",
+          "name": "Jordan Addison",
+          "position": "WR",
+          "team": "MIN",
+          "injury_status": "Questionable",
+          "keeper": false,
+          "draft_round": 6
         }
       ],
       "keepers": [
@@ -2159,7 +2160,7 @@
         "11560",
         "6790",
         "9509",
-        "12540",
+        "13317",
         "8112",
         "2505",
         "7611",
@@ -2170,7 +2171,6 @@
         "10232",
         "11560",
         "11625",
-        "11628",
         "12489",
         "12540",
         "12545",
@@ -2215,11 +2215,11 @@
           "draft_round": 1
         },
         {
-          "player_id": "12540",
-          "name": "Chimere Dike",
+          "player_id": "13317",
+          "name": "Ted Hurst III",
           "position": "WR",
-          "team": "TEN",
-          "injury_status": "IR",
+          "team": "TB",
+          "injury_status": null,
           "keeper": false
         },
         {
@@ -2284,15 +2284,6 @@
           "keeper": false
         },
         {
-          "player_id": "11628",
-          "name": "Marvin Harrison Jr.",
-          "position": "WR",
-          "team": "HOU",
-          "injury_status": "Questionable",
-          "keeper": false,
-          "draft_round": 4
-        },
-        {
           "player_id": "12489",
           "name": "RJ Harvey",
           "position": "RB",
@@ -2300,6 +2291,14 @@
           "injury_status": "Questionable",
           "keeper": false,
           "draft_round": 3
+        },
+        {
+          "player_id": "12540",
+          "name": "Chimere Dike",
+          "position": "WR",
+          "team": "TEN",
+          "injury_status": "IR",
+          "keeper": false
         },
         {
           "player_id": "12545",
@@ -2317,14 +2316,6 @@
           "injury_status": "Out",
           "keeper": false,
           "draft_round": 15
-        },
-        {
-          "player_id": "13317",
-          "name": "Ted Hurst III",
-          "position": "WR",
-          "team": "TB",
-          "injury_status": null,
-          "keeper": false
         },
         {
           "player_id": "13330",
@@ -4197,10 +4188,10 @@
     "html": "available_players.html",
     "csv": "available_players.csv",
     "all_json": "available_players_all.json",
-    "player_count": 2835,
+    "player_count": 2836,
     "valid": true,
     "is_provisional": false,
-    "generated_at": "2026-12-06T08:04:05.881666Z",
-    "stale_after": "2026-12-06T09:04:05.881666Z"
+    "generated_at": "2026-12-06T17:01:44.319708Z",
+    "stale_after": "2026-12-06T18:01:44.319708Z"
   }
 }
