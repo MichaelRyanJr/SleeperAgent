@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:01:44.319708Z",
+  "generated_at": "2026-12-06T23:15:26.832922Z",
   "season": 2026,
   "league": {
     "league_id": "1312845245053939712",
@@ -385,8 +385,8 @@
         "11604",
         "11792",
         "12490",
+        "12509",
         "12534",
-        "13286",
         "13414",
         "4993",
         "5947",
@@ -516,6 +516,14 @@
           "draft_round": 10
         },
         {
+          "player_id": "12509",
+          "name": "Tre' Harris",
+          "position": "WR",
+          "team": "LAC",
+          "injury_status": "Questionable",
+          "keeper": false
+        },
+        {
           "player_id": "12534",
           "name": "Kyle Monangai",
           "position": "RB",
@@ -523,15 +531,6 @@
           "injury_status": null,
           "keeper": true,
           "draft_round": 13
-        },
-        {
-          "player_id": "13286",
-          "name": "Jadarian Price",
-          "position": "RB",
-          "team": "SEA",
-          "injury_status": "Out",
-          "keeper": false,
-          "draft_round": 1
         },
         {
           "player_id": "13414",
@@ -605,7 +604,7 @@
         "8183",
         "11584",
         "7588",
-        "12526",
+        "13281",
         "10229",
         "8130",
         "13394",
@@ -661,13 +660,13 @@
           "draft_round": 7
         },
         {
-          "player_id": "12526",
-          "name": "Tetairoa McMillan",
+          "player_id": "13281",
+          "name": "Jordyn Tyson",
           "position": "WR",
-          "team": "CAR",
+          "team": "NO",
           "injury_status": null,
-          "keeper": true,
-          "draft_round": 3
+          "keeper": false,
+          "draft_round": 5
         },
         {
           "player_id": "10229",
@@ -723,6 +722,15 @@
           "draft_round": 9
         },
         {
+          "player_id": "12526",
+          "name": "Tetairoa McMillan",
+          "position": "WR",
+          "team": "CAR",
+          "injury_status": null,
+          "keeper": true,
+          "draft_round": 3
+        },
+        {
           "player_id": "12527",
           "name": "Ashton Jeanty",
           "position": "RB",
@@ -738,15 +746,6 @@
           "team": "PIT",
           "injury_status": null,
           "keeper": false
-        },
-        {
-          "player_id": "13281",
-          "name": "Jordyn Tyson",
-          "position": "WR",
-          "team": "NO",
-          "injury_status": null,
-          "keeper": false,
-          "draft_round": 5
         },
         {
           "player_id": "13282",
@@ -812,15 +811,6 @@
           "draft_round": 7
         },
         {
-          "player_id": "12526",
-          "name": "Tetairoa McMillan",
-          "position": "WR",
-          "team": "CAR",
-          "injury_status": null,
-          "keeper": true,
-          "draft_round": 3
-        },
-        {
           "player_id": "10229",
           "name": "Rashee Rice",
           "position": "WR",
@@ -837,6 +827,15 @@
           "injury_status": null,
           "keeper": true,
           "draft_round": 12
+        },
+        {
+          "player_id": "12526",
+          "name": "Tetairoa McMillan",
+          "position": "WR",
+          "team": "CAR",
+          "injury_status": null,
+          "keeper": true,
+          "draft_round": 3
         }
       ]
     },
@@ -1659,6 +1658,7 @@
       ],
       "players_current": [
         "10236",
+        "11435",
         "11533",
         "11563",
         "12501",
@@ -1672,7 +1672,6 @@
         "8134",
         "8210",
         "9221",
-        "9756",
         "GB"
       ],
       "starters": [
@@ -1767,6 +1766,14 @@
           "draft_round": 6
         },
         {
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA",
+          "injury_status": null,
+          "keeper": false
+        },
+        {
           "player_id": "11563",
           "name": "Bo Nix",
           "position": "QB",
@@ -1809,15 +1816,6 @@
           "injury_status": null,
           "keeper": false,
           "draft_round": 12
-        },
-        {
-          "player_id": "9756",
-          "name": "Jordan Addison",
-          "position": "WR",
-          "team": "MIN",
-          "injury_status": "Questionable",
-          "keeper": false,
-          "draft_round": 6
         }
       ],
       "keepers": [
@@ -4102,85 +4100,85 @@
       "week": 13,
       "roster_id": 1,
       "opponent_roster_id": 12,
-      "points": 0.0,
-      "result": "L"
+      "points": 86.86,
+      "result": "W"
     },
     {
       "week": 13,
       "roster_id": 12,
       "opponent_roster_id": 1,
-      "points": 6.4,
-      "result": "W"
+      "points": 84.76,
+      "result": "L"
     },
     {
       "week": 13,
       "roster_id": 2,
       "opponent_roster_id": 11,
-      "points": 5.0,
+      "points": 58.76,
       "result": "L"
     },
     {
       "week": 13,
       "roster_id": 11,
       "opponent_roster_id": 2,
-      "points": 16.6,
+      "points": 72.2,
       "result": "W"
     },
     {
       "week": 13,
       "roster_id": 3,
       "opponent_roster_id": 5,
-      "points": 9.2,
+      "points": 104.92,
       "result": "L"
     },
     {
       "week": 13,
       "roster_id": 5,
       "opponent_roster_id": 3,
-      "points": 39.5,
+      "points": 116.94,
       "result": "W"
     },
     {
       "week": 13,
       "roster_id": 4,
       "opponent_roster_id": 7,
-      "points": 0.0,
-      "result": null
+      "points": 55.58,
+      "result": "L"
     },
     {
       "week": 13,
       "roster_id": 7,
       "opponent_roster_id": 4,
-      "points": 0.0,
-      "result": null
+      "points": 106.8,
+      "result": "W"
     },
     {
       "week": 13,
       "roster_id": 6,
       "opponent_roster_id": 9,
-      "points": 0.0,
+      "points": 75.12,
       "result": "L"
     },
     {
       "week": 13,
       "roster_id": 9,
       "opponent_roster_id": 6,
-      "points": 7.0,
+      "points": 93.06,
       "result": "W"
     },
     {
       "week": 13,
       "roster_id": 8,
       "opponent_roster_id": 10,
-      "points": 0.0,
-      "result": null
+      "points": 66.9,
+      "result": "W"
     },
     {
       "week": 13,
       "roster_id": 10,
       "opponent_roster_id": 8,
-      "points": 0.0,
-      "result": null
+      "points": 54.74,
+      "result": "L"
     }
   ],
   "available_players": {
@@ -4191,7 +4189,7 @@
     "player_count": 2836,
     "valid": true,
     "is_provisional": false,
-    "generated_at": "2026-12-06T17:01:44.319708Z",
-    "stale_after": "2026-12-06T18:01:44.319708Z"
+    "generated_at": "2026-12-06T23:15:26.832922Z",
+    "stale_after": "2026-12-07T00:15:26.832922Z"
   }
 }
