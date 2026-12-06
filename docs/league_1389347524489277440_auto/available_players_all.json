@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T18:31:39.696848Z",
-  "stale_after": "2026-12-05T19:31:39.696848Z",
+  "generated_at": "2026-12-06T00:30:50.626964Z",
+  "stale_after": "2026-12-06T01:30:50.626964Z",
   "league_id": "1389347524489277440",
   "league_name": "Ryan Fantasy Football",
   "season": "2026",
@@ -10,24 +10,24 @@
   "is_provisional": false,
   "availability_basis": "current_rosters",
   "sources": {
-    "snapshot_started_at": "2026-12-05T18:31:34.614106Z",
+    "snapshot_started_at": "2026-12-06T00:30:46.784106Z",
     "league": {
       "url": "https://api.sleeper.app/v1/league/1389347524489277440",
-      "fetched_at": "2026-12-05T18:31:34.770108Z"
+      "fetched_at": "2026-12-06T00:30:46.858456Z"
     },
     "drafts": {
       "url": "https://api.sleeper.app/v1/league/1389347524489277440/drafts",
-      "fetched_at": "2026-12-05T18:31:35.062433Z"
+      "fetched_at": "2026-12-06T00:30:47.022419Z"
     },
     "draft_picks": [
       {
         "url": "https://api.sleeper.app/v1/draft/1389347524489277441/picks",
-        "fetched_at": "2026-12-05T18:31:35.203598Z"
+        "fetched_at": "2026-12-06T00:30:47.049684Z"
       }
     ],
     "rosters": {
       "url": "https://api.sleeper.app/v1/league/1389347524489277440/rosters",
-      "fetched_at": "2026-12-05T18:31:35.342485Z"
+      "fetched_at": "2026-12-06T00:30:47.832938Z"
     },
     "players": {
       "url": "https://api.sleeper.app/v1/players/nfl",
@@ -62,11 +62,11 @@
     "FB": 112,
     "K": 177,
     "P": 5,
-    "QB": 451,
-    "RB": 877,
+    "QB": 450,
+    "RB": 879,
     "SS": 1,
     "T": 2,
-    "TE": 819,
+    "TE": 818,
     "WR": 1725
   },
   "view": "all_eligible_unrostered_including_inactive",
@@ -9488,32 +9488,6 @@
       "depth_chart_order": 2,
       "depth_chart_position": "QB",
       "news_updated": 1795016452958,
-      "in_default_view": true,
-      "availability": "unrostered_at_snapshot",
-      "waiver_status": "unknown",
-      "claim_deadline": null,
-      "can_add_now": null,
-      "current_season_draft_round": null
-    },
-    {
-      "player_id": "11557",
-      "name": "Joe Milton",
-      "position": "QB",
-      "fantasy_positions": [
-        "QB"
-      ],
-      "eligible_positions": [
-        "QB"
-      ],
-      "team": "PHI",
-      "age": 26,
-      "years_exp": 2,
-      "status": "Active",
-      "injury_status": null,
-      "active": true,
-      "depth_chart_order": 1,
-      "depth_chart_position": "QB",
-      "news_updated": 1796422811102,
       "in_default_view": true,
       "availability": "unrostered_at_snapshot",
       "waiver_status": "unknown",
@@ -21430,6 +21404,32 @@
       "current_season_draft_round": null
     },
     {
+      "player_id": "13286",
+      "name": "Jadarian Price",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "eligible_positions": [
+        "RB"
+      ],
+      "team": "SEA",
+      "age": 23,
+      "years_exp": 0,
+      "status": "Active",
+      "injury_status": "Questionable",
+      "active": true,
+      "depth_chart_order": 2,
+      "depth_chart_position": "RB",
+      "news_updated": 1796430012239,
+      "in_default_view": true,
+      "availability": "unrostered_at_snapshot",
+      "waiver_status": "unknown",
+      "claim_deadline": null,
+      "can_add_now": null,
+      "current_season_draft_round": 5
+    },
+    {
       "player_id": "11439",
       "name": "Jaleel McLaughlin",
       "position": "RB",
@@ -21916,6 +21916,32 @@
       "depth_chart_order": 3,
       "depth_chart_position": "RB",
       "news_updated": 1795016752588,
+      "in_default_view": true,
+      "availability": "unrostered_at_snapshot",
+      "waiver_status": "unknown",
+      "claim_deadline": null,
+      "can_add_now": null,
+      "current_season_draft_round": null
+    },
+    {
+      "player_id": "5995",
+      "name": "Justice Hill",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "eligible_positions": [
+        "RB"
+      ],
+      "team": "BAL",
+      "age": 29,
+      "years_exp": 7,
+      "status": "Active",
+      "injury_status": null,
+      "active": true,
+      "depth_chart_order": 2,
+      "depth_chart_position": "RB",
+      "news_updated": 1796051149395,
       "in_default_view": true,
       "availability": "unrostered_at_snapshot",
       "waiver_status": "unknown",
@@ -47506,32 +47532,6 @@
       "depth_chart_order": 40,
       "depth_chart_position": "TE",
       "news_updated": null,
-      "in_default_view": true,
-      "availability": "unrostered_at_snapshot",
-      "waiver_status": "unknown",
-      "claim_deadline": null,
-      "can_add_now": null,
-      "current_season_draft_round": null
-    },
-    {
-      "player_id": "1339",
-      "name": "Zach Ertz",
-      "position": "TE",
-      "fantasy_positions": [
-        "TE"
-      ],
-      "eligible_positions": [
-        "TE"
-      ],
-      "team": "PHI",
-      "age": 36,
-      "years_exp": 13,
-      "status": "Active",
-      "injury_status": null,
-      "active": true,
-      "depth_chart_order": 1,
-      "depth_chart_position": "TE",
-      "news_updated": 1796424911271,
       "in_default_view": true,
       "availability": "unrostered_at_snapshot",
       "waiver_status": "unknown",

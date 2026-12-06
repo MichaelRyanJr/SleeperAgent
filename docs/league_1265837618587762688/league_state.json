@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:31:39.696848Z",
+  "generated_at": "2026-12-06T00:30:50.626964Z",
   "season": 2026,
   "league": {
     "league_id": "1389347524489277440",
@@ -598,7 +598,7 @@
         "10859",
         "13285",
         "13833",
-        "0"
+        "PHI"
       ],
       "players_current": [
         "10219",
@@ -690,6 +690,15 @@
           "team": "NYG",
           "injury_status": null,
           "keeper": false
+        },
+        {
+          "player_id": "PHI",
+          "name": "Philadelphia",
+          "position": "DEF",
+          "team": "PHI",
+          "injury_status": null,
+          "keeper": false,
+          "draft_round": 13
         }
       ],
       "bench": [
@@ -760,15 +769,6 @@
           "team": "NYG",
           "injury_status": null,
           "keeper": false
-        },
-        {
-          "player_id": "PHI",
-          "name": "Philadelphia",
-          "position": "DEF",
-          "team": "PHI",
-          "injury_status": null,
-          "keeper": false,
-          "draft_round": 13
         }
       ],
       "keepers": []
@@ -1976,17 +1976,18 @@
         "budget_used": 0
       },
       "starters_current": [
-        "11565",
+        "11557",
         "8151",
         "5967",
         "11635",
         "13294",
-        "0",
+        "1339",
         "8138",
         "3678",
         "JAX"
       ],
       "players_current": [
+        "11557",
         "11565",
         "11635",
         "12492",
@@ -1994,12 +1995,11 @@
         "12517",
         "12522",
         "13281",
-        "13286",
         "13293",
         "13294",
+        "1339",
         "3678",
         "5967",
-        "5995",
         "8138",
         "8151",
         "9487",
@@ -2007,10 +2007,10 @@
       ],
       "starters": [
         {
-          "player_id": "11565",
-          "name": "J.J. McCarthy",
+          "player_id": "11557",
+          "name": "Joe Milton",
           "position": "QB",
-          "team": "NYG",
+          "team": "PHI",
           "injury_status": null,
           "keeper": false
         },
@@ -2051,6 +2051,14 @@
           "draft_round": 8
         },
         {
+          "player_id": "1339",
+          "name": "Zach Ertz",
+          "position": "TE",
+          "team": "PHI",
+          "injury_status": null,
+          "keeper": false
+        },
+        {
           "player_id": "8138",
           "name": "James Cook III",
           "position": "RB",
@@ -2078,6 +2086,14 @@
         }
       ],
       "bench": [
+        {
+          "player_id": "11565",
+          "name": "J.J. McCarthy",
+          "position": "QB",
+          "team": "NYG",
+          "injury_status": null,
+          "keeper": false
+        },
         {
           "player_id": "12492",
           "name": "Pat Bryant",
@@ -2123,15 +2139,6 @@
           "draft_round": 9
         },
         {
-          "player_id": "13286",
-          "name": "Jadarian Price",
-          "position": "RB",
-          "team": "SEA",
-          "injury_status": "Questionable",
-          "keeper": false,
-          "draft_round": 5
-        },
-        {
           "player_id": "13293",
           "name": "Ja'Kobi Lane",
           "position": "WR",
@@ -2139,14 +2146,6 @@
           "injury_status": null,
           "keeper": false,
           "draft_round": 12
-        },
-        {
-          "player_id": "5995",
-          "name": "Justice Hill",
-          "position": "RB",
-          "team": "BAL",
-          "injury_status": null,
-          "keeper": false
         },
         {
           "player_id": "9487",
@@ -3660,7 +3659,7 @@
     "player_count": 2833,
     "valid": true,
     "is_provisional": false,
-    "generated_at": "2026-12-05T18:31:39.696848Z",
-    "stale_after": "2026-12-05T19:31:39.696848Z"
+    "generated_at": "2026-12-06T00:30:50.626964Z",
+    "stale_after": "2026-12-06T01:30:50.626964Z"
   }
 }
