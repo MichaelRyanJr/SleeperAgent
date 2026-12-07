@@ -153,6 +153,39 @@
   },
   {
     "status": "complete",
+    "type": "trade",
+    "metadata": {
+      "notes": "Your trade was processed successfully!",
+      "poll_id": "1434571619497414656",
+      "veto_msg_id": "1434571619556134912"
+    },
+    "created": 1796391013660,
+    "settings": null,
+    "leg": 13,
+    "draft_picks": [],
+    "creator": "1001899210561703936",
+    "transaction_id": "1434571523942801408",
+    "adds": {
+      "12533": 11,
+      "9484": 4
+    },
+    "consenter_ids": [
+      4,
+      11
+    ],
+    "drops": {
+      "12533": 4,
+      "9484": 11
+    },
+    "roster_ids": [
+      4,
+      11
+    ],
+    "status_updated": 1796628238240,
+    "waiver_budget": []
+  },
+  {
+    "status": "complete",
     "type": "free_agent",
     "metadata": null,
     "created": 1796352745854,
