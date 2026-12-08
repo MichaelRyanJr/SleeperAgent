@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T15:52:21.089536Z",
-  "stale_after": "2026-12-07T16:52:21.089536Z",
+  "generated_at": "2026-12-08T04:45:15.767188Z",
+  "stale_after": "2026-12-08T05:45:15.767188Z",
   "league_id": "1389347524489277440",
   "league_name": "Ryan Fantasy Football",
   "season": "2026",
@@ -10,29 +10,29 @@
   "is_provisional": false,
   "availability_basis": "current_rosters",
   "sources": {
-    "snapshot_started_at": "2026-12-07T15:52:17.052594Z",
+    "snapshot_started_at": "2026-12-08T04:45:09.831610Z",
     "league": {
       "url": "https://api.sleeper.app/v1/league/1389347524489277440",
-      "fetched_at": "2026-12-07T15:52:17.120293Z"
+      "fetched_at": "2026-12-08T04:45:10.006096Z"
     },
     "drafts": {
       "url": "https://api.sleeper.app/v1/league/1389347524489277440/drafts",
-      "fetched_at": "2026-12-07T15:52:17.279392Z"
+      "fetched_at": "2026-12-08T04:45:10.418911Z"
     },
     "draft_picks": [
       {
         "url": "https://api.sleeper.app/v1/draft/1389347524489277441/picks",
-        "fetched_at": "2026-12-07T15:52:17.413140Z"
+        "fetched_at": "2026-12-08T04:45:10.578363Z"
       }
     ],
     "rosters": {
       "url": "https://api.sleeper.app/v1/league/1389347524489277440/rosters",
-      "fetched_at": "2026-12-07T15:52:17.470560Z"
+      "fetched_at": "2026-12-08T04:45:10.775865Z"
     },
     "players": {
       "url": "https://api.sleeper.app/v1/players/nfl",
       "fetched_at": "2026-12-07T15:52:20.897397Z",
-      "cache_hit": false,
+      "cache_hit": true,
       "max_age_seconds": 86400
     }
   },
