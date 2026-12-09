@@ -317,10 +317,10 @@
         "injury_status": "Out"
       },
       {
-        "player_id": "8408",
-        "name": "Jordan Mason",
+        "player_id": "12534",
+        "name": "Kyle Monangai",
         "position": "RB",
-        "team": "MIN",
+        "team": "CHI",
         "injury_status": null
       },
       {
@@ -361,13 +361,6 @@
         "injury_status": null
       },
       {
-        "player_id": "12534",
-        "name": "Kyle Monangai",
-        "position": "RB",
-        "team": "CHI",
-        "injury_status": null
-      },
-      {
         "player_id": "13414",
         "name": "Kaelon Black",
         "position": "RB",
@@ -387,6 +380,13 @@
         "position": "WR",
         "team": "DAL",
         "injury_status": null
+      },
+      {
+        "player_id": "8408",
+        "name": "Jordan Mason",
+        "position": "RB",
+        "team": "MIN",
+        "injury_status": null
       }
     ]
   },
@@ -396,18 +396,18 @@
     "points": 0.0,
     "starters": [
       {
-        "player_id": "3294",
-        "name": "Dak Prescott",
+        "player_id": "11563",
+        "name": "Bo Nix",
         "position": "QB",
-        "team": "DAL",
+        "team": "DEN",
         "injury_status": null
       },
       {
-        "player_id": "9221",
-        "name": "Jahmyr Gibbs",
+        "player_id": "5850",
+        "name": "Josh Jacobs",
         "position": "RB",
-        "team": "DET",
-        "injury_status": "Questionable"
+        "team": "GB",
+        "injury_status": null
       },
       {
         "player_id": "5967",
@@ -431,18 +431,18 @@
         "injury_status": "Questionable"
       },
       {
-        "player_id": "8210",
-        "name": "Chig Okonkwo",
+        "player_id": "10236",
+        "name": "Dalton Kincaid",
         "position": "TE",
-        "team": "WAS",
+        "team": "BUF",
         "injury_status": null
       },
       {
-        "player_id": "5850",
-        "name": "Josh Jacobs",
+        "player_id": "9221",
+        "name": "Jahmyr Gibbs",
         "position": "RB",
-        "team": "GB",
-        "injury_status": null
+        "team": "DET",
+        "injury_status": "Questionable"
       },
       {
         "player_id": "11533",
@@ -461,13 +461,6 @@
     ],
     "bench": [
       {
-        "player_id": "10236",
-        "name": "Dalton Kincaid",
-        "position": "TE",
-        "team": "BUF",
-        "injury_status": null
-      },
-      {
         "player_id": "11435",
         "name": "Emanuel Wilson",
         "position": "RB",
@@ -475,10 +468,10 @@
         "injury_status": null
       },
       {
-        "player_id": "11563",
-        "name": "Bo Nix",
+        "player_id": "3294",
+        "name": "Dak Prescott",
         "position": "QB",
-        "team": "DEN",
+        "team": "DAL",
         "injury_status": null
       },
       {
@@ -507,6 +500,13 @@
         "name": "Khalil Shakir",
         "position": "WR",
         "team": "BUF",
+        "injury_status": null
+      },
+      {
+        "player_id": "8210",
+        "name": "Chig Okonkwo",
+        "position": "TE",
+        "team": "WAS",
         "injury_status": null
       }
     ]
@@ -652,24 +652,24 @@
     "points": 0.0,
     "starters": [
       {
-        "player_id": "6804",
-        "name": "Jordan Love",
+        "player_id": "4046",
+        "name": "Patrick Mahomes",
         "position": "QB",
-        "team": "GB",
+        "team": "KC",
         "injury_status": null
       },
       {
-        "player_id": "4663",
-        "name": "Austin Ekeler",
+        "player_id": "3198",
+        "name": "Derrick Henry",
         "position": "RB",
-        "team": "WAS",
+        "team": "BAL",
         "injury_status": null
       },
       {
-        "player_id": "6130",
-        "name": "Devin Singletary",
+        "player_id": "8155",
+        "name": "Breece Hall",
         "position": "RB",
-        "team": "NYG",
+        "team": "NYJ",
         "injury_status": null
       },
       {
@@ -694,11 +694,11 @@
         "injury_status": null
       },
       {
-        "player_id": "11834",
-        "name": "Devaughn Vele",
-        "position": "WR",
-        "team": "NO",
-        "injury_status": null
+        "player_id": "12481",
+        "name": "Cam Skattebo",
+        "position": "RB",
+        "team": "NYG",
+        "injury_status": "Out"
       },
       {
         "player_id": "3451",
@@ -724,24 +724,31 @@
         "injury_status": null
       },
       {
-        "player_id": "12481",
-        "name": "Cam Skattebo",
-        "position": "RB",
-        "team": "NYG",
-        "injury_status": "Out"
-      },
-      {
-        "player_id": "3198",
-        "name": "Derrick Henry",
-        "position": "RB",
-        "team": "BAL",
+        "player_id": "11834",
+        "name": "Devaughn Vele",
+        "position": "WR",
+        "team": "NO",
         "injury_status": null
       },
       {
-        "player_id": "4046",
-        "name": "Patrick Mahomes",
+        "player_id": "4663",
+        "name": "Austin Ekeler",
+        "position": "RB",
+        "team": "WAS",
+        "injury_status": null
+      },
+      {
+        "player_id": "6130",
+        "name": "Devin Singletary",
+        "position": "RB",
+        "team": "NYG",
+        "injury_status": null
+      },
+      {
+        "player_id": "6804",
+        "name": "Jordan Love",
         "position": "QB",
-        "team": "KC",
+        "team": "GB",
         "injury_status": null
       },
       {
@@ -749,13 +756,6 @@
         "name": "Rachaad White",
         "position": "RB",
         "team": "WAS",
-        "injury_status": null
-      },
-      {
-        "player_id": "8155",
-        "name": "Breece Hall",
-        "position": "RB",
-        "team": "NYJ",
         "injury_status": null
       },
       {
@@ -936,10 +936,10 @@
         "injury_status": null
       },
       {
-        "player_id": "13317",
-        "name": "Ted Hurst III",
+        "player_id": "8146",
+        "name": "Garrett Wilson",
         "position": "WR",
-        "team": "TB",
+        "team": "NYJ",
         "injury_status": null
       },
       {
@@ -1022,16 +1022,16 @@
         "injury_status": "Out"
       },
       {
-        "player_id": "13330",
-        "name": "Kenyon Sadiq",
-        "position": "TE",
-        "team": "NYJ",
+        "player_id": "13317",
+        "name": "Ted Hurst III",
+        "position": "WR",
+        "team": "TB",
         "injury_status": null
       },
       {
-        "player_id": "8146",
-        "name": "Garrett Wilson",
-        "position": "WR",
+        "player_id": "13330",
+        "name": "Kenyon Sadiq",
+        "position": "TE",
         "team": "NYJ",
         "injury_status": null
       }
