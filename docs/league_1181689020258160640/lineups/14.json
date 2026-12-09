@@ -105,11 +105,11 @@
         "injury_status": null
       },
       {
-        "player_id": "4035",
-        "name": "Alvin Kamara",
-        "position": "RB",
-        "team": "NO",
-        "injury_status": null
+        "player_id": "1479",
+        "name": "Keenan Allen",
+        "position": "WR",
+        "team": "SF",
+        "injury_status": "Questionable"
       },
       {
         "player_id": "5892",
@@ -212,6 +212,13 @@
         "injury_status": "IR"
       },
       {
+        "player_id": "12522",
+        "name": "Cam Ward",
+        "position": "QB",
+        "team": "TEN",
+        "injury_status": null
+      },
+      {
         "player_id": "13274",
         "name": "Germie Bernard",
         "position": "WR",
@@ -223,13 +230,6 @@
         "name": "Jordyn Tyson",
         "position": "WR",
         "team": "NO",
-        "injury_status": null
-      },
-      {
-        "player_id": "13282",
-        "name": "Jack Endries",
-        "position": "TE",
-        "team": "CIN",
         "injury_status": null
       },
       {
@@ -296,13 +296,6 @@
         "injury_status": "Out"
       },
       {
-        "player_id": "12509",
-        "name": "Tre' Harris",
-        "position": "WR",
-        "team": "LAC",
-        "injury_status": null
-      },
-      {
         "player_id": "5947",
         "name": "Jakobi Meyers",
         "position": "WR",
@@ -361,17 +354,24 @@
         "injury_status": null
       },
       {
+        "player_id": "11628",
+        "name": "Marvin Harrison Jr.",
+        "position": "WR",
+        "team": "HOU",
+        "injury_status": null
+      },
+      {
+        "player_id": "11729",
+        "name": "Sione Vaki",
+        "position": "RB",
+        "team": "DET",
+        "injury_status": null
+      },
+      {
         "player_id": "13414",
         "name": "Kaelon Black",
         "position": "RB",
         "team": "SF",
-        "injury_status": null
-      },
-      {
-        "player_id": "4993",
-        "name": "Mike Gesicki",
-        "position": "TE",
-        "team": "CIN",
         "injury_status": null
       },
       {
@@ -450,13 +450,6 @@
         "position": "K",
         "team": "DAL",
         "injury_status": null
-      },
-      {
-        "player_id": "GB",
-        "name": "Green Bay",
-        "position": "DEF",
-        "team": "GB",
-        "injury_status": null
       }
     ],
     "bench": [
@@ -489,6 +482,13 @@
         "injury_status": null
       },
       {
+        "player_id": "6083",
+        "name": "Matt Gay",
+        "position": "K",
+        "team": "LV",
+        "injury_status": null
+      },
+      {
         "player_id": "7021",
         "name": "Rico Dowdle",
         "position": "RB",
@@ -503,10 +503,10 @@
         "injury_status": null
       },
       {
-        "player_id": "8210",
-        "name": "Chig Okonkwo",
-        "position": "TE",
-        "team": "WAS",
+        "player_id": "JAX",
+        "name": "Jacksonville",
+        "position": "DEF",
+        "team": "JAX",
         "injury_status": null
       }
     ]
@@ -969,13 +969,6 @@
         "position": "K",
         "team": "CHI",
         "injury_status": null
-      },
-      {
-        "player_id": "KC",
-        "name": "Kansas City",
-        "position": "DEF",
-        "team": "KC",
-        "injury_status": null
       }
     ],
     "bench": [
@@ -1022,6 +1015,13 @@
         "injury_status": "Out"
       },
       {
+        "player_id": "13286",
+        "name": "Jadarian Price",
+        "position": "RB",
+        "team": "SEA",
+        "injury_status": "Out"
+      },
+      {
         "player_id": "13317",
         "name": "Ted Hurst III",
         "position": "WR",
@@ -1033,6 +1033,13 @@
         "name": "Kenyon Sadiq",
         "position": "TE",
         "team": "NYJ",
+        "injury_status": null
+      },
+      {
+        "player_id": "CHI",
+        "name": "Chicago",
+        "position": "DEF",
+        "team": "CHI",
         "injury_status": null
       }
     ]

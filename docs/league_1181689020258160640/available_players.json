@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T01:47:16.693223Z",
-  "stale_after": "2026-12-09T02:47:16.693223Z",
+  "generated_at": "2026-12-09T13:44:57.196042Z",
+  "stale_after": "2026-12-09T14:44:57.196042Z",
   "league_id": "1312845245053939712",
   "league_name": "Grub from the Fantasy",
   "season": "2026",
@@ -10,24 +10,24 @@
   "is_provisional": false,
   "availability_basis": "current_rosters",
   "sources": {
-    "snapshot_started_at": "2026-12-09T01:47:13.248961Z",
+    "snapshot_started_at": "2026-12-09T13:44:50.718710Z",
     "league": {
       "url": "https://api.sleeper.app/v1/league/1312845245053939712",
-      "fetched_at": "2026-12-09T01:47:13.336305Z"
+      "fetched_at": "2026-12-09T13:44:50.884123Z"
     },
     "drafts": {
       "url": "https://api.sleeper.app/v1/league/1312845245053939712/drafts",
-      "fetched_at": "2026-12-09T01:47:13.541071Z"
+      "fetched_at": "2026-12-09T13:44:51.212623Z"
     },
     "draft_picks": [
       {
         "url": "https://api.sleeper.app/v1/draft/1312845245062348800/picks",
-        "fetched_at": "2026-12-09T01:47:13.606091Z"
+        "fetched_at": "2026-12-09T13:44:51.395692Z"
       }
     ],
     "rosters": {
       "url": "https://api.sleeper.app/v1/league/1312845245053939712/rosters",
-      "fetched_at": "2026-12-09T01:47:13.689814Z"
+      "fetched_at": "2026-12-09T13:44:51.510200Z"
     },
     "players": {
       "url": "https://api.sleeper.app/v1/players/nfl",
@@ -47,25 +47,25 @@
     "TE",
     "WR"
   ],
-  "excluded_rostered_count": 203,
+  "excluded_rostered_count": 204,
   "excluded_draft_only_count": 0,
   "excluded_owned_ids_missing_from_catalog": [],
   "catalog_player_count": 12229,
-  "default_player_count": 2836,
-  "all_player_count": 4185,
-  "player_count": 2836,
+  "default_player_count": 2835,
+  "all_player_count": 4184,
+  "player_count": 2835,
   "position_counts": {
     "CB": 1,
     "DB": 1,
     "DEF": 18,
     "FB": 63,
-    "K": 136,
+    "K": 135,
     "P": 4,
-    "QB": 322,
-    "RB": 559,
+    "QB": 321,
+    "RB": 558,
     "SS": 1,
-    "TE": 547,
-    "WR": 1184
+    "TE": 550,
+    "WR": 1183
   },
   "view": "active_or_nfl_affiliated_candidates",
   "players": [
@@ -201,32 +201,6 @@
       "current_season_draft_round": null
     },
     {
-      "player_id": "CHI",
-      "name": "Chicago Bears",
-      "position": "DEF",
-      "fantasy_positions": [
-        "DEF"
-      ],
-      "eligible_positions": [
-        "DEF"
-      ],
-      "team": "CHI",
-      "age": null,
-      "years_exp": null,
-      "status": null,
-      "injury_status": null,
-      "active": true,
-      "depth_chart_order": null,
-      "depth_chart_position": null,
-      "news_updated": null,
-      "in_default_view": true,
-      "availability": "unrostered_at_snapshot",
-      "waiver_status": "unknown",
-      "claim_deadline": null,
-      "can_add_now": null,
-      "current_season_draft_round": null
-    },
-    {
       "player_id": "DAL",
       "name": "Dallas Cowboys",
       "position": "DEF",
@@ -279,6 +253,32 @@
       "current_season_draft_round": null
     },
     {
+      "player_id": "GB",
+      "name": "Green Bay Packers",
+      "position": "DEF",
+      "fantasy_positions": [
+        "DEF"
+      ],
+      "eligible_positions": [
+        "DEF"
+      ],
+      "team": "GB",
+      "age": null,
+      "years_exp": null,
+      "status": null,
+      "injury_status": null,
+      "active": true,
+      "depth_chart_order": null,
+      "depth_chart_position": null,
+      "news_updated": null,
+      "in_default_view": true,
+      "availability": "unrostered_at_snapshot",
+      "waiver_status": "unknown",
+      "claim_deadline": null,
+      "can_add_now": null,
+      "current_season_draft_round": null
+    },
+    {
       "player_id": "IND",
       "name": "Indianapolis Colts",
       "position": "DEF",
@@ -305,8 +305,8 @@
       "current_season_draft_round": null
     },
     {
-      "player_id": "JAX",
-      "name": "Jacksonville Jaguars",
+      "player_id": "KC",
+      "name": "Kansas City Chiefs",
       "position": "DEF",
       "fantasy_positions": [
         "DEF"
@@ -314,7 +314,7 @@
       "eligible_positions": [
         "DEF"
       ],
-      "team": "JAX",
+      "team": "KC",
       "age": null,
       "years_exp": null,
       "status": null,
@@ -328,7 +328,7 @@
       "waiver_status": "unknown",
       "claim_deadline": null,
       "can_add_now": null,
-      "current_season_draft_round": 11
+      "current_season_draft_round": null
     },
     {
       "player_id": "LV",
@@ -2663,32 +2663,6 @@
       "depth_chart_order": null,
       "depth_chart_position": null,
       "news_updated": 1788316225439,
-      "in_default_view": true,
-      "availability": "unrostered_at_snapshot",
-      "waiver_status": "unknown",
-      "claim_deadline": null,
-      "can_add_now": null,
-      "current_season_draft_round": null
-    },
-    {
-      "player_id": "6083",
-      "name": "Matt Gay",
-      "position": "K",
-      "fantasy_positions": [
-        "K"
-      ],
-      "eligible_positions": [
-        "K"
-      ],
-      "team": "LV",
-      "age": 32,
-      "years_exp": 7,
-      "status": "Active",
-      "injury_status": null,
-      "active": true,
-      "depth_chart_order": 1,
-      "depth_chart_position": "K",
-      "news_updated": 1796090147579,
       "in_default_view": true,
       "availability": "unrostered_at_snapshot",
       "waiver_status": "unknown",
@@ -6232,32 +6206,6 @@
       "depth_chart_order": null,
       "depth_chart_position": null,
       "news_updated": 1793949951335,
-      "in_default_view": true,
-      "availability": "unrostered_at_snapshot",
-      "waiver_status": "unknown",
-      "claim_deadline": null,
-      "can_add_now": null,
-      "current_season_draft_round": null
-    },
-    {
-      "player_id": "12522",
-      "name": "Cam Ward",
-      "position": "QB",
-      "fantasy_positions": [
-        "QB"
-      ],
-      "eligible_positions": [
-        "QB"
-      ],
-      "team": "TEN",
-      "age": 24,
-      "years_exp": 1,
-      "status": "Active",
-      "injury_status": null,
-      "active": true,
-      "depth_chart_order": 1,
-      "depth_chart_position": "QB",
-      "news_updated": 1796640349375,
       "in_default_view": true,
       "availability": "unrostered_at_snapshot",
       "waiver_status": "unknown",
@@ -14352,6 +14300,32 @@
       "current_season_draft_round": null
     },
     {
+      "player_id": "4035",
+      "name": "Alvin Kamara",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "eligible_positions": [
+        "RB"
+      ],
+      "team": "NO",
+      "age": 31,
+      "years_exp": 9,
+      "status": "Active",
+      "injury_status": null,
+      "active": true,
+      "depth_chart_order": 3,
+      "depth_chart_position": "RB",
+      "news_updated": 1796698819402,
+      "in_default_view": true,
+      "availability": "unrostered_at_snapshot",
+      "waiver_status": "unknown",
+      "claim_deadline": null,
+      "can_add_now": null,
+      "current_season_draft_round": null
+    },
+    {
       "player_id": "12928",
       "name": "Amar Johnson",
       "position": "RB",
@@ -15416,32 +15390,6 @@
       "claim_deadline": null,
       "can_add_now": null,
       "current_season_draft_round": null
-    },
-    {
-      "player_id": "13286",
-      "name": "Jadarian Price",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "eligible_positions": [
-        "RB"
-      ],
-      "team": "SEA",
-      "age": 23,
-      "years_exp": 0,
-      "status": "Active",
-      "injury_status": "Out",
-      "active": true,
-      "depth_chart_order": 8,
-      "depth_chart_position": "RB",
-      "news_updated": 1796502335257,
-      "in_default_view": true,
-      "availability": "unrostered_at_snapshot",
-      "waiver_status": "unknown",
-      "claim_deadline": null,
-      "can_add_now": null,
-      "current_season_draft_round": 1
     },
     {
       "player_id": "11439",
@@ -16684,32 +16632,6 @@
       "depth_chart_order": null,
       "depth_chart_position": null,
       "news_updated": 1788406838079,
-      "in_default_view": true,
-      "availability": "unrostered_at_snapshot",
-      "waiver_status": "unknown",
-      "claim_deadline": null,
-      "can_add_now": null,
-      "current_season_draft_round": null
-    },
-    {
-      "player_id": "11729",
-      "name": "Sione Vaki",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "eligible_positions": [
-        "RB"
-      ],
-      "team": "DET",
-      "age": 25,
-      "years_exp": 2,
-      "status": "Active",
-      "injury_status": null,
-      "active": true,
-      "depth_chart_order": 2,
-      "depth_chart_position": "RB",
-      "news_updated": 1796704518673,
       "in_default_view": true,
       "availability": "unrostered_at_snapshot",
       "waiver_status": "unknown",
@@ -29433,6 +29355,32 @@
       "current_season_draft_round": null
     },
     {
+      "player_id": "8210",
+      "name": "Chig Okonkwo",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "eligible_positions": [
+        "TE"
+      ],
+      "team": "WAS",
+      "age": 27,
+      "years_exp": 4,
+      "status": "Active",
+      "injury_status": null,
+      "active": true,
+      "depth_chart_order": 1,
+      "depth_chart_position": "TE",
+      "news_updated": 1796640349406,
+      "in_default_view": true,
+      "availability": "unrostered_at_snapshot",
+      "waiver_status": "unknown",
+      "claim_deadline": null,
+      "can_add_now": null,
+      "current_season_draft_round": null
+    },
+    {
       "player_id": "3048",
       "name": "Chris Manhertz",
       "position": "TE",
@@ -30361,6 +30309,32 @@
       "depth_chart_order": null,
       "depth_chart_position": null,
       "news_updated": 1646685355679,
+      "in_default_view": true,
+      "availability": "unrostered_at_snapshot",
+      "waiver_status": "unknown",
+      "claim_deadline": null,
+      "can_add_now": null,
+      "current_season_draft_round": null
+    },
+    {
+      "player_id": "13282",
+      "name": "Jack Endries",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "eligible_positions": [
+        "TE"
+      ],
+      "team": "CIN",
+      "age": 22,
+      "years_exp": 0,
+      "status": "Active",
+      "injury_status": null,
+      "active": true,
+      "depth_chart_order": 3,
+      "depth_chart_position": "TE",
+      "news_updated": 1796702419123,
       "in_default_view": true,
       "availability": "unrostered_at_snapshot",
       "waiver_status": "unknown",
@@ -31479,6 +31453,32 @@
       "depth_chart_order": null,
       "depth_chart_position": null,
       "news_updated": 1791681608301,
+      "in_default_view": true,
+      "availability": "unrostered_at_snapshot",
+      "waiver_status": "unknown",
+      "claim_deadline": null,
+      "can_add_now": null,
+      "current_season_draft_round": null
+    },
+    {
+      "player_id": "4993",
+      "name": "Mike Gesicki",
+      "position": "TE",
+      "fantasy_positions": [
+        "TE"
+      ],
+      "eligible_positions": [
+        "TE"
+      ],
+      "team": "CIN",
+      "age": 31,
+      "years_exp": 8,
+      "status": "Active",
+      "injury_status": null,
+      "active": true,
+      "depth_chart_order": 1,
+      "depth_chart_position": "TE",
+      "news_updated": 1796700318078,
       "in_default_view": true,
       "availability": "unrostered_at_snapshot",
       "waiver_status": "unknown",
@@ -46491,32 +46491,6 @@
       "current_season_draft_round": null
     },
     {
-      "player_id": "1479",
-      "name": "Keenan Allen",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "eligible_positions": [
-        "WR"
-      ],
-      "team": "SF",
-      "age": 34,
-      "years_exp": 13,
-      "status": "Active",
-      "injury_status": "Questionable",
-      "active": true,
-      "depth_chart_order": 3,
-      "depth_chart_position": "RWR",
-      "news_updated": 1796657149648,
-      "in_default_view": true,
-      "availability": "unrostered_at_snapshot",
-      "waiver_status": "unknown",
-      "claim_deadline": null,
-      "can_add_now": null,
-      "current_season_draft_round": null
-    },
-    {
       "player_id": "11637",
       "name": "Keon Coleman",
       "position": "WR",
@@ -47035,32 +47009,6 @@
       "claim_deadline": null,
       "can_add_now": null,
       "current_season_draft_round": null
-    },
-    {
-      "player_id": "11628",
-      "name": "Marvin Harrison Jr.",
-      "position": "WR",
-      "fantasy_positions": [
-        "WR"
-      ],
-      "eligible_positions": [
-        "WR"
-      ],
-      "team": "HOU",
-      "age": 24,
-      "years_exp": 2,
-      "status": "Active",
-      "injury_status": null,
-      "active": true,
-      "depth_chart_order": 3,
-      "depth_chart_position": "LWR",
-      "news_updated": 1796742933723,
-      "in_default_view": true,
-      "availability": "unrostered_at_snapshot",
-      "waiver_status": "unknown",
-      "claim_deadline": null,
-      "can_add_now": null,
-      "current_season_draft_round": 4
     },
     {
       "player_id": "9494",
@@ -48433,6 +48381,32 @@
       "depth_chart_order": 1,
       "depth_chart_position": "RWR",
       "news_updated": 1796190055898,
+      "in_default_view": true,
+      "availability": "unrostered_at_snapshot",
+      "waiver_status": "unknown",
+      "claim_deadline": null,
+      "can_add_now": null,
+      "current_season_draft_round": null
+    },
+    {
+      "player_id": "12509",
+      "name": "Tre' Harris",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "eligible_positions": [
+        "WR"
+      ],
+      "team": "LAC",
+      "age": 24,
+      "years_exp": 1,
+      "status": "Active",
+      "injury_status": null,
+      "active": true,
+      "depth_chart_order": 3,
+      "depth_chart_position": "RWR",
+      "news_updated": 1796700919815,
       "in_default_view": true,
       "availability": "unrostered_at_snapshot",
       "waiver_status": "unknown",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:47:12.825619Z",
+  "generated_at": "2026-12-09T13:44:50.128715Z",
   "season": 2026,
   "league": {
     "league_id": "1389347524489277440",
@@ -187,7 +187,7 @@
         "8132",
         "6794",
         "12526",
-        "8130",
+        "7600",
         "13279",
         "6650",
         "DEN"
@@ -205,11 +205,11 @@
         "6794",
         "6804",
         "7021",
+        "7600",
         "8130",
         "8132",
         "9758",
-        "DEN",
-        "NYG"
+        "DEN"
       ],
       "starters": [
         {
@@ -257,13 +257,12 @@
           "draft_round": 3
         },
         {
-          "player_id": "8130",
-          "name": "Trey McBride",
+          "player_id": "7600",
+          "name": "Pat Freiermuth",
           "position": "TE",
-          "team": "ARI",
+          "team": "PIT",
           "injury_status": null,
-          "keeper": false,
-          "draft_round": 2
+          "keeper": false
         },
         {
           "player_id": "13279",
@@ -346,18 +345,19 @@
           "draft_round": 7
         },
         {
+          "player_id": "8130",
+          "name": "Trey McBride",
+          "position": "TE",
+          "team": "ARI",
+          "injury_status": null,
+          "keeper": false,
+          "draft_round": 2
+        },
+        {
           "player_id": "9758",
           "name": "C.J. Stroud",
           "position": "QB",
           "team": "HOU",
-          "injury_status": null,
-          "keeper": false
-        },
-        {
-          "player_id": "NYG",
-          "name": "New York",
-          "position": "DEF",
-          "team": "NYG",
           "injury_status": null,
           "keeper": false
         }
@@ -1370,7 +1370,7 @@
       "points_for": 1236.48,
       "points_against": 1291.04,
       "waiver": {
-        "position": 12,
+        "position": 10,
         "budget_used": 0
       },
       "starters_current": [
@@ -1564,28 +1564,28 @@
       "points_for": 1443.5,
       "points_against": 1354.98,
       "waiver": {
-        "position": 11,
+        "position": 12,
         "budget_used": 0
       },
       "starters_current": [
         "7523",
         "4034",
         "9753",
-        "13298",
+        "9997",
         "8167",
-        "3214",
+        "0",
         "4983",
-        "11533",
-        "KC"
+        "0",
+        "CLE"
       ],
       "players_current": [
-        "11533",
+        "11603",
         "12518",
         "13287",
         "13296",
         "13298",
         "13337",
-        "3214",
+        "2747",
         "4034",
         "4983",
         "5850",
@@ -1626,13 +1626,13 @@
           "draft_round": 15
         },
         {
-          "player_id": "13298",
-          "name": "KC Concepcion Jr.",
+          "player_id": "9997",
+          "name": "Zay Flowers",
           "position": "WR",
-          "team": "CLE",
+          "team": "BAL",
           "injury_status": null,
           "keeper": false,
-          "draft_round": 8
+          "draft_round": 4
         },
         {
           "player_id": "8167",
@@ -1644,15 +1644,6 @@
           "draft_round": 7
         },
         {
-          "player_id": "3214",
-          "name": "Hunter Henry",
-          "position": "TE",
-          "team": "NE",
-          "injury_status": null,
-          "keeper": false,
-          "draft_round": 12
-        },
-        {
           "player_id": "4983",
           "name": "DJ Moore",
           "position": "WR",
@@ -1662,24 +1653,24 @@
           "draft_round": 6
         },
         {
-          "player_id": "11533",
-          "name": "Brandon Aubrey",
-          "position": "K",
-          "team": "DAL",
-          "injury_status": null,
-          "keeper": false,
-          "draft_round": 11
-        },
-        {
-          "player_id": "KC",
-          "name": "Kansas City",
+          "player_id": "CLE",
+          "name": "Cleveland",
           "position": "DEF",
-          "team": "KC",
+          "team": "CLE",
           "injury_status": null,
           "keeper": false
         }
       ],
       "bench": [
+        {
+          "player_id": "11603",
+          "name": "AJ Barner",
+          "position": "TE",
+          "team": "SEA",
+          "injury_status": null,
+          "keeper": false,
+          "draft_round": 16
+        },
         {
           "player_id": "12518",
           "name": "Tyler Warren",
@@ -1707,12 +1698,30 @@
           "keeper": false
         },
         {
+          "player_id": "13298",
+          "name": "KC Concepcion Jr.",
+          "position": "WR",
+          "team": "CLE",
+          "injury_status": null,
+          "keeper": false,
+          "draft_round": 8
+        },
+        {
           "player_id": "13337",
           "name": "Emmett Johnson",
           "position": "RB",
           "team": "KC",
           "injury_status": null,
           "keeper": false
+        },
+        {
+          "player_id": "2747",
+          "name": "Jason Myers",
+          "position": "K",
+          "team": "SEA",
+          "injury_status": null,
+          "keeper": false,
+          "draft_round": 14
         },
         {
           "player_id": "5850",
@@ -1733,19 +1742,10 @@
           "draft_round": 2
         },
         {
-          "player_id": "9997",
-          "name": "Zay Flowers",
-          "position": "WR",
-          "team": "BAL",
-          "injury_status": null,
-          "keeper": false,
-          "draft_round": 4
-        },
-        {
-          "player_id": "CLE",
-          "name": "Cleveland",
+          "player_id": "KC",
+          "name": "Kansas City",
           "position": "DEF",
-          "team": "CLE",
+          "team": "KC",
           "injury_status": null,
           "keeper": false
         }
@@ -1963,16 +1963,16 @@
       "points_for": 1237.1,
       "points_against": 1199.56,
       "waiver": {
-        "position": 10,
+        "position": 11,
         "budget_used": 0
       },
       "starters_current": [
-        "11557",
+        "12522",
         "8151",
         "5967",
         "11635",
-        "13281",
-        "1339",
+        "9487",
+        "2505",
         "8138",
         "3678",
         "JAX"
@@ -1988,7 +1988,7 @@
         "13281",
         "13293",
         "13294",
-        "1339",
+        "2505",
         "3678",
         "5967",
         "8138",
@@ -1998,10 +1998,10 @@
       ],
       "starters": [
         {
-          "player_id": "11557",
-          "name": "Joe Milton",
+          "player_id": "12522",
+          "name": "Cam Ward",
           "position": "QB",
-          "team": "PHI",
+          "team": "TEN",
           "injury_status": null,
           "keeper": false
         },
@@ -2033,19 +2033,19 @@
           "draft_round": 3
         },
         {
-          "player_id": "13281",
-          "name": "Jordyn Tyson",
+          "player_id": "9487",
+          "name": "Parker Washington",
           "position": "WR",
-          "team": "NO",
-          "injury_status": null,
+          "team": "JAX",
+          "injury_status": "Out",
           "keeper": false,
-          "draft_round": 9
+          "draft_round": 6
         },
         {
-          "player_id": "1339",
-          "name": "Zach Ertz",
+          "player_id": "2505",
+          "name": "Darren Waller",
           "position": "TE",
-          "team": "PHI",
+          "team": "CAR",
           "injury_status": null,
           "keeper": false
         },
@@ -2077,6 +2077,14 @@
         }
       ],
       "bench": [
+        {
+          "player_id": "11557",
+          "name": "Joe Milton",
+          "position": "QB",
+          "team": "PHI",
+          "injury_status": null,
+          "keeper": false
+        },
         {
           "player_id": "11565",
           "name": "J.J. McCarthy",
@@ -2113,12 +2121,13 @@
           "draft_round": 4
         },
         {
-          "player_id": "12522",
-          "name": "Cam Ward",
-          "position": "QB",
-          "team": "TEN",
+          "player_id": "13281",
+          "name": "Jordyn Tyson",
+          "position": "WR",
+          "team": "NO",
           "injury_status": null,
-          "keeper": false
+          "keeper": false,
+          "draft_round": 9
         },
         {
           "player_id": "13293",
@@ -2137,15 +2146,6 @@
           "injury_status": null,
           "keeper": false,
           "draft_round": 8
-        },
-        {
-          "player_id": "9487",
-          "name": "Parker Washington",
-          "position": "WR",
-          "team": "JAX",
-          "injury_status": "Out",
-          "keeper": false,
-          "draft_round": 6
         }
       ],
       "keepers": []
@@ -3733,7 +3733,7 @@
     "player_count": 2834,
     "valid": true,
     "is_provisional": false,
-    "generated_at": "2026-12-09T01:47:12.825619Z",
-    "stale_after": "2026-12-09T02:47:12.825619Z"
+    "generated_at": "2026-12-09T13:44:50.128715Z",
+    "stale_after": "2026-12-09T14:44:50.128715Z"
   }
 }

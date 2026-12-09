@@ -40,10 +40,10 @@
         "injury_status": null
       },
       {
-        "player_id": "8130",
-        "name": "Trey McBride",
+        "player_id": "7600",
+        "name": "Pat Freiermuth",
         "position": "TE",
-        "team": "ARI",
+        "team": "PIT",
         "injury_status": null
       },
       {
@@ -112,17 +112,17 @@
         "injury_status": "Out"
       },
       {
+        "player_id": "8130",
+        "name": "Trey McBride",
+        "position": "TE",
+        "team": "ARI",
+        "injury_status": null
+      },
+      {
         "player_id": "9758",
         "name": "C.J. Stroud",
         "position": "QB",
         "team": "HOU",
-        "injury_status": null
-      },
-      {
-        "player_id": "NYG",
-        "name": "New York",
-        "position": "DEF",
-        "team": "NYG",
         "injury_status": null
       }
     ]
@@ -417,10 +417,10 @@
         "injury_status": "Out"
       },
       {
-        "player_id": "1339",
-        "name": "Zach Ertz",
+        "player_id": "2505",
+        "name": "Darren Waller",
         "position": "TE",
-        "team": "PHI",
+        "team": "CAR",
         "injury_status": null
       },
       {
@@ -1392,10 +1392,10 @@
         "injury_status": null
       },
       {
-        "player_id": "13298",
-        "name": "KC Concepcion Jr.",
+        "player_id": "9997",
+        "name": "Zay Flowers",
         "position": "WR",
-        "team": "CLE",
+        "team": "BAL",
         "injury_status": null
       },
       {
@@ -1406,13 +1406,6 @@
         "injury_status": null
       },
       {
-        "player_id": "3214",
-        "name": "Hunter Henry",
-        "position": "TE",
-        "team": "NE",
-        "injury_status": null
-      },
-      {
         "player_id": "4983",
         "name": "DJ Moore",
         "position": "WR",
@@ -1420,21 +1413,21 @@
         "injury_status": null
       },
       {
-        "player_id": "11533",
-        "name": "Brandon Aubrey",
-        "position": "K",
-        "team": "DAL",
-        "injury_status": null
-      },
-      {
-        "player_id": "KC",
-        "name": "Kansas City",
+        "player_id": "CLE",
+        "name": "Cleveland",
         "position": "DEF",
-        "team": "KC",
+        "team": "CLE",
         "injury_status": null
       }
     ],
     "bench": [
+      {
+        "player_id": "11603",
+        "name": "AJ Barner",
+        "position": "TE",
+        "team": "SEA",
+        "injury_status": null
+      },
       {
         "player_id": "12518",
         "name": "Tyler Warren",
@@ -1457,10 +1450,24 @@
         "injury_status": null
       },
       {
+        "player_id": "13298",
+        "name": "KC Concepcion Jr.",
+        "position": "WR",
+        "team": "CLE",
+        "injury_status": null
+      },
+      {
         "player_id": "13337",
         "name": "Emmett Johnson",
         "position": "RB",
         "team": "KC",
+        "injury_status": null
+      },
+      {
+        "player_id": "2747",
+        "name": "Jason Myers",
+        "position": "K",
+        "team": "SEA",
         "injury_status": null
       },
       {
@@ -1478,17 +1485,10 @@
         "injury_status": null
       },
       {
-        "player_id": "9997",
-        "name": "Zay Flowers",
-        "position": "WR",
-        "team": "BAL",
-        "injury_status": null
-      },
-      {
-        "player_id": "CLE",
-        "name": "Cleveland",
+        "player_id": "KC",
+        "name": "Kansas City",
         "position": "DEF",
-        "team": "CLE",
+        "team": "KC",
         "injury_status": null
       }
     ]
