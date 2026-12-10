@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:41:29.764313Z",
+  "generated_at": "2026-12-10T20:17:41.667292Z",
   "season": 2026,
   "league": {
     "league_id": "1312845245053939712",
@@ -864,10 +864,10 @@
         "11643",
         "9502",
         "11632",
-        "13322",
+        "9484",
         "11620",
         "7042",
-        "HOU"
+        "SEA"
       ],
       "players_current": [
         "11620",
@@ -932,12 +932,13 @@
           "draft_round": 2
         },
         {
-          "player_id": "13322",
-          "name": "Sam Roush",
+          "player_id": "9484",
+          "name": "Tucker Kraft",
           "position": "TE",
-          "team": "CHI",
+          "team": "GB",
           "injury_status": null,
-          "keeper": false
+          "keeper": false,
+          "draft_round": 13
         },
         {
           "player_id": "11620",
@@ -957,13 +958,13 @@
           "keeper": false
         },
         {
-          "player_id": "HOU",
-          "name": "Houston",
+          "player_id": "SEA",
+          "name": "Seattle",
           "position": "DEF",
-          "team": "HOU",
+          "team": "SEA",
           "injury_status": null,
           "keeper": false,
-          "draft_round": 7
+          "draft_round": 8
         }
       ],
       "bench": [
@@ -1004,6 +1005,14 @@
           "draft_round": 4
         },
         {
+          "player_id": "13322",
+          "name": "Sam Roush",
+          "position": "TE",
+          "team": "CHI",
+          "injury_status": null,
+          "keeper": false
+        },
+        {
           "player_id": "13424",
           "name": "Seth McGowan",
           "position": "RB",
@@ -1021,15 +1030,6 @@
           "draft_round": 13
         },
         {
-          "player_id": "9484",
-          "name": "Tucker Kraft",
-          "position": "TE",
-          "team": "GB",
-          "injury_status": null,
-          "keeper": false,
-          "draft_round": 13
-        },
-        {
           "player_id": "9493",
           "name": "Puka Nacua",
           "position": "WR",
@@ -1039,13 +1039,13 @@
           "draft_round": 14
         },
         {
-          "player_id": "SEA",
-          "name": "Seattle",
+          "player_id": "HOU",
+          "name": "Houston",
           "position": "DEF",
-          "team": "SEA",
+          "team": "HOU",
           "injury_status": null,
           "keeper": false,
-          "draft_round": 8
+          "draft_round": 7
         }
       ],
       "keepers": [
@@ -4275,7 +4275,7 @@
     "player_count": 2835,
     "valid": true,
     "is_provisional": false,
-    "generated_at": "2026-12-10T04:41:29.764313Z",
-    "stale_after": "2026-12-10T05:41:29.764313Z"
+    "generated_at": "2026-12-10T20:17:41.667292Z",
+    "stale_after": "2026-12-10T21:17:41.667292Z"
   }
 }
