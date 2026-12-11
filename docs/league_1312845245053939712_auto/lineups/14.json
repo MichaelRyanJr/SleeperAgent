@@ -2,7 +2,7 @@
   {
     "roster_id": 1,
     "opponent_roster_id": 3,
-    "points": 0.0,
+    "points": 20.8,
     "starters": [
       {
         "player_id": "4984",
@@ -272,7 +272,7 @@
   {
     "roster_id": 2,
     "opponent_roster_id": 7,
-    "points": 0.0,
+    "points": 6.0,
     "starters": [
       {
         "player_id": "7523",
@@ -307,7 +307,7 @@
         "name": "Jakobi Meyers",
         "position": "WR",
         "team": "JAX",
-        "injury_status": null
+        "injury_status": "Questionable"
       },
       {
         "player_id": "11604",
@@ -438,11 +438,11 @@
         "injury_status": null
       },
       {
-        "player_id": "9221",
-        "name": "Jahmyr Gibbs",
-        "position": "RB",
-        "team": "DET",
-        "injury_status": "Questionable"
+        "player_id": "8134",
+        "name": "Khalil Shakir",
+        "position": "WR",
+        "team": "BUF",
+        "injury_status": null
       },
       {
         "player_id": "6083",
@@ -503,11 +503,11 @@
         "injury_status": "Questionable"
       },
       {
-        "player_id": "8134",
-        "name": "Khalil Shakir",
-        "position": "WR",
-        "team": "BUF",
-        "injury_status": null
+        "player_id": "9221",
+        "name": "Jahmyr Gibbs",
+        "position": "RB",
+        "team": "DET",
+        "injury_status": "Questionable"
       }
     ]
   },
@@ -777,7 +777,7 @@
   {
     "roster_id": 5,
     "opponent_roster_id": 9,
-    "points": 0.0,
+    "points": 6.54,
     "starters": [
       {
         "player_id": "1166",
@@ -912,7 +912,7 @@
   {
     "roster_id": 9,
     "opponent_roster_id": 5,
-    "points": 0.0,
+    "points": 7.5,
     "starters": [
       {
         "player_id": "11560",
@@ -967,6 +967,13 @@
         "player_id": "2020",
         "name": "Cairo Santos",
         "position": "K",
+        "team": "CHI",
+        "injury_status": null
+      },
+      {
+        "player_id": "CHI",
+        "name": "Chicago",
+        "position": "DEF",
         "team": "CHI",
         "injury_status": null
       }
@@ -1033,13 +1040,6 @@
         "name": "Kenyon Sadiq",
         "position": "TE",
         "team": "NYJ",
-        "injury_status": null
-      },
-      {
-        "player_id": "CHI",
-        "name": "Chicago",
-        "position": "DEF",
-        "team": "CHI",
         "injury_status": null
       }
     ]
@@ -1175,14 +1175,14 @@
   {
     "roster_id": 10,
     "opponent_roster_id": 6,
-    "points": 0.0,
+    "points": 9.7,
     "starters": [
       {
         "player_id": "6770",
         "name": "Joe Burrow",
         "position": "QB",
         "team": "CIN",
-        "injury_status": "Questionable"
+        "injury_status": null
       },
       {
         "player_id": "4866",
@@ -1203,7 +1203,7 @@
         "name": "Tee Higgins",
         "position": "WR",
         "team": "CIN",
-        "injury_status": "Questionable"
+        "injury_status": null
       },
       {
         "player_id": "8148",
@@ -1217,7 +1217,7 @@
         "name": "Brenton Strange",
         "position": "TE",
         "team": "JAX",
-        "injury_status": "Questionable"
+        "injury_status": null
       },
       {
         "player_id": "2449",
@@ -1296,14 +1296,14 @@
   {
     "roster_id": 8,
     "opponent_roster_id": 11,
-    "points": 0.0,
+    "points": 15.3,
     "starters": [
       {
         "player_id": "11566",
         "name": "Jayden Daniels",
         "position": "QB",
         "team": "WAS",
-        "injury_status": "Questionable"
+        "injury_status": null
       },
       {
         "player_id": "8138",
@@ -1334,10 +1334,10 @@
         "injury_status": null
       },
       {
-        "player_id": "3214",
-        "name": "Hunter Henry",
+        "player_id": "7600",
+        "name": "Pat Freiermuth",
         "position": "TE",
-        "team": "NE",
+        "team": "PIT",
         "injury_status": null
       },
       {
@@ -1355,26 +1355,26 @@
         "injury_status": null
       },
       {
-        "player_id": "CIN",
-        "name": "Cincinnati",
+        "player_id": "DET",
+        "name": "Detroit",
         "position": "DEF",
-        "team": "CIN",
+        "team": "DET",
         "injury_status": null
       }
     ],
     "bench": [
       {
-        "player_id": "11581",
-        "name": "MarShawn Lloyd",
-        "position": "RB",
-        "team": "GB",
-        "injury_status": null
-      },
-      {
         "player_id": "12469",
         "name": "Dylan Sampson",
         "position": "RB",
         "team": "CLE",
+        "injury_status": null
+      },
+      {
+        "player_id": "3214",
+        "name": "Hunter Henry",
+        "position": "TE",
+        "team": "NE",
         "injury_status": null
       },
       {
@@ -1406,10 +1406,10 @@
         "injury_status": null
       },
       {
-        "player_id": "9511",
-        "name": "Keaton Mitchell",
-        "position": "RB",
-        "team": "LAC",
+        "player_id": "CIN",
+        "name": "Cincinnati",
+        "position": "DEF",
+        "team": "CIN",
         "injury_status": null
       }
     ]
@@ -1427,10 +1427,10 @@
         "injury_status": null
       },
       {
-        "player_id": "11583",
-        "name": "Jonathon Brooks",
+        "player_id": "6813",
+        "name": "Jonathan Taylor",
         "position": "RB",
-        "team": "CAR",
+        "team": "IND",
         "injury_status": null
       },
       {
@@ -1469,10 +1469,10 @@
         "injury_status": null
       },
       {
-        "player_id": "13968",
-        "name": "Drew Stevens",
+        "player_id": "12185",
+        "name": "Spencer Shrader",
         "position": "K",
-        "team": "WAS",
+        "team": "IND",
         "injury_status": null
       },
       {
@@ -1485,6 +1485,13 @@
     ],
     "bench": [
       {
+        "player_id": "11583",
+        "name": "Jonathon Brooks",
+        "position": "RB",
+        "team": "CAR",
+        "injury_status": null
+      },
+      {
         "player_id": "11655",
         "name": "Tyrone Tracy Jr.",
         "position": "RB",
@@ -1492,17 +1499,17 @@
         "injury_status": "IR"
       },
       {
-        "player_id": "12185",
-        "name": "Spencer Shrader",
-        "position": "K",
-        "team": "IND",
-        "injury_status": null
-      },
-      {
         "player_id": "12492",
         "name": "Pat Bryant",
         "position": "WR",
         "team": "DEN",
+        "injury_status": null
+      },
+      {
+        "player_id": "12524",
+        "name": "Shedeur Sanders",
+        "position": "QB",
+        "team": "CLE",
         "injury_status": null
       },
       {
@@ -1525,13 +1532,6 @@
         "position": "WR",
         "team": "WAS",
         "injury_status": "Out"
-      },
-      {
-        "player_id": "6813",
-        "name": "Jonathan Taylor",
-        "position": "RB",
-        "team": "IND",
-        "injury_status": null
       }
     ]
   }

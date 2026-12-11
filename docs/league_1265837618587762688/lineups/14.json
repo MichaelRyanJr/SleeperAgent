@@ -2,13 +2,13 @@
   {
     "roster_id": 1,
     "opponent_roster_id": 4,
-    "points": 0.0,
+    "points": 11.8,
     "starters": [
       {
-        "player_id": "6804",
-        "name": "Jordan Love",
+        "player_id": "9758",
+        "name": "C.J. Stroud",
         "position": "QB",
-        "team": "GB",
+        "team": "HOU",
         "injury_status": null
       },
       {
@@ -19,11 +19,11 @@
         "injury_status": null
       },
       {
-        "player_id": "8132",
-        "name": "Tyler Allgeier",
+        "player_id": "12481",
+        "name": "Cam Skattebo",
         "position": "RB",
-        "team": "ARI",
-        "injury_status": null
+        "team": "NYG",
+        "injury_status": "Questionable"
       },
       {
         "player_id": "6794",
@@ -77,13 +77,6 @@
         "injury_status": null
       },
       {
-        "player_id": "12481",
-        "name": "Cam Skattebo",
-        "position": "RB",
-        "team": "NYG",
-        "injury_status": "Questionable"
-      },
-      {
         "player_id": "12495",
         "name": "Ollie Gordon II",
         "position": "RB",
@@ -105,6 +98,13 @@
         "injury_status": "IR"
       },
       {
+        "player_id": "6804",
+        "name": "Jordan Love",
+        "position": "QB",
+        "team": "GB",
+        "injury_status": null
+      },
+      {
         "player_id": "7021",
         "name": "Rico Dowdle",
         "position": "RB",
@@ -119,10 +119,10 @@
         "injury_status": null
       },
       {
-        "player_id": "9758",
-        "name": "C.J. Stroud",
-        "position": "QB",
-        "team": "HOU",
+        "player_id": "8132",
+        "name": "Tyler Allgeier",
+        "position": "RB",
+        "team": "ARI",
         "injury_status": null
       }
     ]
@@ -179,7 +179,7 @@
         "name": "Tee Higgins",
         "position": "WR",
         "team": "CIN",
-        "injury_status": "Questionable"
+        "injury_status": null
       },
       {
         "player_id": "7042",
@@ -202,7 +202,7 @@
         "name": "Jayden Daniels",
         "position": "QB",
         "team": "WAS",
-        "injury_status": "Questionable"
+        "injury_status": null
       },
       {
         "player_id": "12474",
@@ -258,7 +258,7 @@
   {
     "roster_id": 2,
     "opponent_roster_id": 10,
-    "points": 0.0,
+    "points": 30.9,
     "starters": [
       {
         "player_id": "3163",
@@ -431,13 +431,6 @@
         "injury_status": null
       },
       {
-        "player_id": "3678",
-        "name": "Wil Lutz",
-        "position": "K",
-        "team": "DEN",
-        "injury_status": null
-      },
-      {
         "player_id": "JAX",
         "name": "Jacksonville",
         "position": "DEF",
@@ -500,6 +493,13 @@
         "name": "Makai Lemon",
         "position": "WR",
         "team": "PHI",
+        "injury_status": null
+      },
+      {
+        "player_id": "2020",
+        "name": "Cairo Santos",
+        "position": "K",
+        "team": "CHI",
         "injury_status": null
       }
     ]
@@ -635,7 +635,7 @@
   {
     "roster_id": 12,
     "opponent_roster_id": 3,
-    "points": 0.0,
+    "points": 5.5,
     "starters": [
       {
         "player_id": "11563",
@@ -652,10 +652,10 @@
         "injury_status": null
       },
       {
-        "player_id": "8136",
-        "name": "Rachaad White",
+        "player_id": "6813",
+        "name": "Jonathan Taylor",
         "position": "RB",
-        "team": "WAS",
+        "team": "IND",
         "injury_status": null
       },
       {
@@ -724,13 +724,6 @@
         "injury_status": null
       },
       {
-        "player_id": "6813",
-        "name": "Jonathan Taylor",
-        "position": "RB",
-        "team": "IND",
-        "injury_status": null
-      },
-      {
         "player_id": "6865",
         "name": "Colby Parkinson",
         "position": "TE",
@@ -743,6 +736,13 @@
         "position": "QB",
         "team": "PHI",
         "injury_status": "IR"
+      },
+      {
+        "player_id": "8136",
+        "name": "Rachaad White",
+        "position": "RB",
+        "team": "WAS",
+        "injury_status": null
       },
       {
         "player_id": "9511",
@@ -770,7 +770,7 @@
         "name": "Joe Burrow",
         "position": "QB",
         "team": "CIN",
-        "injury_status": "Questionable"
+        "injury_status": null
       },
       {
         "player_id": "12533",
@@ -805,7 +805,7 @@
         "name": "Brenton Strange",
         "position": "TE",
         "team": "JAX",
-        "injury_status": "Questionable"
+        "injury_status": null
       },
       {
         "player_id": "11646",
@@ -1040,7 +1040,7 @@
         "name": "Jakobi Meyers",
         "position": "WR",
         "team": "JAX",
-        "injury_status": null
+        "injury_status": "Questionable"
       },
       {
         "player_id": "12506",
@@ -1126,7 +1126,7 @@
   {
     "roster_id": 9,
     "opponent_roster_id": 6,
-    "points": 0.0,
+    "points": 6.7,
     "starters": [
       {
         "player_id": "4046",
@@ -1292,10 +1292,10 @@
         "injury_status": null
       },
       {
-        "player_id": "12514",
-        "name": "Emeka Egbuka",
-        "position": "WR",
-        "team": "TB",
+        "player_id": "12534",
+        "name": "Kyle Monangai",
+        "position": "RB",
+        "team": "CHI",
         "injury_status": null
       },
       {
@@ -1329,10 +1329,10 @@
         "injury_status": null
       },
       {
-        "player_id": "12534",
-        "name": "Kyle Monangai",
-        "position": "RB",
-        "team": "CHI",
+        "player_id": "12514",
+        "name": "Emeka Egbuka",
+        "position": "WR",
+        "team": "TB",
         "injury_status": null
       },
       {
