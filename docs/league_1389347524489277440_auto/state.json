@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:24:50.049692Z",
+  "generated_at": "2026-12-12T03:36:47.956808Z",
   "season": 2026,
   "league": {
     "league_id": "1389347524489277440",
@@ -1972,7 +1972,7 @@
         "9487",
         "2505",
         "8138",
-        "0",
+        "2020",
         "JAX"
       ],
       "players_current": [
@@ -2057,6 +2057,14 @@
           "draft_round": 1
         },
         {
+          "player_id": "2020",
+          "name": "Cairo Santos",
+          "position": "K",
+          "team": "CHI",
+          "injury_status": null,
+          "keeper": false
+        },
+        {
           "player_id": "JAX",
           "name": "Jacksonville",
           "position": "DEF",
@@ -2136,14 +2144,6 @@
           "injury_status": null,
           "keeper": false,
           "draft_round": 8
-        },
-        {
-          "player_id": "2020",
-          "name": "Cairo Santos",
-          "position": "K",
-          "team": "CHI",
-          "injury_status": null,
-          "keeper": false
         }
       ],
       "keepers": []
@@ -3731,7 +3731,7 @@
     "player_count": 2831,
     "valid": true,
     "is_provisional": false,
-    "generated_at": "2026-12-11T10:24:50.049692Z",
-    "stale_after": "2026-12-11T11:24:50.049692Z"
+    "generated_at": "2026-12-12T03:36:47.956808Z",
+    "stale_after": "2026-12-12T04:36:47.956808Z"
   }
 }

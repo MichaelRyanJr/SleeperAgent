@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:24:57.201985Z",
+  "generated_at": "2026-12-12T03:36:52.305385Z",
   "season": 2026,
   "league": {
     "league_id": "1312845245053939712",
@@ -1113,7 +1113,7 @@
         "7569",
         "7564",
         "4217",
-        "12495",
+        "7543",
         "5119",
         "PHI"
       ],
@@ -1192,12 +1192,13 @@
           "draft_round": 9
         },
         {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
+          "player_id": "7543",
+          "name": "Travis Etienne Jr.",
           "position": "RB",
-          "team": "MIA",
-          "injury_status": "Questionable",
-          "keeper": false
+          "team": "NO",
+          "injury_status": null,
+          "keeper": true,
+          "draft_round": 5
         },
         {
           "player_id": "5119",
@@ -1218,6 +1219,14 @@
         }
       ],
       "bench": [
+        {
+          "player_id": "12495",
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "team": "MIA",
+          "injury_status": "Questionable",
+          "keeper": false
+        },
         {
           "player_id": "12518",
           "name": "Tyler Warren",
@@ -1273,15 +1282,6 @@
           "draft_round": 1
         },
         {
-          "player_id": "7543",
-          "name": "Travis Etienne Jr.",
-          "position": "RB",
-          "team": "NO",
-          "injury_status": null,
-          "keeper": true,
-          "draft_round": 5
-        },
-        {
           "player_id": "8150",
           "name": "Kyren Williams",
           "position": "RB",
@@ -1329,6 +1329,15 @@
           "draft_round": 14
         },
         {
+          "player_id": "7543",
+          "name": "Travis Etienne Jr.",
+          "position": "RB",
+          "team": "NO",
+          "injury_status": null,
+          "keeper": true,
+          "draft_round": 5
+        },
+        {
           "player_id": "12518",
           "name": "Tyler Warren",
           "position": "TE",
@@ -1345,15 +1354,6 @@
           "injury_status": "IR",
           "keeper": true,
           "draft_round": 3
-        },
-        {
-          "player_id": "7543",
-          "name": "Travis Etienne Jr.",
-          "position": "RB",
-          "team": "NO",
-          "injury_status": null,
-          "keeper": true,
-          "draft_round": 5
         },
         {
           "player_id": "8150",
@@ -4273,7 +4273,7 @@
     "player_count": 2835,
     "valid": true,
     "is_provisional": false,
-    "generated_at": "2026-12-11T10:24:57.201985Z",
-    "stale_after": "2026-12-11T11:24:57.201985Z"
+    "generated_at": "2026-12-12T03:36:52.305385Z",
+    "stale_after": "2026-12-12T04:36:52.305385Z"
   }
 }
