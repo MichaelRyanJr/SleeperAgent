@@ -107,18 +107,9 @@
         "name": "Brock Bowers",
         "position": "TE",
         "team": "LV",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "keeper": true,
         "draft_round": 5
-      },
-      {
-        "player_id": "12490",
-        "name": "Bhayshul Tuten",
-        "position": "RB",
-        "team": "JAX",
-        "injury_status": "Questionable",
-        "keeper": true,
-        "draft_round": 10
       },
       {
         "player_id": "11564",
@@ -128,6 +119,15 @@
         "injury_status": "Out",
         "keeper": true,
         "draft_round": 8
+      },
+      {
+        "player_id": "12490",
+        "name": "Bhayshul Tuten",
+        "position": "RB",
+        "team": "JAX",
+        "injury_status": "Questionable",
+        "keeper": true,
+        "draft_round": 10
       }
     ]
   },
@@ -178,15 +178,6 @@
         "draft_round": 13
       },
       {
-        "player_id": "8130",
-        "name": "Trey McBride",
-        "position": "TE",
-        "team": "ARI",
-        "injury_status": null,
-        "keeper": true,
-        "draft_round": 12
-      },
-      {
         "player_id": "7588",
         "name": "Javonte Williams",
         "position": "RB",
@@ -194,6 +185,15 @@
         "injury_status": "Questionable",
         "keeper": true,
         "draft_round": 7
+      },
+      {
+        "player_id": "8130",
+        "name": "Trey McBride",
+        "position": "TE",
+        "team": "ARI",
+        "injury_status": null,
+        "keeper": true,
+        "draft_round": 12
       }
     ]
   },
@@ -433,15 +433,6 @@
         "draft_round": 15
       },
       {
-        "player_id": "9221",
-        "name": "Jahmyr Gibbs",
-        "position": "RB",
-        "team": "DET",
-        "injury_status": "Questionable",
-        "keeper": true,
-        "draft_round": 4
-      },
-      {
         "player_id": "7547",
         "name": "Amon-Ra St. Brown",
         "position": "WR",
@@ -476,6 +467,15 @@
         "injury_status": "Questionable",
         "keeper": true,
         "draft_round": 14
+      },
+      {
+        "player_id": "9221",
+        "name": "Jahmyr Gibbs",
+        "position": "RB",
+        "team": "DET",
+        "injury_status": "Out",
+        "keeper": true,
+        "draft_round": 4
       }
     ]
   },
@@ -596,7 +596,7 @@
         "name": "D'Andre Swift",
         "position": "RB",
         "team": "CHI",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "keeper": true,
         "draft_round": 5
       },
@@ -671,7 +671,7 @@
         "name": "Kyle Pitts Sr.",
         "position": "TE",
         "team": "ATL",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "keeper": true,
         "draft_round": 7
       }
@@ -758,7 +758,7 @@
         "name": "Mike Evans",
         "position": "WR",
         "team": "SF",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "keeper": true,
         "draft_round": 6
       },

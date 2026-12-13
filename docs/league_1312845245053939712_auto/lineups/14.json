@@ -2,7 +2,7 @@
   {
     "roster_id": 1,
     "opponent_roster_id": 3,
-    "points": 20.8,
+    "points": 63.6,
     "starters": [
       {
         "player_id": "4984",
@@ -137,7 +137,7 @@
   {
     "roster_id": 3,
     "opponent_roster_id": 1,
-    "points": 0.0,
+    "points": 100.34,
     "starters": [
       {
         "player_id": "8183",
@@ -175,18 +175,18 @@
         "injury_status": null
       },
       {
-        "player_id": "8130",
-        "name": "Trey McBride",
+        "player_id": "8111",
+        "name": "Cade Otton",
         "position": "TE",
-        "team": "ARI",
+        "team": "TB",
         "injury_status": null
       },
       {
-        "player_id": "9487",
-        "name": "Parker Washington",
+        "player_id": "13274",
+        "name": "Germie Bernard",
         "position": "WR",
-        "team": "JAX",
-        "injury_status": "Questionable"
+        "team": "PIT",
+        "injury_status": null
       },
       {
         "player_id": "6650",
@@ -216,13 +216,6 @@
         "name": "Cam Ward",
         "position": "QB",
         "team": "TEN",
-        "injury_status": null
-      },
-      {
-        "player_id": "13274",
-        "name": "Germie Bernard",
-        "position": "WR",
-        "team": "PIT",
         "injury_status": null
       },
       {
@@ -261,18 +254,25 @@
         "injury_status": "Questionable"
       },
       {
-        "player_id": "9506",
-        "name": "Sean Tucker",
-        "position": "RB",
-        "team": "TB",
+        "player_id": "8130",
+        "name": "Trey McBride",
+        "position": "TE",
+        "team": "ARI",
         "injury_status": null
+      },
+      {
+        "player_id": "9487",
+        "name": "Parker Washington",
+        "position": "WR",
+        "team": "JAX",
+        "injury_status": "Out"
       }
     ]
   },
   {
     "roster_id": 2,
     "opponent_roster_id": 7,
-    "points": 6.0,
+    "points": 66.0,
     "starters": [
       {
         "player_id": "7523",
@@ -282,11 +282,11 @@
         "injury_status": null
       },
       {
-        "player_id": "9753",
-        "name": "Zach Charbonnet",
+        "player_id": "11729",
+        "name": "Sione Vaki",
         "position": "RB",
-        "team": "SEA",
-        "injury_status": null
+        "team": "DET",
+        "injury_status": "Out"
       },
       {
         "player_id": "12534",
@@ -307,21 +307,21 @@
         "name": "Jakobi Meyers",
         "position": "WR",
         "team": "JAX",
-        "injury_status": "Questionable"
+        "injury_status": null
       },
       {
         "player_id": "11604",
         "name": "Brock Bowers",
         "position": "TE",
         "team": "LV",
-        "injury_status": "Questionable"
+        "injury_status": null
       },
       {
-        "player_id": "12490",
-        "name": "Bhayshul Tuten",
+        "player_id": "9753",
+        "name": "Zach Charbonnet",
         "position": "RB",
-        "team": "JAX",
-        "injury_status": "Questionable"
+        "team": "SEA",
+        "injury_status": null
       },
       {
         "player_id": "11792",
@@ -354,11 +354,11 @@
         "injury_status": null
       },
       {
-        "player_id": "11729",
-        "name": "Sione Vaki",
+        "player_id": "12490",
+        "name": "Bhayshul Tuten",
         "position": "RB",
-        "team": "DET",
-        "injury_status": null
+        "team": "JAX",
+        "injury_status": "Questionable"
       },
       {
         "player_id": "13414",
@@ -393,7 +393,7 @@
   {
     "roster_id": 7,
     "opponent_roster_id": 2,
-    "points": 0.0,
+    "points": 85.16,
     "starters": [
       {
         "player_id": "11563",
@@ -410,11 +410,11 @@
         "injury_status": "Questionable"
       },
       {
-        "player_id": "9221",
-        "name": "Jahmyr Gibbs",
+        "player_id": "5967",
+        "name": "Tony Pollard",
         "position": "RB",
-        "team": "DET",
-        "injury_status": "Questionable"
+        "team": "TEN",
+        "injury_status": null
       },
       {
         "player_id": "7547",
@@ -438,10 +438,10 @@
         "injury_status": null
       },
       {
-        "player_id": "5967",
-        "name": "Tony Pollard",
-        "position": "RB",
-        "team": "TEN",
+        "player_id": "8134",
+        "name": "Khalil Shakir",
+        "position": "WR",
+        "team": "BUF",
         "injury_status": null
       },
       {
@@ -503,31 +503,24 @@
         "injury_status": "Questionable"
       },
       {
-        "player_id": "8134",
-        "name": "Khalil Shakir",
-        "position": "WR",
-        "team": "BUF",
-        "injury_status": null
+        "player_id": "9221",
+        "name": "Jahmyr Gibbs",
+        "position": "RB",
+        "team": "DET",
+        "injury_status": "Out"
       }
     ]
   },
   {
     "roster_id": 4,
     "opponent_roster_id": 12,
-    "points": 0.0,
+    "points": 82.98,
     "starters": [
       {
         "player_id": "9228",
         "name": "Bryce Young",
         "position": "QB",
         "team": "CAR",
-        "injury_status": null
-      },
-      {
-        "player_id": "2359",
-        "name": "Ameer Abdullah",
-        "position": "RB",
-        "team": "JAX",
         "injury_status": null
       },
       {
@@ -538,11 +531,18 @@
         "injury_status": null
       },
       {
+        "player_id": "2359",
+        "name": "Ameer Abdullah",
+        "position": "RB",
+        "team": "JAX",
+        "injury_status": null
+      },
+      {
         "player_id": "9502",
         "name": "Tank Dell",
         "position": "WR",
         "team": "HOU",
-        "injury_status": "Questionable"
+        "injury_status": null
       },
       {
         "player_id": "11632",
@@ -582,6 +582,13 @@
     ],
     "bench": [
       {
+        "player_id": "12472",
+        "name": "Raheim Sanders",
+        "position": "RB",
+        "team": "CLE",
+        "injury_status": null
+      },
+      {
         "player_id": "12508",
         "name": "Jaxson Dart",
         "position": "QB",
@@ -607,13 +614,6 @@
         "name": "Makai Lemon",
         "position": "WR",
         "team": "PHI",
-        "injury_status": null
-      },
-      {
-        "player_id": "13322",
-        "name": "Sam Roush",
-        "position": "TE",
-        "team": "CHI",
         "injury_status": null
       },
       {
@@ -649,14 +649,14 @@
   {
     "roster_id": 12,
     "opponent_roster_id": 4,
-    "points": 0.0,
+    "points": 82.12,
     "starters": [
       {
         "player_id": "4046",
         "name": "Patrick Mahomes",
         "position": "QB",
         "team": "KC",
-        "injury_status": null
+        "injury_status": "Questionable"
       },
       {
         "player_id": "3198",
@@ -677,7 +677,7 @@
         "name": "Mike Evans",
         "position": "WR",
         "team": "SF",
-        "injury_status": "Questionable"
+        "injury_status": null
       },
       {
         "player_id": "4983",
@@ -763,7 +763,7 @@
         "name": "Isiah Pacheco",
         "position": "RB",
         "team": "DET",
-        "injury_status": "IR"
+        "injury_status": null
       },
       {
         "player_id": "BUF",
@@ -777,7 +777,7 @@
   {
     "roster_id": 5,
     "opponent_roster_id": 9,
-    "points": 6.54,
+    "points": 107.24,
     "starters": [
       {
         "player_id": "1166",
@@ -849,7 +849,7 @@
         "name": "Ollie Gordon II",
         "position": "RB",
         "team": "MIA",
-        "injury_status": "Doubtful"
+        "injury_status": "Out"
       },
       {
         "player_id": "12518",
@@ -912,7 +912,7 @@
   {
     "roster_id": 9,
     "opponent_roster_id": 5,
-    "points": 7.5,
+    "points": 94.98,
     "starters": [
       {
         "player_id": "11560",
@@ -926,7 +926,7 @@
         "name": "D'Andre Swift",
         "position": "RB",
         "team": "CHI",
-        "injury_status": "Questionable"
+        "injury_status": "Out"
       },
       {
         "player_id": "9509",
@@ -954,7 +954,7 @@
         "name": "Darren Waller",
         "position": "TE",
         "team": "CAR",
-        "injury_status": "Questionable"
+        "injury_status": "Out"
       },
       {
         "player_id": "7611",
@@ -1040,7 +1040,7 @@
   {
     "roster_id": 6,
     "opponent_roster_id": 10,
-    "points": 0.0,
+    "points": 101.24,
     "starters": [
       {
         "player_id": "3163",
@@ -1147,7 +1147,7 @@
         "name": "Deebo Samuel Sr.",
         "position": "WR",
         "team": "SF",
-        "injury_status": "Questionable"
+        "injury_status": null
       },
       {
         "player_id": "6904",
@@ -1168,7 +1168,7 @@
   {
     "roster_id": 10,
     "opponent_roster_id": 6,
-    "points": 9.7,
+    "points": 107.38,
     "starters": [
       {
         "player_id": "6770",
@@ -1261,14 +1261,14 @@
         "name": "Denzel Boston",
         "position": "WR",
         "team": "CLE",
-        "injury_status": null
+        "injury_status": "Out"
       },
       {
         "player_id": "7553",
         "name": "Kyle Pitts Sr.",
         "position": "TE",
         "team": "ATL",
-        "injury_status": "Questionable"
+        "injury_status": null
       },
       {
         "player_id": "8122",
@@ -1289,7 +1289,7 @@
   {
     "roster_id": 8,
     "opponent_roster_id": 11,
-    "points": 15.3,
+    "points": 114.46,
     "starters": [
       {
         "player_id": "11566",
@@ -1410,7 +1410,7 @@
   {
     "roster_id": 11,
     "opponent_roster_id": 8,
-    "points": 0.0,
+    "points": 123.46,
     "starters": [
       {
         "player_id": "9758",
@@ -1489,7 +1489,7 @@
         "name": "Tyrone Tracy Jr.",
         "position": "RB",
         "team": "NYG",
-        "injury_status": "IR"
+        "injury_status": null
       },
       {
         "player_id": "12492",
@@ -1517,7 +1517,7 @@
         "name": "Caleb Douglas",
         "position": "WR",
         "team": "MIA",
-        "injury_status": null
+        "injury_status": "Questionable"
       },
       {
         "player_id": "13301",
