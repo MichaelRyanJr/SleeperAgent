@@ -17,7 +17,7 @@ roster_id,slot,player_id,name,position,team,injury_status,is_starter,keeper
 1,,5892,David Montgomery,RB,HOU,IR,0,1
 1,,8142,Alec Pierce,WR,IND,IR,0,0
 1,,9482,Michael Mayer,TE,LV,,0,0
-2,1,7523,Trevor Lawrence,QB,JAX,,1,0
+2,1,7523,Trevor Lawrence,QB,JAX,Questionable,1,0
 2,2,11729,Sione Vaki,RB,DET,Out,1,0
 2,3,12534,Kyle Monangai,RB,CHI,,1,1
 2,4,11628,Marvin Harrison Jr.,WR,HOU,,1,0
@@ -28,7 +28,7 @@ roster_id,slot,player_id,name,position,team,injury_status,is_starter,keeper
 2,9,CAR,Carolina,DEF,CAR,,1,0
 2,,11564,Drake Maye,QB,NE,Out,0,1
 2,,11576,Braelon Allen,RB,NYJ,,0,0
-2,,12490,Bhayshul Tuten,RB,JAX,Questionable,0,1
+2,,12490,Bhayshul Tuten,RB,JAX,,0,1
 2,,13414,Kaelon Black,RB,SF,,0,0
 2,,6786,CeeDee Lamb,WR,DAL,Questionable,0,0
 2,,8408,Jordan Mason,RB,MIN,,0,0
@@ -56,7 +56,7 @@ roster_id,slot,player_id,name,position,team,injury_status,is_starter,keeper
 4,3,2359,Ameer Abdullah,RB,JAX,,1,0
 4,4,9502,Tank Dell,WR,HOU,,1,0
 4,5,11632,Malik Nabers,WR,NYG,,1,0
-4,6,9484,Tucker Kraft,TE,GB,,1,0
+4,6,9484,Tucker Kraft,TE,GB,Out,1,0
 4,7,11620,Rome Odunze,WR,CHI,,1,1
 4,8,7042,Tyler Bass,K,BUF,,1,0
 4,9,SEA,Seattle,DEF,SEA,,1,0
@@ -101,11 +101,11 @@ roster_id,slot,player_id,name,position,team,injury_status,is_starter,keeper
 6,,11646,Jalen Coker,WR,CAR,,0,1
 6,,12512,Quinshon Judkins,RB,CLE,Out,0,1
 6,,5001,Dalton Schultz,TE,HOU,,0,0
-6,,5872,Deebo Samuel Sr.,WR,SF,,0,0
+6,,5872,Deebo Samuel Sr.,WR,SF,Questionable,0,0
 6,,6904,Jalen Hurts,QB,PHI,IR,0,0
 6,,8132,Tyler Allgeier,RB,ARI,,0,0
 7,1,11563,Bo Nix,QB,DEN,,1,1
-7,2,5850,Josh Jacobs,RB,GB,Questionable,1,0
+7,2,5850,Josh Jacobs,RB,GB,,1,0
 7,3,5967,Tony Pollard,RB,TEN,,1,0
 7,4,7547,Amon-Ra St. Brown,WR,DET,,1,1
 7,5,12501,Matthew Golden,WR,GB,,1,0
@@ -118,7 +118,7 @@ roster_id,slot,player_id,name,position,team,injury_status,is_starter,keeper
 7,,3294,Dak Prescott,QB,DAL,,0,1
 7,,3321,Tyreek Hill,WR,,Sus,0,0
 7,,5846,DK Metcalf,WR,PIT,,0,0
-7,,7021,Rico Dowdle,RB,PIT,Questionable,0,1
+7,,7021,Rico Dowdle,RB,PIT,,0,1
 7,,9221,Jahmyr Gibbs,RB,DET,Out,0,1
 8,1,11566,Jayden Daniels,QB,WAS,,1,1
 8,2,8138,James Cook III,RB,BUF,,1,1
@@ -188,7 +188,7 @@ roster_id,slot,player_id,name,position,team,injury_status,is_starter,keeper
 12,1,4046,Patrick Mahomes,QB,KC,Questionable,1,0
 12,2,3198,Derrick Henry,RB,BAL,,1,0
 12,3,8155,Breece Hall,RB,NYJ,,1,1
-12,4,2216,Mike Evans,WR,SF,,1,1
+12,4,2216,Mike Evans,WR,SF,Questionable,1,1
 12,5,4983,DJ Moore,WR,BUF,,1,0
 12,6,1466,Travis Kelce,TE,KC,,1,0
 12,7,12481,Cam Skattebo,RB,NYG,,1,1

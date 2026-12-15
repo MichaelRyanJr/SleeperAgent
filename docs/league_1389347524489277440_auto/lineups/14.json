@@ -2,7 +2,7 @@
   {
     "roster_id": 1,
     "opponent_roster_id": 4,
-    "points": 86.06,
+    "points": 93.26,
     "starters": [
       {
         "player_id": "9758",
@@ -109,7 +109,7 @@
         "name": "Rico Dowdle",
         "position": "RB",
         "team": "PIT",
-        "injury_status": "Questionable"
+        "injury_status": null
       },
       {
         "player_id": "8130",
@@ -172,7 +172,7 @@
         "name": "Tucker Kraft",
         "position": "TE",
         "team": "GB",
-        "injury_status": null
+        "injury_status": "Out"
       },
       {
         "player_id": "6801",
@@ -344,7 +344,7 @@
         "name": "Deebo Samuel Sr.",
         "position": "WR",
         "team": "SF",
-        "injury_status": null
+        "injury_status": "Questionable"
       },
       {
         "player_id": "5892",
@@ -436,13 +436,6 @@
         "position": "K",
         "team": "CHI",
         "injury_status": null
-      },
-      {
-        "player_id": "JAX",
-        "name": "Jacksonville",
-        "position": "DEF",
-        "team": "JAX",
-        "injury_status": null
       }
     ],
     "bench": [
@@ -501,13 +494,20 @@
         "position": "WR",
         "team": "JAX",
         "injury_status": "Out"
+      },
+      {
+        "player_id": "JAX",
+        "name": "Jacksonville",
+        "position": "DEF",
+        "team": "JAX",
+        "injury_status": null
       }
     ]
   },
   {
     "roster_id": 3,
     "opponent_roster_id": 12,
-    "points": 46.64,
+    "points": 57.24,
     "starters": [
       {
         "player_id": "4892",
@@ -763,7 +763,7 @@
   {
     "roster_id": 5,
     "opponent_roster_id": 11,
-    "points": 63.98,
+    "points": 77.88,
     "starters": [
       {
         "player_id": "6770",
@@ -784,7 +784,7 @@
         "name": "Bhayshul Tuten",
         "position": "RB",
         "team": "JAX",
-        "injury_status": "Questionable"
+        "injury_status": null
       },
       {
         "player_id": "7564",
@@ -884,7 +884,7 @@
   {
     "roster_id": 11,
     "opponent_roster_id": 5,
-    "points": 97.9,
+    "points": 105.8,
     "starters": [
       {
         "player_id": "12524",
@@ -1040,7 +1040,7 @@
         "name": "Mike Evans",
         "position": "WR",
         "team": "SF",
-        "injury_status": null
+        "injury_status": "Questionable"
       },
       {
         "player_id": "12506",
@@ -1368,14 +1368,14 @@
   {
     "roster_id": 8,
     "opponent_roster_id": 7,
-    "points": 92.7,
+    "points": 99.9,
     "starters": [
       {
         "player_id": "7523",
         "name": "Trevor Lawrence",
         "position": "QB",
         "team": "JAX",
-        "injury_status": null
+        "injury_status": "Questionable"
       },
       {
         "player_id": "4034",
@@ -1417,7 +1417,7 @@
         "name": "Josh Jacobs",
         "position": "RB",
         "team": "GB",
-        "injury_status": "Questionable"
+        "injury_status": null
       },
       {
         "player_id": "2747",
