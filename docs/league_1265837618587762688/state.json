@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:27:37.143290Z",
+  "generated_at": "2026-12-16T03:53:24.870020Z",
   "season": 2026,
   "league": {
     "league_id": "1389347524489277440",
@@ -1373,12 +1373,12 @@
       },
       "starters_current": [
         "9228",
-        "7543",
+        "4199",
         "12534",
         "7547",
         "11620",
         "8131",
-        "12514",
+        "6790",
         "7839",
         "LV"
       ],
@@ -1410,13 +1410,13 @@
           "keeper": false
         },
         {
-          "player_id": "7543",
-          "name": "Travis Etienne Jr.",
+          "player_id": "4199",
+          "name": "Aaron Jones Sr.",
           "position": "RB",
-          "team": "NO",
+          "team": "MIN",
           "injury_status": null,
           "keeper": false,
-          "draft_round": 4
+          "draft_round": 10
         },
         {
           "player_id": "12534",
@@ -1455,13 +1455,13 @@
           "draft_round": 8
         },
         {
-          "player_id": "12514",
-          "name": "Emeka Egbuka",
-          "position": "WR",
-          "team": "TB",
-          "injury_status": null,
+          "player_id": "6790",
+          "name": "D'Andre Swift",
+          "position": "RB",
+          "team": "CHI",
+          "injury_status": "Out",
           "keeper": false,
-          "draft_round": 3
+          "draft_round": 5
         },
         {
           "player_id": "7839",
@@ -1500,6 +1500,15 @@
           "draft_round": 7
         },
         {
+          "player_id": "12514",
+          "name": "Emeka Egbuka",
+          "position": "WR",
+          "team": "TB",
+          "injury_status": null,
+          "keeper": false,
+          "draft_round": 3
+        },
+        {
           "player_id": "13276",
           "name": "Omar Cooper Jr.",
           "position": "WR",
@@ -1507,15 +1516,6 @@
           "injury_status": null,
           "keeper": false,
           "draft_round": 14
-        },
-        {
-          "player_id": "4199",
-          "name": "Aaron Jones Sr.",
-          "position": "RB",
-          "team": "MIN",
-          "injury_status": null,
-          "keeper": false,
-          "draft_round": 10
         },
         {
           "player_id": "421",
@@ -1535,13 +1535,13 @@
           "keeper": false
         },
         {
-          "player_id": "6790",
-          "name": "D'Andre Swift",
+          "player_id": "7543",
+          "name": "Travis Etienne Jr.",
           "position": "RB",
-          "team": "CHI",
-          "injury_status": "Out",
+          "team": "NO",
+          "injury_status": null,
           "keeper": false,
-          "draft_round": 5
+          "draft_round": 4
         }
       ],
       "keepers": []
@@ -1571,10 +1571,10 @@
         "9753",
         "9997",
         "8167",
-        "11603",
+        "12518",
         "5850",
         "2747",
-        "CLE"
+        "KC"
       ],
       "players_current": [
         "11603",
@@ -1642,13 +1642,13 @@
           "draft_round": 7
         },
         {
-          "player_id": "11603",
-          "name": "AJ Barner",
+          "player_id": "12518",
+          "name": "Tyler Warren",
           "position": "TE",
-          "team": "SEA",
+          "team": "IND",
           "injury_status": null,
           "keeper": false,
-          "draft_round": 16
+          "draft_round": 5
         },
         {
           "player_id": "5850",
@@ -1669,23 +1669,23 @@
           "draft_round": 14
         },
         {
-          "player_id": "CLE",
-          "name": "Cleveland",
+          "player_id": "KC",
+          "name": "Kansas City",
           "position": "DEF",
-          "team": "CLE",
+          "team": "KC",
           "injury_status": null,
           "keeper": false
         }
       ],
       "bench": [
         {
-          "player_id": "12518",
-          "name": "Tyler Warren",
+          "player_id": "11603",
+          "name": "AJ Barner",
           "position": "TE",
-          "team": "IND",
+          "team": "SEA",
           "injury_status": null,
           "keeper": false,
-          "draft_round": 5
+          "draft_round": 16
         },
         {
           "player_id": "13287",
@@ -1740,10 +1740,10 @@
           "draft_round": 2
         },
         {
-          "player_id": "KC",
-          "name": "Kansas City",
+          "player_id": "CLE",
+          "name": "Cleveland",
           "position": "DEF",
-          "team": "KC",
+          "team": "CLE",
           "injury_status": null,
           "keeper": false
         }
@@ -3815,7 +3815,7 @@
     "player_count": 2831,
     "valid": true,
     "is_provisional": false,
-    "generated_at": "2026-12-15T08:27:37.143290Z",
-    "stale_after": "2026-12-15T09:27:37.143290Z"
+    "generated_at": "2026-12-16T03:53:24.870020Z",
+    "stale_after": "2026-12-16T04:53:24.870020Z"
   }
 }
